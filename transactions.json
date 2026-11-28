@@ -3711,7 +3711,7 @@
    "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/tigers-to-sign-kevin-gausman.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-25",
    "type": "sign",
    "summary": "Guardians re-sign LHP Foster Griffin: 3 yrs, $48M (Talk Nats first; Robert Murray, FanSided, terms); acquired from Washington at the deadline. Cleveland's 40-man is full, a corresponding move is needed",
@@ -3729,7 +3729,8 @@
      "2030": "FREE AGENT"
     }
    },
-   "src": "Robert Murray, FanSided; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/guardians-to-sign-foster-griffin.html"
+   "src": "Robert Murray, FanSided; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/guardians-to-sign-foster-griffin.html",
+   "sid": 951388
   },
   {
    "status": "official",
@@ -4407,9 +4408,20 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "type": "dfa",
+   "name": "José Tena",
+   "team": "CLE",
+   "pos": "DH",
+   "date": "2026-11-28",
+   "summary": "Cleveland Guardians designated DH José Tena for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951387,
+   "status": "official"
   }
  ],
- "live": "2026-11-28T23:27:21Z",
+ "live": "2026-11-28T23:47:28Z",
  "seen_sids": [
   950119,
   950220,
@@ -4694,6 +4706,8 @@
   951355,
   951357,
   951361,
-  951364
+  951364,
+  951387,
+  951388
  ]
 }
