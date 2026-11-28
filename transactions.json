@@ -3334,7 +3334,8 @@
    "pos": "INF",
    "summary": "Mets sign INF Eddys Leonard to a minor league deal with a spring training invite (Will Sammon, The Athletic)",
    "src": "https://www.mlbtraderumors.com/2026/11/mets-sign-infielder-eddys-leonard.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 951364
   },
   {
    "type": "sign_minor",
@@ -4072,7 +4073,8 @@
    "pos": "LHP",
    "summary": "Braves agreed to a minor league deal with LHP Charlie Barnes, with an invite to big league camp (Jon Heyman, NY Post, via MLBTR).",
    "src": "https://www.mlbtraderumors.com/2026/11/braves-agree-to-minor-league-deals-with-michael-helman-charlie-barnes.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 951353
   },
   {
    "date": "2026-11-26",
@@ -4361,9 +4363,42 @@
      "2030": "FREE AGENT"
     }
    }
+  },
+  {
+   "type": "sign_minor",
+   "name": "Connor Brogdon",
+   "team": "DET",
+   "pos": "RHP",
+   "date": "2026-11-24",
+   "summary": "Detroit Tigers signed free agent RHP Connor Brogdon to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951357,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Matt Canterino",
+   "team": "NYM",
+   "pos": "RHP",
+   "date": "2026-11-24",
+   "summary": "New York Mets signed free agent RHP Matt Canterino to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951361,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Dominic Fletcher",
+   "team": "CIN",
+   "pos": "RF",
+   "date": "2026-11-25",
+   "summary": "Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951355,
+   "status": "official"
   }
  ],
- "live": "2026-11-28T22:27:08Z",
+ "live": "2026-11-28T22:57:15Z",
  "seen_sids": [
   950119,
   950220,
@@ -4643,6 +4678,11 @@
   951338,
   951339,
   951340,
-  951341
+  951341,
+  951353,
+  951355,
+  951357,
+  951361,
+  951364
  ]
 }

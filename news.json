@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "title": "Detroit Tigers signed free agent RHP Connor Brogdon to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-11-28T22:57:15Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "DET"
+   ]
+  },
+  {
+   "title": "New York Mets signed free agent RHP Matt Canterino to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-11-28T22:57:15Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-11-28T22:57:15Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
+   "title": "Mets, Carson Benge Agree To Extension",
+   "blurb": "The Mets have reached an eight-year, $130MM extension with outfielder Carson Benge, reports Jon Heyman of the New York Post. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html",
+   "time": "2026-11-28T22:56:38Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
    "title": "Mets To Sign Alex Vesia",
    "blurb": "Left-hander Alex Vesia is heading to the Mets, per Will Sammon of The Athletic. It&#8217;s a three-year, $39MM deal. More to come&#8230;",
    "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html",
@@ -3194,51 +3238,7 @@
    "teams": [
     "SDP"
    ]
-  },
-  {
-   "title": "Padres, Gavin Sheets Agree To Three-Year Deal",
-   "blurb": "The Padres and first baseman Gavin Sheets have agreed to a three-year, $11MM contract, reports Robert Murray of FanSided. ESPN&#8217;s Jeff Passan adds that Sheets will get a $500K signing bonus and $2.5MM salary for the upcoming season. The 2028 and 2029 seasons are player options valued at $4MM ap",
-   "link": "https://www.mlbtraderumors.com/2026/11/padres-gavin-sheets-agree-to-three-year-deal.html",
-   "time": "2026-11-20T20:36:32Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "SDP"
-   ]
-  },
-  {
-   "title": "Red Sox To Sign Duke Ellis To Minor League Deal",
-   "blurb": "Outfielder Duke Ellis has agreed to a minor league contract with the Red Sox, as first reported by Francys Romero. Ari Alexander of 7News Boston adds the terms of the deal. It&#8217;s a split contract for Ellis, who is represented by The Movement Baseball. For the time he spends in the majors, he wi",
-   "link": "https://www.mlbtraderumors.com/2026/11/red-sox-to-sign-duke-ellis-to-minor-league-deal.html",
-   "time": "2026-11-20T20:12:26Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "BOS"
-   ]
-  },
-  {
-   "title": "Athletics Sign Brian Serven, Wilkin Ramos To Minor League Deals",
-   "blurb": "The A&#8217;s have reunited with catcher Brian Serven on a minor league deal, according to his transactions page at MiLB.com. He returns to their Triple-A affiliate in Las Vegas after electing free agency in lieu of an outright assignment a few weeks ago. The A&#8217;s also signed right-hander Wilki",
-   "link": "https://www.mlbtraderumors.com/2026/11/athletics-sign-brian-serven-wilkin-ramos-to-minor-league-deals.html",
-   "time": "2026-11-20T19:54:44Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "ATH"
-   ]
-  },
-  {
-   "title": "Cardinals To Non-Tender Nolan Gorman",
-   "blurb": "The Cardinals will not tender infielder Nolan Gorman a contract before the 4 p.m. CT deadline on Friday, Joel Sherman of the New York Post reports. Gorman will hit free agency once the move becomes official. More to come&#8230;",
-   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-to-non-tender-nolan-gorman.html",
-   "time": "2026-11-20T19:45:42Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "STL"
-   ]
   }
  ],
- "updated": "2026-11-28T22:27:08Z"
+ "updated": "2026-11-28T22:57:15Z"
 }
