@@ -4396,9 +4396,20 @@
    "src": "MLB Stats API",
    "sid": 951355,
    "status": "official"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "sign",
+   "summary": "Reds To Sign Frankie Montas",
+   "name": "Frankie Montas",
+   "team": "CIN",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-28T22:57:15Z",
+ "live": "2026-11-28T23:27:21Z",
  "seen_sids": [
   950119,
   950220,
