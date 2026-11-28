@@ -4317,9 +4317,32 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "date": "2026-11-28",
+   "type": "sign",
+   "summary": "Blue Jays To Sign Adrian Morejon",
+   "name": "Adrian Morejon",
+   "team": "TOR",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 23000000,
+    "desc": "5 yr, $115M (2027-31)",
+    "yrs": {
+     "2027": 23000000,
+     "2028": 23000000,
+     "2029": 23000000,
+     "2030": 23000000,
+     "2031": 23000000,
+     "2032": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-28T20:56:46Z",
+ "live": "2026-11-28T21:56:58Z",
  "seen_sids": [
   950119,
   950220,
