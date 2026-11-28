@@ -4263,9 +4263,30 @@
     }
    },
    "sid": 951338
+  },
+  {
+   "date": "2026-11-28",
+   "type": "sign",
+   "summary": "Braves Re-Sign Mauricio Dubon",
+   "name": "Mauricio Dubón",
+   "team": "ATL",
+   "pos": "2B/SS/OF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 10000000,
+    "desc": "3 yr, $30M (2027-29)",
+    "yrs": {
+     "2027": 10000000,
+     "2028": 10000000,
+     "2029": 10000000,
+     "2030": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-28T17:05:48Z",
+ "live": "2026-11-28T19:46:32Z",
  "seen_sids": [
   950119,
   950220,
