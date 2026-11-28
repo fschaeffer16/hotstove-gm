@@ -4340,9 +4340,30 @@
      "2032": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-28",
+   "type": "sign",
+   "summary": "Mets To Sign Alex Vesia",
+   "name": "Alex Vesia",
+   "team": "NYM",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 13000000,
+    "desc": "3 yr, $39M (2027-29)",
+    "yrs": {
+     "2027": 13000000,
+     "2028": 13000000,
+     "2029": 13000000,
+     "2030": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-28T21:56:58Z",
+ "live": "2026-11-28T22:27:08Z",
  "seen_sids": [
   950119,
   950220,
