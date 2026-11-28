@@ -4306,9 +4306,20 @@
      "2029": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-28",
+   "type": "sign",
+   "summary": "Cardinals To Sign Griffin Canning",
+   "name": "Griffin Canning",
+   "team": "STL",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-28T20:46:42Z",
+ "live": "2026-11-28T20:56:46Z",
  "seen_sids": [
   950119,
   950220,
