@@ -3641,7 +3641,7 @@
    }
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-25",
    "type": "sign",
    "summary": "Orioles re-sign OF Luis Robert Jr.: 1 yr, $12M (Passan, ESPN); the club had declined his $20M option. Expected to be the everyday center fielder",
@@ -3657,7 +3657,8 @@
      "2027": 12000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951339
   },
   {
    "status": "reported",
@@ -4250,7 +4251,7 @@
    "team": "ATL",
    "pos": "SP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html",
-   "status": "reported",
+   "status": "official",
    "forty": true,
    "contract": {
     "aav": 20000000,
@@ -4260,7 +4261,8 @@
      "2028": 20000000,
      "2029": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951338
   }
  ],
  "live": "2026-11-28T17:05:48Z",
@@ -4539,6 +4541,8 @@
   951283,
   951315,
   951316,
-  951331
+  951331,
+  951338,
+  951339
  ]
 }
