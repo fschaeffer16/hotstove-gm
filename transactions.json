@@ -4192,7 +4192,7 @@
    "src": "MLB Stats API; https://www.mlbtraderumors.com/2026/11/rockies-designate-hayden-harris-for-assignment.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-27",
    "type": "sign",
    "summary": "Diamondbacks sign RHP Kona Takahashi: 1 yr, $3M (multiple reports via ESPN; Robert Murray, FanSided, and Will Sammon, The Athletic, first had the deal). He's 29 and spent nine seasons with Seibu.",
@@ -4208,7 +4208,8 @@
      "2027": 3000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951340
   },
   {
    "status": "reported",
@@ -4272,7 +4273,7 @@
    "team": "ATL",
    "pos": "2B/SS/OF",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
-   "status": "reported",
+   "status": "official",
    "forty": true,
    "contract": {
     "aav": 10000000,
@@ -4283,10 +4284,31 @@
      "2029": 10000000,
      "2030": "FREE AGENT"
     }
+   },
+   "sid": 951341
+  },
+  {
+   "date": "2026-11-28",
+   "type": "sign",
+   "summary": "White Sox Sign Nick Martinez",
+   "name": "Nick Martinez",
+   "team": "CHW",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 22000000,
+    "desc": "2 yr, $44M (2027-28)",
+    "yrs": {
+     "2027": 22000000,
+     "2028": 22000000,
+     "2029": "FREE AGENT"
+    }
    }
   }
  ],
- "live": "2026-11-28T19:46:32Z",
+ "live": "2026-11-28T20:46:42Z",
  "seen_sids": [
   950119,
   950220,
@@ -4564,6 +4586,8 @@
   951316,
   951331,
   951338,
-  951339
+  951339,
+  951340,
+  951341
  ]
 }
