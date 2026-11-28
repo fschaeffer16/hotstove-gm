@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Braves bring back Tyler Mahle with 2-year, $40M deal after strong 9-game audition",
+   "blurb": "The Braves bolstered their rotation on Saturday by signing free-agent right-hander Tyler Mahle to a two-year, $40 million contract.",
+   "link": "https://www.espn.com/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal",
+   "time": "2026-11-28T18:03:03Z",
+   "source": "ESPN",
+   "kind": "report",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "Braves Sign Tyler Mahle",
    "blurb": "The Braves have re-signed right-hander Tyler Mahle, The Athletic&#8217;s Ken Rosenthal reports. The team has now officially announced the signing, specifying that Mahle has signed a two-year, $40MM deal with an even $20MM salary in each season. Mahle is represented by ISE Baseball. More to come&#823",
    "link": "https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html",
@@ -3218,18 +3229,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Colorado Rockies signed free agent OF Enexis Antunez to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-20T17:54:39Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "COL"
-   ]
   }
  ],
- "updated": "2026-11-28T17:05:48Z"
+ "updated": "2026-11-28T18:05:58Z"
 }
