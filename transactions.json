@@ -3733,11 +3733,11 @@
    "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/tigers-to-sign-kevin-gausman.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 951388,
    "date": "2026-11-25",
    "type": "sign",
-   "summary": "Guardians re-sign LHP Foster Griffin: 3 yrs, $48M (Talk Nats first; Robert Murray, FanSided, terms); acquired from Washington at the deadline. Cleveland's 40-man is full, a corresponding move is needed",
+   "summary": "Guardians re-sign LHP Foster Griffin: 3 yrs, $48M (Talk Nats first; Robert Murray, FanSided, terms); acquired from Washington at the deadline. Official Nov. 28; DH José Tena was designated to clear the 40-man spot.",
    "name": "Foster Griffin",
    "team": "CLE",
    "pos": "SP",
@@ -4415,34 +4415,34 @@
    }
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Reds sign RHP Frankie Montas: 1 yr, $5M with up to $4.5M more in incentives (Jon Heyman, NY Post, via MLBTR).",
+   "summary": "Reds sign RHP Frankie Montas: 1 yr, $5M plus up to $4.5M in incentives (Jon Heyman, NY Post, via MLBTR)",
    "name": "Frankie Montas",
    "team": "CIN",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 5000000,
-    "desc": "1 yr, $5M (2027), plus up to $4.5M in incentives (Heyman, NY Post, via MLBTR); incentives are not counted until earned",
+    "desc": "1 yr, $5M (2027) plus up to $4.5M in incentives; incentives count toward the CBT only when earned (or if deemed likely). No options, bonus or deferrals reported.",
     "yrs": {
      "2027": 5000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html"
   },
   {
+   "sid": 951387,
+   "status": "official",
+   "date": "2026-11-28",
    "type": "dfa",
    "name": "José Tena",
    "team": "CLE",
    "pos": "DH",
-   "date": "2026-11-28",
-   "summary": "Cleveland Guardians designated DH José Tena for assignment.",
-   "src": "MLB Stats API",
-   "sid": 951387,
-   "status": "official"
+   "summary": "Guardians designated INF/DH José Tena for assignment to open a 40-man spot for LHP Foster Griffin, whose signing is now official (club announcement, via MLBTR; MLB transaction log).",
+   "src": "MLB Stats API; MLB Trade Rumors"
   },
   {
    "status": "reported",

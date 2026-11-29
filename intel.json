@@ -91,7 +91,7 @@
     "SP",
     "RP"
    ],
-   "note": "Lost the ALCS in six; Antonetti said payroll will rise and a starter was a primary goal; signed Kris Bubic (1 yr, $17.5M, Passan, ESPN, 11/24); added LHP Foster Griffin (3 yr, $48M, Murray, FanSided, 11/25).",
+   "note": "Lost the ALCS in six; Antonetti said payroll will rise and a starter was a primary goal; signed Kris Bubic (1 yr, $17.5M, Passan, ESPN, 11/24); added LHP Foster Griffin (3 yr, $48M, Murray, FanSided, 11/25; official 11/28, José Tena DFA'd).",
    "win": "contend",
    "shedding": false,
    "src": [
@@ -454,12 +454,13 @@
     "SP",
     "RP"
    ],
-   "note": "Finished last, but Krall says no rebuild and the aim is to contend in 2027; wants starting pitching, a No. 1 catcher and bullpen help, and is open to trading veterans. Filled catcher by re-signing Tyler Stephenson (3 yr, $30M, Passan, ESPN, 11/24). Still needs a back-end reliever, a rotation upgrade and a multi-position infielder (MLBTR, 11/24); ownership had not set a 2027 budget as of the GM Meetings (Wittenmyer, Cincinnati Enquirer).",
+   "note": "Finished last, but Krall says no rebuild and the aim is to contend in 2027; wants starting pitching, a No. 1 catcher and bullpen help, and is open to trading veterans. Filled catcher by re-signing Tyler Stephenson (3 yr, $30M, Passan, ESPN, 11/24). Still needs a back-end reliever, a rotation upgrade and a multi-position infielder (MLBTR, 11/24); ownership had not set a 2027 budget (Wittenmyer, Cincinnati Enquirer). Added SP Frankie Montas (1 yr, $5M, Heyman, NY Post, 11/28).",
    "win": "retool",
    "src": [
     "https://www.fox19.com/2026/11/11/reds-news-notes-mlb-gm-meetings/",
     "https://www.mlbtraderumors.com/2026/09/offseason-outlook-cincinnati-reds-17.html",
-    "https://www.mlbtraderumors.com/2026/11/reds-to-re-sign-tyler-stephenson-to-three-year-deal.html"
+    "https://www.mlbtraderumors.com/2026/11/reds-to-re-sign-tyler-stephenson-to-three-year-deal.html",
+    "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html"
    ]
   },
   "COL": {
@@ -1451,6 +1452,8 @@
   "MLBTR: Blue Jays To Sign Adrian Morejon (Passan, ESPN; 11/28) https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html",
   "ESPN: Sources: Adrian Morejon, Blue Jays reach $115M contract (Passan; 11/28) https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract",
   "MLBTR: Mets To Sign Alex Vesia (Sammon, The Athletic; 11/28) https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html",
-  "MLBTR: Mets, Carson Benge Agree To Extension (Heyman, NY Post; 11/28) https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
+  "MLBTR: Mets, Carson Benge Agree To Extension (Heyman, NY Post; 11/28) https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html",
+  "MLBTR: Reds To Sign Frankie Montas (Heyman, NY Post; 11/28) https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
+  "MLBTR: Guardians Designate José Tena For Assignment (11/28) https://www.mlbtraderumors.com/2026/11/guardians-designate-jose-tena-for-assignment.html"
  ]
 }
