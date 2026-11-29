@@ -4630,9 +4630,30 @@
     }
    },
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign",
+   "summary": "Yankees To Sign Luis Arraez",
+   "name": "Luis Arraez",
+   "team": "NYY",
+   "pos": "2B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 15000000,
+    "desc": "3 yr, $45M (2027-29)",
+    "yrs": {
+     "2027": 15000000,
+     "2028": 15000000,
+     "2029": 15000000,
+     "2030": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-29T17:51:10Z",
+ "live": "2026-11-29T22:02:02Z",
  "seen_sids": [
   950119,
   950220,

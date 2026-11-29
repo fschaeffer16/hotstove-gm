@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Yankees To Sign Luis Arraez",
+   "blurb": "The Yankees have signed second baseman Luis Arraez to a three-year, $45MM deal, MLB.com&#8217;s Mark Feinsand reports. No corresponding move will be required, as the Yankees have an open spot on their 40-man roster. Arraez is represented by EVOLV Sports Management. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html",
+   "time": "2026-11-29T21:53:11Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
    "title": "Tigers Sign Connor Brogdon To Minor League Contract",
    "blurb": "The Tigers signed right-hander Connor Brogdon to a minor league deal, according to Brogdon&#8217;s MLB.com profile page. The contract presumably includes an invitation to Detroit&#8217;s big league spring camp, as Brogdon is a veteran of the last seven Major League seasons. His 2026 campaign was spe",
    "link": "https://www.mlbtraderumors.com/2026/11/tigers-sign-connor-brogdon-to-minor-league-contract.html",
@@ -3218,19 +3229,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Arizona Diamondbacks traded LHP Luke Dotson and Future Considerations to Boston Red Sox for RHP Johan Oviedo.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-20T23:57:21Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ARI",
-    "BOS"
-   ]
   }
  ],
- "updated": "2026-11-29T21:51:59Z"
+ "updated": "2026-11-29T22:02:02Z"
 }
