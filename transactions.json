@@ -4539,9 +4539,28 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign",
+   "summary": "Reds To Sign Enyel De Los Santos",
+   "name": "Enyel De Los Santos",
+   "team": "CIN",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 2600000,
+    "desc": "1 yr, $2.6M (2027-27)",
+    "yrs": {
+     "2027": 2600000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-29T14:50:27Z",
+ "live": "2026-11-29T16:10:44Z",
  "seen_sids": [
   950119,
   950220,
