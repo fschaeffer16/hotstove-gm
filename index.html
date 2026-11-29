@@ -2093,7 +2093,20 @@ function tradeQuote(R,code,c){const nm=id=>sn(id),hO=R.hOut&&R.hOut.id,hI=R.hIn&
    asks for; it never rejects an offer the user builds himself. Small markets pass on $20M+ a year ($25M when trying to win), mid markets on $32M+. */
 function askPay(id,code){const m=(D.teams[code]||{}).mkt,w=ctx(code).win,now=w==='allin'||w==='contend';const cap=m==='small'?(now?25e6:20e6):m==='mid'?(now?36e6:32e6):0;if(!cap)return false;
   const y=(S.contract[id]&&S.contract[id].yrs)||P[id].yrs||{},s27=typeof y['2027']==='number'?y['2027']:0;return Math.max(aav(id)||0,s27)>=cap}
+/* "No" sticks (owner, 11/29: "A team can't keep asking for the same player after you tell them no"). S.tNo[club][player] = the user has told that
+   club he is not available. It is saved with the team, holds for every later offer to that club, and every way a GM names a player reads it through
+   noAsk. The user takes it back by putting the player in an offer himself, naming him in the reply box, or with "put back" under the verdict. */
+function tNoOf(code){S.tNo=S.tNo||{};return S.tNo[code]=S.tNo[code]||{}}
+/* A club unloading big money does not get the other side's best prospects, or a pile of them (owner, 11/29: "when a team taking on 250M in contracts
+   you aren't getting back front line prospects nor are you getting a lot of prospects"). _dumpAsk = {code, net $M coming off that club's books in the
+   offer on the table, front: the user's prospects it will not ask for}. $60M+: not his top three, a top-100 prospect or anyone graded 55+.
+   $150M+: not his top five or anyone graded 50+. $100M+: it asks for one player at most, never a pair. Set by evalTrade for the offer being judged. */
+let _dumpAsk=null;
+function dumpFront(net){const O=orgPros(ME),f=new Set();if(net<60)return f;const n=net>=150?5:3,g0=net>=150?50:55;
+  O.forEach((id,i)=>{if(i<n||hsGrade(id)>=g0||(top100(id)&&top100(id)<=100))f.add(id)});return f}
 function noAsk(id,code){const p=P[id],it=intelOf(id),k=S.contract[id];if(!p)return '';
+  if(code&&S.tNo&&S.tNo[code]&&S.tNo[code][id])return 'no';
+  if(code&&_dumpAsk&&_dumpAsk.code===code&&_dumpAsk.front.has(id))return 'dump';
   if(code&&askPay(id,code))return 'pay';
   if(it&&it.ntc)return 'ntc';
   if(it&&(it.noask||it.status==='untouchable')&&intelOn(it))return 'ext';
@@ -2215,7 +2228,7 @@ function gmSuggest0(code,outSel,inSel,cashM,E0,asked,skip){skip=skip||{};const n
   return `${want}Honestly, I don't see the match for ${inSel.length>1?'those players':nm(inSel[0])} in your system right now. You'd have to ask for less.`}
 function gmReply(text,code,outSel,inSel,cashM){
   const key=talkKey(code,outSel,inSel,cashM);if(!UI.tTalk||UI.tTalk.key!==key)UI.tTalk={key,log:[],used:{},bonus:0,done:false};
-  const T=UI.tTalk,tx=' '+text.toLowerCase()+' ',c=ctx(code),win=c.win,now=win==='allin'||win==='contend',a=ana(code),say=[],E0=evalTrade(code,outSel,inSel,cashM);
+  const T=UI.tTalk;T.off=tNoOf(code);const tx=' '+text.toLowerCase()+' ',c=ctx(code),win=c.win,now=win==='allin'||win==='contend',a=ana(code),say=[],E0=evalTrade(code,outSel,inSel,cashM);
   const named=ids=>ids.filter(id=>{const l=sn(id).toLowerCase();return l.length>=4&&tx.includes(l)});
   const best=(ids,f)=>ids.slice().sort((x,y)=>f(y)-f(x))[0];
   const theirs=inSel.filter(id=>established(id)||P[id].fv),mine=outSel.filter(id=>established(id)||P[id].fv);
@@ -2237,7 +2250,7 @@ function gmReply(text,code,outSel,inSel,cashM){
       if(/(\bnot\b|n[’']t\b|\bisnt\b|\bwont\b|\bno way\b|\bbut\b|\bbesides\b|\bexcept\b|\bother than\b|\bwithout\b|\bkeep(ing)?\b|\binstead of\b|\bnever\b)[^.?!]*$/.test(bf)||/^[^.?!]{0,12}(off limits|off the table|stays|is staying|untouchable|unavailable|not available|not for sale|going nowhere)/.test(af)||/^\s*(is|was|will|would|can|does|did|'s|’s)?\s*(not|n[’']t|aint|ain[’']t|isnt|wont|cant|never)\b[^.?!]{0,30}(go|going|goes|leav|mov|trad|deal|available|part|includ|in (this|the|any)|on the table|for sale|happen|an option|touch|budg)/.test(af))return true}return false});
     const again=off.length&&off.every(id=>T.off&&T.off[id]);
     cand.forEach(id=>{if(!off.includes(id)&&T.off)delete T.off[id]});/* he brings a player back up himself: back on the table */
-    if(off.length){T.off=T.off||{};off.forEach(id=>T.off[id]=1)}
+    if(off.length){T.off=T.off||{};off.forEach(id=>T.off[id]=1);save()}
     T._ask=cand.filter(id=>!(T.off&&T.off[id]));
     if(off.length){const q=(again?`I heard you: ${off.map(nm).join(' and ')} ${off.length>1?'are':'is'} out, and I will not bring ${off.length>1?'them':'him'} up again. `:`Understood, ${off.map(nm).join(' and ')} ${off.length>1?'are':'is'} off the table. `)+gmSay(T._ask);T.log.push({me:text,gm:q,q:1});return q}}
   /* "Five for one? No thanks": the objection is the size of the package, so he answers THAT, with the smallest deal he would do (owner, 11/27: the GM
@@ -2245,6 +2258,13 @@ function gmReply(text,code,outSel,inSel,cashM){
   if(/\b(\d|two|three|four|five|six|seven)\s*(-|\s)?(for|4)(-|\s)?\s*(1|one|2|two)\b|too many|that'?s a lot|too much|so many|quantity|whole (farm|system)|gutting|the house/.test(tx)){
     const n=outSel.length+(E0.add?1:0);const q=gmSay([],`You are right that ${n>2?n:'that'} is a lot of players for ${inSel.length===1?nm(inSel[0]):'what you are asking for'}. `,['fewer','solo','drop','whymany']);T.log.push({me:text,gm:q,q:1});return q}
   if(/^\s*(no|nope|pass|no thanks|no thank you|not happening|not doing that|no deal|no way|hard pass|forget it)\b[\s.!]*$/.test(tx.trim())||/\bno thanks\b|\bnot doing that\b|\bnot happening\b/.test(tx)){
+    /* a plain no to a player he just asked for takes that player off the table with this club for good (owner, 11/29) */
+    {const prev=T.log.length?String(T.log[T.log.length-1].gm||''):'',mine=roster(ME).filter(id=>!outSel.includes(id)&&!T.off[id]);
+      let no=E0.add?[E0.add.id]:E0.add2?[E0.add2.a.id,E0.add2.b.id]:[];const said=mine.filter(id=>sn(id).length>=4&&prev.includes(sn(id)));
+      if(prev&&said.length&&said.length<=3)no=said;else if(prev&&no.length&&!no.some(id=>prev.includes(sn(id))))no=T.log.length?[]:no;
+      no=no.filter(id=>!T.off[id]);
+      if(no.length&&!T._noing){no.forEach(id=>T.off[id]=1);save();T._noing=1;let r;try{r=gmReply('who else would you take',code,outSel,inSel,cashM)}finally{T._noing=0}
+        const q=`Understood. ${no.map(nm).join(' and ')} ${no.length>1?'are':'is'} off the table and I will not ask again. `+r;const L=UI.tTalk.log;if(L.length){L[L.length-1].me=text;L[L.length-1].gm=q}return q}}
     const q=gmSay([],'Fair enough. ',['fewer','solo','drop','eat','pair']);T.log.push({me:text,gm:q,q:1});return q}
   /* a question: who do you want, what would it take. He looks at the user's system and at what is already on the table and names players. */
   if(/who (do|would|are|else)|what (do|would|are|will|does) (you|it)|what else|which (player|prospect|pitcher|hitter|one)|name (a|your|the) (player|price|guy)|any(one|body) (you|else)|suggest|what'?s (missing|it going to take)|looking for|interested in|do you (like|want)|how about|what about|would you take|try again|some(one|body) else|another (name|player|option|piece|guy)|other (name|player|option|piece)s?|different (name|player|piece)|give me (a|another) name/.test(tx)){
@@ -2464,6 +2484,9 @@ function evalTrade(code,outSel,inSel,cashM){
         else x.notes.unshift(`they would like out of his contract (${M1(o.d.rem)} left), but you are sending back about as much money`)}
       /* in a real dump they have already agreed to eat some salary coming back: those contracts are not held against the players twice */
       if(full)for(const x of rec)if(established(x.id))x.pts=Math.max(x.pts,.25*gpts(x.g))}}
+  /* money they are unloading: the dumped contracts, plus any other contract in the deal the club reads as clearly more money than production */
+  {const unw=giv.filter(x=>x.dump||(established(x.id)&&x.burden>.3&&remGuar(x.id)>=2e7)).reduce((t,x)=>t+remGuar(x.id),0),back=outSel.reduce((t,id)=>t+remGuar(id),0)+Math.max(0,-cashM)*1e6;
+    R.shedM=unw>0&&back<=.7*unw?Math.max(0,unw-back)/1e6:0;if(!_lite)_dumpAsk=R.shedM>=60?{code,net:R.shedM,front:dumpFront(R.shedM)}:null}
   const X=_lite&&_liteX?_liteX:tradeExtras(code,outSel,inSel,cashM);R.X=X;R.ruleErrs=X.errs;
   /* picks and pool money as pieces: a Competitive Balance pick is about a 45-50 prospect; pool money is small change */
   const pickPiece=p=>({pts:gpts(p.no<=40?49:p.no<=75?46:43),g:p.no<=40?49:p.no<=75?46:43});
@@ -2484,9 +2507,12 @@ function evalTrade(code,outSel,inSel,cashM){
      the money coming off their books counts on the user's side of the deal like a player would: about a grade-45 piece for $14M of relief, 50 for
      $28M, held to 55 at $42M. Sending a contract back shrinks it, which is the other way a club gets out. It is what lets the user ask for a
      prospect WITH the contract. A productive player on a big deal (Devers) is not this: that is the older rule, where they still want a real piece. */
-  R.relief=0;R.reliefM=0;
-  if(R.dump.length&&R.dumpFull){const dead=R.dump.filter(o=>valW(o.id).w<1.5);
-    if(dead.length){const net=Math.max(0,dead.reduce((t,o)=>t+o.rem,0)-R.dumpBack)/1e6;if(net>=8){R.reliefM=net;R.relief=gpts(Math.min(55,40+.36*net))}}}
+  /* owner, 11/29: the same holds for a player who still produces on a contract his club wants out of ("when a team taking on 250M in contracts you
+     aren't getting back front line prospects"): that money counts too, at a sixth of the rate (about a grade-46 piece for $100M, 52 at $200M),
+     so the club unloading it is the one that adds to the deal, not the one that collects. */
+  R.relief=0;R.reliefM=0;R.reliefG=0;
+  if(R.dump.length&&R.dumpFull){const tot=R.dumpRem||1,netAll=Math.max(0,R.dumpRem-R.dumpBack)/1e6,dn=netAll*R.dump.filter(o=>valW(o.id).w<1.5).reduce((t,o)=>t+o.rem,0)/tot,ln=netAll-dn;
+    if(dn>=8||ln>=40){R.reliefM=netAll;R.reliefG=Math.min(57,Math.max(dn>=8?Math.min(55,40+.36*dn):0,ln>=40?Math.min(52,40+.06*ln):0,dn>=8&&ln>=40?40+.36*dn+.06*ln:0));R.relief=gpts(R.reliefG)}}
   R.recv=pkg(all,PW)+Math.max(0,cashPts)+R.relief;R.give=pkg(allG)+Math.max(0,-cashPts);
   {const tk=talkFor(code,outSel,inSel,cashM);if(tk&&tk.bonus&&R.recv>0){R.recv*=1+tk.bonus;R.talk=tk.bonus}}/* the user made his case to the GM (gmReply); never touches rules, payroll, untouchables or the headliner test */
   /* headliners: the best real asset on each side (a contract they're dumping is not a headliner) */
@@ -2509,7 +2535,7 @@ function evalTrade(code,outSel,inSel,cashM){
   /* a club trying to win now will give a top prospect for a star: the headliner test is looser when a prospect goes out and an established 60+ player comes back */
   const starBack=hOut.id&&hIn.id&&!established(hOut.id)&&established(hIn.id)&&hIn.g>=60;
   const slack=((c.win==='rebuild'||c.win==='ascend'||c.win==='retool')&&rec.length>=2?6:4)+(starBack?(c.win==='allin'?4:c.win==='contend'?2:0):0);
-  {const rg=R.relief>0?Math.min(55,40+.36*R.reliefM):0;R.headOK=!hOut.g?true:R.walk?Math.max(hIn.g,rg)>=hOut.g-10:Math.max(hIn.g,rg)>=hOut.g-slack}/* walk year: no need for a player in his class, but one real piece has to lead the return */
+  {const rg=R.relief>0?R.reliefG:0;R.headOK=!hOut.g?true:R.walk?Math.max(hIn.g,rg)>=hOut.g-10:Math.max(hIn.g,rg)>=hOut.g-slack}/* walk year: no need for a player in his class, but one real piece has to lead the return */
   const prem=prof(code).pros==='hoard'?.12:c.win==='rebuild'?.0:.06;
   R.ratio=R.give>0?R.recv/R.give:(R.recv>0||R.give<0?9:0);R.need=R.give>0?R.give*(1+prem):R.give;
   R.pkgOK=R.recv>=R.need&&(R.recv>0||R.give<0);
@@ -2526,7 +2552,7 @@ function evalTrade(code,outSel,inSel,cashM){
   if(R.locked.length||X.errs.length)R.verdict='locked';
   else if(R.budget||R.bigK||R.untouch.length)R.verdict='reject';
   else if(R.headOK&&R.pkgOK&&!R.needMLB)R.verdict='accept';
-  else if(R.ratio>=.75&&Math.max(hIn.g,R.relief>0?Math.min(55,40+.36*R.reliefM):0)>=hOut.g-slack-4)R.verdict='counter';
+  else if(R.ratio>=.75&&Math.max(hIn.g,R.relief>0?R.reliefG:0)>=hOut.g-slack-4)R.verdict='counter';
   else R.verdict='reject';
   /* the prospect they would put in to get the contract taken, chosen from a position where they have more players than jobs */
   R.sweet=null;
@@ -2548,7 +2574,7 @@ function evalTrade(code,outSel,inSel,cashM){
     if(!R.add){const top=src.slice(-14);let best=null;
       const fit=_eatProbe?null:top.map(x=>askFit(x,code));
       for(let i=0;i<top.length;i++)for(let j=i+1;j<top.length;j++){const e=[top[j],top[i]];if(works(e)){const fs=fit?Math.max(-4,Math.min(6,fit[i].s+fit[j].s)):0,t=(top[j].pts+top[i].pts)*(1-.05*fs);if(!best||t<best.t)best={a:top[j],b:top[i],t,why:fit?(fit[j].s>=fit[i].s?[top[j].id,fit[j].why]:[top[i].id,fit[i].why]):null}}}
-      R.add2=best}
+      R.add2=_dumpAsk&&_dumpAsk.code===code&&_dumpAsk.net>=100?null:best}
     /* or take a piece off their side (not their headliner if that's the problem) */
     const tryDrop=giv.length<2?undefined:giv.filter(x=>x!==hOut).sort((a,b)=>a.pts-b.pts).find(x=>{const rest=allG.filter(y=>y!==x);const h=rest.reduce((m,y)=>Math.max(m,y.g),0);return R.recv>=pkg(rest)*(1+prem)&&hIn.g>=h-slack});
     R.drop=tryDrop||null}finally{NEED_AFTER=_na}}
@@ -2816,6 +2842,8 @@ function renderTrade(){
   </div>`:''}`;
 }
 const xl=(E,side)=>((E.X&&E.X.lines)||[]).filter(l=>l.side===side).map(l=>`<div class="kv"><span>${esc(l.n)} <span class="hint">${esc(l.notes.join(' · '))}</span></span></div>`).join('');
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-nothim],[data-nothimx]');if(!t)return;e.preventDefault();e.stopPropagation();
+  const [code,id]=(t.dataset.nothim||t.dataset.nothimx).split('|');if(t.dataset.nothim)tNoOf(code)[id]=1;else delete tNoOf(code)[id];UI.tTalk=null;save();render()},true);
 function verdictHTML(E){
   const T=D.teams[E.code],V={accept:['ACCEPTED','good'],counter:['CLOSE: THEY WANT MORE','warn'],reject:['REJECTED','bad'],locked:['NOT ALLOWED','bad']}[E.verdict];
   const nm=x=>`<b>${esc(P[x.id].n)}</b>`;
@@ -2838,13 +2866,15 @@ function verdictHTML(E){
     const cap1=t=>t.charAt(0).toUpperCase()+t.slice(1);
     const whyAsk=E.pull?'':E.add?(E.addWhy?` Why him: ${esc(E.addWhy)}.`:` He is the smallest piece in your system that closes the gap.`):E.add2&&E.add2.why&&E.add2.why[1]?` ${esc(P[E.add2.why[0]].n)} is the one they are after: ${esc(E.add2.why[1])}.`:'';
     const drop=whyAsk+(E.drop?` Or take ${nm(E.drop)} out of their side.`:'')+(E.eat?` Or eat ${M(E.eat.m*1e6)} of the ${M(E.eat.rem)} left on ${esc(P[E.eat.id].n)}'s contract (enter it as cash) and it works.`:'');
-    msg=lead+why+fix+drop}
+    const noBtn=!pull&&ask?' '+(E.add?[E.add]:[E.add2.a,E.add2.b]).map(x=>`<button class="btn sm" data-nothim="${E.code}|${x.id}" style="margin:2px 0">Not ${esc(sn(x.id))}</button>`).join(' '):'';
+    msg=lead+why+fix+noBtn+drop}
   const chk=(E.checks||[]).map(([t,ok])=>`<span class="tchk ${ok?'ok':'no'}">${ok?'✓':'✗'} ${esc(t)}</span>`).join('');
   return `<div class="verdictbox ${V[1]}">
     <div class="vhead"><span class="vtag ${V[1]}">${V[0]}</span><span class="hint">${esc(T.name)} · ${WIN_LABEL[E.ctx.win]} · ${MKT_LABEL[E.ctx.mkt]}</span></div>
     ${prof(E.code).note?`<p class="hint" style="margin:4px 0 0">Front office: ${esc(prof(E.code).note)}</p>`:''}
     <p style="margin:6px 0">${msg}</p>${E.verdict!=='locked'&&E.consent&&E.consent.length?`<p class="hint" style="margin:0 0 6px">${E.consent.map(esc).join(' ')}</p>`:''}
     ${chk&&E.verdict!=='locked'?`<div class="tchks">${chk}</div>`:''}
+    ${(()=>{const N=Object.keys((S.tNo&&S.tNo[E.code])||{}).filter(id=>P[id]&&isMets(id));return N.length?`<p class="hint" style="margin:6px 0 0">You told the ${esc(T.name)} no on: ${N.map(id=>`<b>${esc(P[id].n)}</b> <a href="#" data-nothimx="${E.code}|${id}">put back</a>`).join(' · ')}. They will not ask for ${N.length>1?'them':'him'} again.</p>`:''})()}
     ${E.sel?gmTalkHTML(E,E.code,E.sel[0],E.sel[1],E.sel[2]):''}
     <details><summary>How the ${esc(T.name)} see each player</summary>
       <div class="subh">They get</div>${E.rec.map(line).join('')}${xl(E,'rec')}${E.rec.length||xl(E,'rec')?'':'<span class="hint">nothing</span>'}
@@ -4250,7 +4280,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261129132821';
+const BUILD='20261129184733';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
