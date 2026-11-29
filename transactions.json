@@ -4175,7 +4175,7 @@
    "src": "https://www.mlbtraderumors.com/2026/11/pirates-trade-henry-davis-to-diamondbacks.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-27",
    "type": "sign",
    "summary": "Blue Jays sign 2B Jazz Chisholm Jr.: 1 yr plus a $16M 2028 player option, $34.5M guaranteed (Jeff Passan, ESPN); if he declines, it becomes a $40M club option",
@@ -4192,7 +4192,8 @@
      "2028": 16000000,
      "2029": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951396
   },
   {
    "sid": 951282,
@@ -4916,6 +4917,7 @@
   951361,
   951364,
   951387,
-  951388
+  951388,
+  951396
  ]
 }
