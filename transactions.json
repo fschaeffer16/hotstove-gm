@@ -4558,9 +4558,28 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign",
+   "summary": "Rangers To Sign Cedric Mullins",
+   "name": "Cedric Mullins",
+   "team": "TEX",
+   "pos": "CF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 3750000,
+    "desc": "1 yr, $3.75M (2027-27)",
+    "yrs": {
+     "2027": 3750000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-29T16:10:44Z",
+ "live": "2026-11-29T17:51:10Z",
  "seen_sids": [
   950119,
   950220,
