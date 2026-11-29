@@ -4475,16 +4475,16 @@
    "src": "https://www.mlbtraderumors.com/2026/11/blue-jays-sign-omar-martinez-to-minors-contract.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "extend",
-   "summary": "Mets extend RF Carson Benge: 8 yrs, $130M (Jon Heyman, NY Post; confirmed by Jeff Passan, ESPN). A reported $10M is deferred (HotTakes, citing Heyman); payout years not reported.",
+   "summary": "Mets extend RF Carson Benge: 8 yrs, $130M (2027-34) with a $26M club option for 2035 and no opt-outs (Jon Heyman, NY Post; confirmed by Jeff Passan, ESPN, and Anthony DiComo, MLB.com). About $10M is deferred (Heyman); payout years not reported.",
    "name": "Carson Benge",
    "team": "NYM",
    "pos": "RF",
-   "status": "reported",
    "contract": {
     "aav": 16250000,
-    "desc": "8 yr, $130M extension (2027-34 assumed); year-by-year salaries not reported, shown evenly. About $10M reportedly deferred, payout terms not reported, so the CBT AAV is shown at face value until the present value is known.",
+    "desc": "8 yr, $130M extension (2027-34) plus a $26M 2035 club option (buyout not reported; the option doesn't count toward the CBT unless exercised). Year-by-year salaries not reported, shown evenly. About $10M deferred, payout terms not reported, so the CBT AAV is shown at face value until the present value is known.",
     "yrs": {
      "2027": 16250000,
      "2028": 16250000,
@@ -4497,17 +4497,17 @@
      "2035": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html; https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-29",
    "type": "sign_minor",
-   "summary": "Mets To Sign Leody Taveras To Minor League Deal",
+   "summary": "Mets signed OF Leody Taveras to a minor league deal with an invite to big league camp (Mike Rodriguez, Rompiendo Sports, first; Joel Sherman, NY Post, via MLBTR).",
    "name": "Leody Taveras",
    "team": "NYM",
    "pos": "CF/RF/LF",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html",
-   "status": "reported"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html"
   },
   {
    "status": "reported",
@@ -4530,53 +4530,103 @@
    }
   },
   {
+   "status": "reported",
    "date": "2026-11-29",
    "type": "sign",
-   "summary": "Rangers To Sign Shota Imanaga",
+   "summary": "Rangers sign LHP Shota Imanaga: 3 yrs, $51M, pending a physical (Stephen Hawkins, AP, citing a person with knowledge of the deal; Jesse Rogers, ESPN, first; Ken Rosenthal, The Athletic, had it slightly above $48M; confirmed to MLB.com's Mark Feinsand). Ex-Cubs All-Star had a 3.77 ERA in 32 starts (174 1/3 IP) in 2026. Not yet official.",
    "name": "Shota Imanaga",
    "team": "TEX",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
-   "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 17000000,
+    "desc": "3 yr, $51M (2027-29) per AP; year-by-year salaries not reported, so $51M is spread evenly. No options, bonus or deferrals reported.",
+    "yrs": {
+     "2027": 17000000,
+     "2028": 17000000,
+     "2029": 17000000,
+     "2030": "FREE AGENT"
+    }
+   },
+   "src": "Jesse Rogers, ESPN; Ken Rosenthal, The Athletic; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html ; MLB.com https://www.mlb.com/news/shota-imanaga-rangers-contract ; AP via Yahoo Sports https://sports.yahoo.com/mlb/articles/shota-imanaga-agrees-51-million-164836481.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-29",
    "type": "sign",
-   "summary": "Reds To Sign Enyel De Los Santos",
+   "summary": "Reds sign RHP Enyel De Los Santos: 1 yr, $2.6M with a mutual option for 2028 valued at $3.6M (Novato Sports, via MLBTR). Buyout not reported; the mutual option doesn't count toward the CBT unless exercised, so the CBT AAV is $2.6M for now.",
    "name": "Enyel De Los Santos",
    "team": "CIN",
    "pos": "RP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 2600000,
-    "desc": "1 yr, $2.6M (2027-27)",
+    "desc": "1 yr, $2.6M (2027) plus a $3.6M 2028 mutual option (buyout not reported)",
     "yrs": {
      "2027": 2600000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-29",
    "type": "sign",
-   "summary": "Rangers To Sign Cedric Mullins",
+   "summary": "Rangers sign CF Cedric Mullins: 1 yr, $3.75M (Ken Rosenthal, The Athletic; Evan Grant, Dallas Morning News, first had them nearing a deal; via MLBTR). Gives Texas a center fielder while Evan Carter recovers from surgery.",
    "name": "Cedric Mullins",
    "team": "TEX",
    "pos": "CF",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 3750000,
-    "desc": "1 yr, $3.75M (2027-27)",
+    "desc": "1 yr, $3.75M (2027)",
     "yrs": {
      "2027": 3750000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "summary": "Tigers signed RHP Gregory Santos to a minor league deal with an invite to big league camp (Francys Romero, via MLBTR). He elected free agency from the Giants organization in July.",
+   "name": "Gregory Santos",
+   "team": "DET",
+   "pos": "RHP",
+   "src": "https://www.mlbtraderumors.com/2026/11/tigers-sign-gregory-santos-to-minor-league-deal.html",
+   "status": "reported"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-29",
+   "type": "sign",
+   "summary": "Rangers sign OF/1B Luke Raley: 1 yr (Jon Heyman, NY Post; Robert Murray, FanSided, first had the sides making progress; via MLBTR). Salary not yet reported, so no CBT number yet. Seattle non-tendered him Nov. 20; he's a DH option for Texas, and his August flexor tendon surgery could come up in the physical.",
+   "name": "Luke Raley",
+   "team": "TEX",
+   "pos": "OF",
+   "forty": true,
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-29",
+   "type": "sign",
+   "summary": "Reds sign RHP Jimmy Herget to a major league deal worth $1.5M (Robert Murray, FanSided; salary per Mark Feinsand, MLB.com; via MLBTR). Length not stated, treated as 1 yr. Colorado non-tendered him Nov. 20; second Reds bullpen add of the day after Enyel De Los Santos.",
+   "name": "Jimmy Herget",
+   "team": "CIN",
+   "pos": "RHP",
+   "forty": true,
+   "contract": {
+    "aav": 1500000,
+    "desc": "1 yr, $1.5M (2027); years not reported, assumed one",
+    "yrs": {
+     "2027": 1500000,
+     "2028": "FREE AGENT"
+    }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html"
   }
  ],
  "live": "2026-11-29T17:51:10Z",

@@ -296,13 +296,12 @@
   "TEX": {
    "wants": [
     "RP",
-    "SP",
     "OF",
     "C",
     "1B"
    ],
    "shedding": true,
-   "note": "Third straight losing season; Chris Young says payroll stays near $190M and he is very open-minded on trades, including stars. Reported to be exploring a way out of part of Corey Seager's contract. With Carter, Nimmo and Osuna all left-handed, Texas wants a right-handed platoon outfield bat; signed OF Bryce Johnson to a minor league deal (Darragh McDonald, MLBTR, 11/26).",
+   "note": "Third straight losing season; Chris Young says payroll stays near $190M and he is very open-minded on trades, including stars. Reported to be exploring a way out of part of Corey Seager's contract. With Carter, Nimmo and Osuna all left-handed, Texas wants a right-handed platoon outfield bat; signed OF Bryce Johnson to a minor league deal (Darragh McDonald, MLBTR, 11/26). Signed ex-Mariner OF/1B Luke Raley to a 1-yr deal as a DH option (Heyman, NY Post; Murray, FanSided, 11/29). Signed LHP Shota Imanaga (3 yrs, $51M; AP; Jesse Rogers, ESPN, 11/29). Signed CF Cedric Mullins (1 yr, $3.75M; Rosenthal, The Athletic, 11/29) to cover CF while Carter recovers.",
    "win": "retool",
    "src": [
     "https://www.mlb.com/news/rangers-could-consider-trading-corey-seager-other-stars",
@@ -382,7 +381,7 @@
     "RP",
     "3B"
    ],
-   "note": "Still rebuilding under Chaim Bloom with a bottom-three payroll; wants veteran pitchers on 1-2 year deals who eat innings and could be deadline chips, and is not moving urgently (Rosenthal, Woo, Sammon, The Athletic, via MLBTR, 11/28). Checked in on SPs Imanaga, Mize and Bieber; relief targets include A.J. Minter and Andrew Kittredge (Goold, Post-Dispatch, via MLBTR). Morosi (MLB Network) expects Nick Pivetta or a comparable starter to sign with St. Louis soon (via MLB.com, 11/27). Signed SP Griffin Canning (1 yr, $3.25M; Passan, ESPN, 11/28).",
+   "note": "Still rebuilding under Chaim Bloom with a bottom-three payroll; wants veteran pitchers on 1-2 year deals who eat innings and could be deadline chips, and is not moving urgently (Rosenthal, Woo, Sammon, The Athletic, via MLBTR, 11/28). Checked in on SPs Imanaga (signed with TEX 11/29), Mize and Bieber; relief targets include A.J. Minter and Andrew Kittredge (Goold, Post-Dispatch, via MLBTR). Morosi (MLB Network) expects Nick Pivetta or a comparable starter to sign with St. Louis soon (via MLB.com, 11/27). Signed SP Griffin Canning (1 yr, $3.25M; Passan, ESPN, 11/28).",
    "win": "rebuild",
    "src": [
     "https://www.mlbtraderumors.com/2026/11/cardinals-reportedly-turned-away-trade-interest-in-burleson-winn.html",
@@ -463,7 +462,7 @@
     "SP",
     "RP"
    ],
-   "note": "Finished last, but Krall says no rebuild and the aim is to contend in 2027; wants starting pitching, a No. 1 catcher and bullpen help, and is open to trading veterans. Filled catcher by re-signing Tyler Stephenson (3 yr, $30M, Passan, ESPN, 11/24). Still needs a back-end reliever, a rotation upgrade and a multi-position infielder (MLBTR, 11/24); ownership had not set a 2027 budget (Wittenmyer, Cincinnati Enquirer). Added SP Frankie Montas (1 yr, $5M, Heyman, NY Post, 11/28).",
+   "note": "Finished last, but Krall says no rebuild and the aim is to contend in 2027; wants starting pitching, a No. 1 catcher and bullpen help, and is open to trading veterans. Filled catcher by re-signing Tyler Stephenson (3 yr, $30M, Passan, ESPN, 11/24). Still needs a back-end reliever, a rotation upgrade and a multi-position infielder (MLBTR, 11/24); ownership had not set a 2027 budget (Wittenmyer, Cincinnati Enquirer). Added SP Frankie Montas (1 yr, $5M, Heyman, NY Post, 11/28). Added RHP reliever Enyel De Los Santos (1 yr, $2.6M plus 2028 mutual option; Novato Sports via MLBTR, 11/29). Added RHP reliever Jimmy Herget (MLB deal, $1.5M; Murray, FanSided; Feinsand, MLB.com, 11/29).",
    "win": "retool",
    "src": [
     "https://www.fox19.com/2026/11/11/reds-news-notes-mlb-gm-meetings/",
@@ -497,7 +496,7 @@
     "OF"
    ],
    "shedding": false,
-   "note": "Signed Skubal (9/$450M), Goldschmidt (1/$8M, 1B platoon with Jared Young) and LHP reliever Alex Vesia (3/$39M; Sammon, The Athletic, 11/28); extended RF Carson Benge (8/$130M; Heyman, NY Post, 11/28); still want relievers, a 1B/DH bat and possibly a starter, now more opportunistically: McLean and Christian Scott are locked in, the last two spots open to Manaea, Senga, Megill, Thornton and Tong (Sammon, The Athletic, 11/26). Want a right-handed bench outfielder, since Soto, Ewing and Benge all hit lefty (Sammon; Rosenthal, The Athletic). Earlier talks with Mahle (re-signed with ATL 11/28), Boyd and Imanaga (Sammon, 11/24); interested in Tyler Austin (Sherman, NY Post), Michael King (MLB.com, 11/24); Chisholm signing with Toronto (11/27).",
+   "note": "Signed Skubal (9/$450M), Goldschmidt (1/$8M, 1B platoon with Jared Young) and LHP reliever Alex Vesia (3/$39M; Sammon, The Athletic, 11/28); extended RF Carson Benge (8/$130M; Heyman, NY Post, 11/28); still want relievers, a 1B/DH bat and possibly a starter, now more opportunistically: McLean and Christian Scott are locked in, the last two spots open to Manaea, Senga, Megill, Thornton and Tong (Sammon, The Athletic, 11/26). Want a right-handed bench outfielder, since Soto, Ewing and Benge all hit lefty (Sammon; Rosenthal, The Athletic). Earlier talks with Mahle (re-signed with ATL 11/28), Boyd and Imanaga (signed with TEX 11/29) (Sammon, 11/24); interested in Tyler Austin (Sherman, NY Post), Michael King (MLB.com, 11/24); Chisholm signing with Toronto (11/27).",
    "src": [
     "https://www.mlbtraderumors.com/2026/09/offseason-outlook-new-york-mets-16.html",
     "https://www.mlbtraderumors.com/2026/11/mets-rumors-tarik-skubal-meeting-free-agent.html",
@@ -522,7 +521,7 @@
    "name": "Dylan Crews",
    "team": "WSN",
    "status": "available",
-   "note": "The Nationals are taking calls on him; a deal would likely bring back pitching",
+   "note": "The Nationals are taking calls on him; Washington is believed to want young, controllable starting pitching in return (The Athletic, via CBS Sports, 11/29)",
    "src": "https://www.mlbtraderumors.com/2026/11/nationals-fielding-trade-interest-in-dylan-crews.html"
   },
   {
@@ -1468,6 +1467,14 @@
   "MLB.com: Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves (11/28) https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
   "MLBTR: The Latest On Seiya Suzuki's Market (Nicholson-Smith, Sportsnet; Rosenthal/Woo/Sammon, The Athletic; Jesse Rogers, ESPN; 11/28) https://www.mlbtraderumors.com/2026/11/the-latest-on-seiya-suzukis-market.html",
   "MLBTR: Twins To Sign Edmundo Sosa (Passan, ESPN; Heyman, NY Post; 11/28) https://www.mlbtraderumors.com/2026/11/twins-to-sign-edmundo-sosa.html",
-  "On SI: Cardinals shopping 2 'expendable' catchers before lockout (citing Rosenthal/Sammon/Woo, The Athletic; 11/28) https://www.si.com/mlb/cardinals/onsi/cardinals-shopping-2-expendable-catchers-before-mlb-lockout-pat3"
+  "On SI: Cardinals shopping 2 'expendable' catchers before lockout (citing Rosenthal/Sammon/Woo, The Athletic; 11/28) https://www.si.com/mlb/cardinals/onsi/cardinals-shopping-2-expendable-catchers-before-mlb-lockout-pat3",
+  "MLB Data Warehouse news feed, Nov. 29, 2026 (Raley/Rangers: Murray, FanSided; Grant, DMN)",
+  "MLBTR: Rangers To Sign Shota Imanaga (Jesse Rogers, ESPN; Rosenthal, The Athletic; 11/29) https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
+  "MLBTR: Rangers To Sign Luke Raley (Heyman, NY Post; Murray, FanSided; 11/29) https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+  "MLBTR: Reds To Sign Enyel De Los Santos (Novato Sports; 11/29) https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html",
+  "AP (Stephen Hawkins): Shota Imanaga agrees to a $51 million, 3-year contract with the Rangers (11/29) https://sports.yahoo.com/mlb/articles/shota-imanaga-agrees-51-million-164836481.html",
+  "CBS Sports MLB live blog, Nov. 29, 2026 (Crews: The Athletic) https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+  "MLBTR: Rangers To Sign Cedric Mullins (Rosenthal, The Athletic; 11/29) https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html",
+  "MLBTR: Reds, Jimmy Herget Agree To Major League Deal (Murray, FanSided; Feinsand, MLB.com; 11/29) https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html"
  ]
 }
