@@ -3327,15 +3327,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/pirates-to-re-sign-noah-murdock.html"
   },
   {
+   "status": "reported",
+   "sid": 951364,
    "date": "2026-11-24",
    "type": "sign_minor",
    "name": "Eddys Leonard",
    "team": "NYM",
    "pos": "INF",
    "summary": "Mets sign INF Eddys Leonard to a minor league deal with a spring training invite (Will Sammon, The Athletic)",
-   "src": "https://www.mlbtraderumors.com/2026/11/mets-sign-infielder-eddys-leonard.html",
-   "status": "official",
-   "sid": 951364
+   "src": "https://www.mlbtraderumors.com/2026/11/mets-sign-infielder-eddys-leonard.html"
   },
   {
    "type": "sign_minor",
@@ -3514,6 +3514,28 @@
    "status": "official"
   },
   {
+   "type": "sign_minor",
+   "name": "Connor Brogdon",
+   "team": "DET",
+   "pos": "RHP",
+   "date": "2026-11-24",
+   "summary": "Detroit Tigers signed free agent RHP Connor Brogdon to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951357,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Matt Canterino",
+   "team": "NYM",
+   "pos": "RHP",
+   "date": "2026-11-24",
+   "summary": "New York Mets signed free agent RHP Matt Canterino to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951361,
+   "status": "official"
+  },
+  {
    "status": "official",
    "sid": 951124,
    "date": "2026-11-25",
@@ -3643,13 +3665,14 @@
   },
   {
    "status": "official",
+   "sid": 951339,
    "date": "2026-11-25",
    "type": "sign",
-   "summary": "Orioles re-sign OF Luis Robert Jr.: 1 yr, $12M (Passan, ESPN); the club had declined his $20M option. Expected to be the everyday center fielder",
+   "summary": "Orioles re-sign OF Luis Robert Jr.: 1 yr, $12M (Passan, ESPN); the club had declined his $20M option. Expected to be the everyday center fielder. Made official Nov. 28 (club announcement; MLB transaction log).",
    "name": "Luis Robert Jr.",
    "team": "BAL",
    "pos": "CF/LF",
-   "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/orioles-luis-robert-jr-reportedly-finalizing-contract.html",
+   "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/orioles-luis-robert-jr-reportedly-finalizing-contract.html; https://www.mlbtraderumors.com/2026/11/orioles-designate-braden-nett-for-assignment.html",
    "forty": true,
    "contract": {
     "aav": 12000000,
@@ -3658,8 +3681,7 @@
      "2027": 12000000,
      "2028": "FREE AGENT"
     }
-   },
-   "sid": 951339
+   }
   },
   {
    "status": "reported",
@@ -3711,7 +3733,8 @@
    "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/tigers-to-sign-kevin-gausman.html"
   },
   {
-   "status": "official",
+   "status": "reported",
+   "sid": 951388,
    "date": "2026-11-25",
    "type": "sign",
    "summary": "Guardians re-sign LHP Foster Griffin: 3 yrs, $48M (Talk Nats first; Robert Murray, FanSided, terms); acquired from Washington at the deadline. Cleveland's 40-man is full, a corresponding move is needed",
@@ -3729,8 +3752,7 @@
      "2030": "FREE AGENT"
     }
    },
-   "src": "Robert Murray, FanSided; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/guardians-to-sign-foster-griffin.html",
-   "sid": 951388
+   "src": "Robert Murray, FanSided; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/guardians-to-sign-foster-griffin.html"
   },
   {
    "status": "official",
@@ -4016,6 +4038,17 @@
    "status": "official"
   },
   {
+   "type": "sign_minor",
+   "name": "Dominic Fletcher",
+   "team": "CIN",
+   "pos": "RF",
+   "date": "2026-11-25",
+   "summary": "Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951355,
+   "status": "official"
+  },
+  {
    "status": "official",
    "date": "2026-11-26",
    "type": "sign",
@@ -4067,15 +4100,15 @@
    "status": "reported"
   },
   {
+   "status": "reported",
+   "sid": 951353,
    "date": "2026-11-26",
    "type": "sign_minor",
    "name": "Charlie Barnes",
    "team": "ATL",
    "pos": "LHP",
    "summary": "Braves agreed to a minor league deal with LHP Charlie Barnes, with an invite to big league camp (Jon Heyman, NY Post, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/11/braves-agree-to-minor-league-deals-with-michael-helman-charlie-barnes.html",
-   "status": "official",
-   "sid": 951353
+   "src": "https://www.mlbtraderumors.com/2026/11/braves-agree-to-minor-league-deals-with-michael-helman-charlie-barnes.html"
   },
   {
    "date": "2026-11-26",
@@ -4196,9 +4229,10 @@
   },
   {
    "status": "official",
+   "sid": 951340,
    "date": "2026-11-27",
    "type": "sign",
-   "summary": "Diamondbacks sign RHP Kona Takahashi: 1 yr, $3M (multiple reports via ESPN; Robert Murray, FanSided, and Will Sammon, The Athletic, first had the deal). He's 29 and spent nine seasons with Seibu.",
+   "summary": "Diamondbacks sign RHP Kona Takahashi: 1 yr, $3M (multiple reports via ESPN; Robert Murray, FanSided, and Will Sammon, The Athletic, first had the deal). He's 29 and spent nine seasons with Seibu. Now official per a Diamondbacks press release (MLBTR, 11/28).",
    "name": "Kona Takahashi",
    "team": "ARI",
    "pos": "SP",
@@ -4211,14 +4245,13 @@
      "2027": 3000000,
      "2028": "FREE AGENT"
     }
-   },
-   "sid": 951340
+   }
   },
   {
    "status": "reported",
    "date": "2026-11-27",
    "type": "sign",
-   "summary": "Twins sign UT Ryan Fitzgerald to a major league deal (Ken Rosenthal, The Athletic, via MLBTR); terms not yet reported, so no CBT number yet. Minnesota has open 40-man spots, so no corresponding move is needed. He debuted with the Twins in 2025 before the Dodgers claimed him.",
+   "summary": "Twins sign UT Ryan Fitzgerald to a major league deal (Ken Rosenthal, The Athletic, via MLBTR); terms not yet reported, so no CBT number yet. Minnesota has open 40-man spots, so no corresponding move is needed. He debuted with the Twins in 2025 before the Dodgers claimed him. It is a split contract (Aaron Gleeman, via MLBTR, 11/28); salary still not reported.",
    "name": "Ryan Fitzgerald",
    "team": "MIN",
    "pos": "UT",
@@ -4226,61 +4259,69 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-sign-ryan-fitzgerald-to-major-league-deal.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Cubs To Sign Hiromi Itoh",
+   "summary": "Cubs agree with NPB RHP Hiromi Itoh, posted by Nippon-Ham, pending a physical (Robert Murray, FanSided; confirmed by ESPN and MLB.com sources). Terms not yet reported, so no CBT number; the posting fee doesn't count toward the CBT.",
    "name": "Hiromi Itoh",
    "team": "CHC",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cubs-to-sign-hiromi-itoh.html",
-   "status": "reported",
+   "src": "MLB.com (Jordan Bastian) https://www.mlb.com/news/hiromi-itoh-deal-cubs ; MLBTR https://www.mlbtraderumors.com/2026/11/cubs-to-sign-hiromi-itoh.html",
    "forty": true
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Cubs To Sign Ryan Yarbrough",
+   "summary": "Cubs sign LHP Ryan Yarbrough: 1 yr, $2.5M with a $3.5M 2028 club option (Joel Sherman, NY Post, via MLBTR); Robert Murray (FanSided) first reported the agreement Nov. 27.",
    "name": "Ryan Yarbrough",
    "team": "CHC",
-   "pos": "SP",
+   "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cubs-to-sign-ryan-yarbrough.html",
-   "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 2500000,
+    "desc": "1 yr, $2.5M (2027) with a $3.5M club option for 2028 (Sherman, NY Post); buyout not reported, so the CBT AAV is $2.5M for now. Club options don't count until exercised.",
+    "yrs": {
+     "2027": 2500000,
+     "2028": "FREE AGENT"
+    }
+   }
   },
   {
+   "status": "official",
+   "sid": 951338,
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Braves Sign Tyler Mahle",
+   "summary": "Braves re-sign RHP Tyler Mahle: 2 yrs, $40M, $20M salary each season (Ken Rosenthal, The Athletic; club announced). MLBTR had him No. 14 among free agents; the Mets were the only other club publicly linked.",
    "name": "Tyler Mahle",
    "team": "ATL",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html",
-   "status": "official",
    "forty": true,
    "contract": {
     "aav": 20000000,
-    "desc": "2 yr, $40M (2027-28)",
+    "desc": "2 yr, $40M (2027-28), $20M salary each year (club announcement via MLBTR); no deferrals or options reported",
     "yrs": {
      "2027": 20000000,
      "2028": 20000000,
      "2029": "FREE AGENT"
     }
    },
-   "sid": 951338
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html ; MLB.com https://www.mlb.com/news/tyler-mahle-braves-contract"
   },
   {
+   "status": "official",
+   "sid": 951341,
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Braves Re-Sign Mauricio Dubon",
+   "summary": "Braves re-sign UT Mauricio Dubón: 3 yrs, $30M, $10M salary each season (club announced, via MLBTR). Atlanta had an open 40-man spot, so no corresponding move was needed.",
    "name": "Mauricio Dubón",
    "team": "ATL",
    "pos": "2B/SS/OF",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
-   "status": "official",
    "forty": true,
    "contract": {
     "aav": 10000000,
-    "desc": "3 yr, $30M (2027-29)",
+    "desc": "3 yr, $30M (2027-29), $10M each year; no options, bonus or deferrals reported",
     "yrs": {
      "2027": 10000000,
      "2028": 10000000,
@@ -4288,52 +4329,59 @@
      "2030": "FREE AGENT"
     }
    },
-   "sid": 951341
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "White Sox Sign Nick Martinez",
+   "summary": "White Sox sign RHP Nick Martinez: 2 yrs, $44M, no opt-outs (Jon Heyman, NY Post; Bob Nightengale, USA Today; ESPN sources). MLBTR had him No. 19 among free agents; first-time All-Star with the Rays in 2026. Third big rotation move for Chicago after Dustin May and the Castillo/Martin trade.",
    "name": "Nick Martinez",
    "team": "CHW",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 22000000,
-    "desc": "2 yr, $44M (2027-28)",
+    "desc": "2 yr, $44M (2027-28), no opt-outs; year-by-year split not reported, spread evenly",
     "yrs": {
      "2027": 22000000,
      "2028": 22000000,
      "2029": "FREE AGENT"
     }
-   }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Cardinals To Sign Griffin Canning",
+   "summary": "Cardinals sign RHP Griffin Canning: 1 yr, $3.25M (Jeff Passan, ESPN; salary per Mark Feinsand, MLB.com). He made 11 starts and 19 relief outings for San Diego in 2026 (5.68 ERA, 88 2/3 IP).",
    "name": "Griffin Canning",
    "team": "STL",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html",
-   "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 3250000,
+    "desc": "1 yr, $3.25M (2027)",
+    "yrs": {
+     "2027": 3250000,
+     "2028": "FREE AGENT"
+    }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Blue Jays To Sign Adrian Morejon",
+   "summary": "Blue Jays sign LHP Adrian Morejón: 5 yrs, $115M, a record for a reliever (reported, not yet official)",
    "name": "Adrian Morejon",
    "team": "TOR",
    "pos": "RP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 23000000,
-    "desc": "5 yr, $115M (2027-31)",
+    "desc": "5 yr, $115M (2027-31), incl. $15M signing bonus (Passan, ESPN). Yearly salaries, deferrals and options not reported; spread evenly, CBT AAV $23M. Declined SDP's QO.",
     "yrs": {
      "2027": 23000000,
      "2028": 23000000,
@@ -4342,17 +4390,18 @@
      "2031": 23000000,
      "2032": "FREE AGENT"
     }
-   }
+   },
+   "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Mets To Sign Alex Vesia",
+   "summary": "Mets sign LHP Alex Vesia: 3 yrs, $39M (Will Sammon, The Athletic, via MLBTR); left-handed reliever from the Dodgers. Options, deferrals not reported.",
    "name": "Alex Vesia",
    "team": "NYM",
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 13000000,
@@ -4366,48 +4415,23 @@
    }
   },
   {
-   "type": "sign_minor",
-   "name": "Connor Brogdon",
-   "team": "DET",
-   "pos": "RHP",
-   "date": "2026-11-24",
-   "summary": "Detroit Tigers signed free agent RHP Connor Brogdon to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 951357,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Matt Canterino",
-   "team": "NYM",
-   "pos": "RHP",
-   "date": "2026-11-24",
-   "summary": "New York Mets signed free agent RHP Matt Canterino to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 951361,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Dominic Fletcher",
-   "team": "CIN",
-   "pos": "RF",
-   "date": "2026-11-25",
-   "summary": "Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 951355,
-   "status": "official"
-  },
-  {
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Reds To Sign Frankie Montas",
+   "summary": "Reds sign RHP Frankie Montas: 1 yr, $5M with up to $4.5M more in incentives (Jon Heyman, NY Post, via MLBTR).",
    "name": "Frankie Montas",
    "team": "CIN",
    "pos": "SP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
    "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 5000000,
+    "desc": "1 yr, $5M (2027), plus up to $4.5M in incentives (Heyman, NY Post, via MLBTR); incentives are not counted until earned",
+    "yrs": {
+     "2027": 5000000,
+     "2028": "FREE AGENT"
+    }
+   }
   },
   {
    "type": "dfa",
@@ -4419,6 +4443,61 @@
    "src": "MLB Stats API",
    "sid": 951387,
    "status": "official"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-28",
+   "type": "sign_minor",
+   "summary": "Brewers signed RHP Christian Montes De Oca to a minor league deal with an invite to big league camp (Adam McCalvy, MLB.com, via MLBTR). The Diamondbacks outrighted him off their 40-man in Nov. 2025.",
+   "name": "Christian Montes De Oca",
+   "team": "MIL",
+   "pos": "RHP",
+   "src": "https://www.mlbtraderumors.com/2026/11/brewers-sign-christian-montes-de-oca-to-minors-contract.html"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "dfa",
+   "name": "Braden Nett",
+   "team": "BAL",
+   "pos": "RHP",
+   "summary": "Orioles designated RHP Braden Nett for assignment to clear a 40-man spot for Luis Robert Jr., whose 1-yr, $12M deal is now official (club announcement, via MLBTR). Baltimore claimed him from the A's Nov. 19; he has never been outrighted, so he can't refuse an outright if he clears waivers.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/orioles-designate-braden-nett-for-assignment.html",
+   "status": "official"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-28",
+   "type": "sign_minor",
+   "summary": "Blue Jays signed C Omar Martinez to a minor league deal with an invite to big league camp (Jon Heyman, NY Post, via MLBTR). He debuted with the Angels in May 2026 and was outrighted in June.",
+   "name": "Omar Martinez",
+   "team": "TOR",
+   "pos": "C",
+   "src": "https://www.mlbtraderumors.com/2026/11/blue-jays-sign-omar-martinez-to-minors-contract.html"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "extend",
+   "summary": "Mets extend RF Carson Benge: 8 yrs, $130M (Jon Heyman, NY Post; confirmed by Jeff Passan, ESPN). A reported $10M is deferred (HotTakes, citing Heyman); payout years not reported.",
+   "name": "Carson Benge",
+   "team": "NYM",
+   "pos": "RF",
+   "status": "reported",
+   "contract": {
+    "aav": 16250000,
+    "desc": "8 yr, $130M extension (2027-34 assumed); year-by-year salaries not reported, shown evenly. About $10M reportedly deferred, payout terms not reported, so the CBT AAV is shown at face value until the present value is known.",
+    "yrs": {
+     "2027": 16250000,
+     "2028": 16250000,
+     "2029": 16250000,
+     "2030": 16250000,
+     "2031": 16250000,
+     "2032": 16250000,
+     "2033": 16250000,
+     "2034": 16250000,
+     "2035": "FREE AGENT"
+    }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
   }
  ],
  "live": "2026-11-28T23:47:28Z",
