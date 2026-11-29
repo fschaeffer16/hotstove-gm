@@ -3080,14 +3080,14 @@ function renderRank(){if(!MX||!MX.own)return `<div><h2 style="margin-top:0">Our 
    MX.wm[mlb id][season][group] = [whiffs, miss distance, early %, on time %, late %, over %, lined up %, under %, flailed %, tied up %];
    group FF = fastballs, CH = offspeed, CU = breaking balls. Each line is set beside the average of the hitters in the file. */
 let _wmA=null;
-function whiffHTML(id){const p=P[id];if(!p||p.p||!MX||!MX.wm)return '';const mid=p.mx||((metaOf(id)||{}).id),all=mid&&MX.wm[mid];if(!all)return '';const Y=Object.keys(all).sort((a,b)=>b-a)[0],W=all[Y];
-  if(!_wmA)_wmA={};const avg=g=>{const K=Y+g;if(_wmA[K])return _wmA[K];const s=[0,0,0,0,0,0,0,0,0,0];let n=0;for(const m in MX.wm){const a=MX.wm[m][Y]&&MX.wm[m][Y][g];if(!a)continue;n+=a[0];for(let i=1;i<10;i++)s[i]+=(a[i]||0)*a[0]}return _wmA[K]=s.map(v=>n?v/n:0)};
+function whiffHTML(id){const p=P[id];if(!p||p.p||!MX||!MX.wm)return '';const mid=p.mx||((metaOf(id)||{}).id),all=mid&&MX.wm[mid];if(!all)return '';const Ys=Object.keys(all).sort((a,b)=>b-a);
+  if(!_wmA)_wmA={};const avg=(Y,g)=>{const K=Y+g;if(_wmA[K])return _wmA[K];const s=[0,0,0,0,0,0,0,0,0,0];let n=0;for(const m in MX.wm){const a=MX.wm[m][Y]&&MX.wm[m][Y][g];if(!a)continue;n+=a[0];for(let i=1;i<10;i++)s[i]+=(a[i]||0)*a[0]}return _wmA[K]=s.map(v=>n?v/n:0)};
   const GN={FF:'Fastballs',CU:'Breaking balls',CH:'Changeups and splitters'},pc=v=>v==null?'–':Math.round(v)+'%';
-  const rows=['FF','CU','CH'].filter(g=>W[g]).map(g=>{const a=W[g],A=avg(g),flag=(i,hi)=>a[i]!=null&&a[i]-A[i]>=hi?' style="color:var(--bad);font-weight:600"':'';
+  const tbl=Y=>{const W=all[Y],rows=['FF','CU','CH'].filter(g=>W[g]).map(g=>{const a=W[g],A=avg(Y,g),flag=(i,hi)=>a[i]!=null&&a[i]-A[i]>=hi?' style="color:var(--bad);font-weight:600"':'';
     return `<tr><td><b>${GN[g]}</b><br><span class="hint">${a[0]} whiffs</span></td><td class="r">${a[1]!=null?a[1].toFixed(1)+' in.':'–'}<br><span class="hint">${A[1].toFixed(1)}</span></td><td class="r"><span${flag(2,8)}>${pc(a[2])}</span><br><span class="hint">${pc(A[2])}</span></td><td class="r">${pc(a[3])}<br><span class="hint">${pc(A[3])}</span></td><td class="r"><span${flag(4,4)}>${pc(a[4])}</span><br><span class="hint">${pc(A[4])}</span></td><td class="r"><span${flag(5,10)}>${pc(a[5])}</span><br><span class="hint">${pc(A[5])}</span></td><td class="r">${pc(a[6])}<br><span class="hint">${pc(A[6])}</span></td><td class="r"><span${flag(7,6)}>${pc(a[7])}</span><br><span class="hint">${pc(A[7])}</span></td></tr>`}).join('');
-  if(!rows)return '';
-  return `<div class="scroll"><table class="list"><thead><tr><th>When he misses</th><th class="r" title="How far the bat was from the ball">Missed by</th><th class="r">Early</th><th class="r">On time</th><th class="r">Late</th><th class="r" title="Swung over the top of the ball">Over it</th><th class="r">Lined up</th><th class="r" title="Swung under the ball">Under it</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="hint" style="margin:6px 0 0">${Y}, from Statcast bat tracking: his swings and misses only (50 or more against that kind of pitch). The small number under each is the average hitter's. Red = he does it clearly more than most: early on soft stuff means he is fooled by speed changes, late on fastballs means the velocity beats him, over the ball means he chases down.</p>`}
+    return rows?`<p class="hint" style="margin:8px 0 2px"><b>${Y}</b></p><div class="scroll"><table class="list"><thead><tr><th>When he misses</th><th class="r" title="How far the bat was from the ball">Missed by</th><th class="r">Early</th><th class="r">On time</th><th class="r">Late</th><th class="r" title="Swung over the top of the ball">Over it</th><th class="r">Lined up</th><th class="r" title="Swung under the ball">Under it</th></tr></thead><tbody>${rows}</tbody></table></div>`:''};
+  const out=Ys.slice(0,3).map(tbl).join('');if(!out)return '';
+  return out+`<p class="hint" style="margin:6px 0 0">From Statcast bat tracking: his swings and misses only (50 or more a season against that kind of pitch). The small number under each is the average hitter's that season. Red = he does it clearly more than most: early on soft stuff means he is fooled by speed changes, late on fastballs means the velocity beats him, over the ball means he chases down.</p>`}
 function loadExtra(){if(MX){const a=injectExtra(),b=applyTJ();if(a||b)render();return}fetch('milb_extra.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.players){MX=d;const a=injectExtra(),b=applyTJ();if(a||b)render()}}).catch(()=>{})}
 /* the minor-league record on a player's card, year by year and level by level (owner, 11/27), from milb.json (loaded when a card first asks for it).
    Hitters: the slash line, strikeout and walk rates, and contact rate where it is tracked (Triple-A). Pitchers: strikeouts, walks, fastball velocity and
@@ -4220,7 +4220,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261129115256';
+const BUILD='20261129115518';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
