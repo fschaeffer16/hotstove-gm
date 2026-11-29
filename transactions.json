@@ -4498,9 +4498,19 @@
     }
    },
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "summary": "Mets To Sign Leody Taveras To Minor League Deal",
+   "name": "Leody Taveras",
+   "team": "NYM",
+   "pos": "CF/RF/LF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html",
+   "status": "reported"
   }
  ],
- "live": "2026-11-28T23:47:28Z",
+ "live": "2026-11-29T02:38:05Z",
  "seen_sids": [
   950119,
   950220,
