@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Twins agree to 2-year, $17.5M contract with Sosa, sources say",
+   "blurb": "The Minnesota Twins and utility player Edmundo Sosa have reached an agreed on a two-year, $17.5 million contract, sources tell ESPN's Jeff Passan.",
+   "link": "https://www.espn.com/mlb/story/_/id/50634680/twins-agree-2-year-175m-contract-sosa-sources-say",
+   "time": "2026-11-29T18:29:07Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "MIN"
+   ]
+  },
+  {
    "title": "Rangers To Sign Cedric Mullins",
    "blurb": "The Rangers keep adding. The team has reached an agreement with center fielder Cedric Mullins on a one-year, $3.75MM contract, reports Ken Rosenthal of The Athletic. Evan Grant of the Dallas Morning News first reported that the two sides were nearing a deal. Mullins is a client of Cope Sports Manage",
    "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html",
@@ -3222,18 +3233,7 @@
    "teams": [
     "ARI"
    ]
-  },
-  {
-   "title": "Rays Acquire Christian Koss",
-   "blurb": "The Giants announced that they have traded infielder Christian Koss to the Rays in exchange for right-hander Cole Stokes. Koss was designated for assignment by San Francisco earlier this week. The Rays had 40-man space and don&#8217;t need to make a corresponding move. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/rays-acquire-christian-koss.html",
-   "time": "2026-11-20T23:04:41Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "TBR"
-   ]
   }
  ],
- "updated": "2026-11-29T17:51:10Z"
+ "updated": "2026-11-29T18:31:19Z"
 }
