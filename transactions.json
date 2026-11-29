@@ -4508,9 +4508,20 @@
    "pos": "CF/RF/LF",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html",
    "status": "reported"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign",
+   "summary": "Twins To Sign Edmundo Sosa",
+   "name": "Edmundo Sosa",
+   "team": "MIN",
+   "pos": "2B/3B/SS/LF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-sign-edmundo-sosa.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-29T02:38:05Z",
+ "live": "2026-11-29T04:28:28Z",
  "seen_sids": [
   950119,
   950220,
