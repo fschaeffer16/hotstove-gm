@@ -436,6 +436,19 @@ body.hub-on .wrap{max-width:1100px}
 .hcard.draft{background:linear-gradient(135deg,#3b1a66,#6c3fc0)}
 .hcard.milb{background:linear-gradient(135deg,#0f4d3a,#2fa46f)}
 .hcard.news{background:linear-gradient(135deg,#0d2f66,#2f8cff)}
+.hcard.blog{background:linear-gradient(135deg,#5a3a06,#c98a12 70%,#f7b32b)}
+.blog{max-width:720px;margin:0 auto}
+.blog .bpost{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 10px;background:var(--card,transparent);color:inherit}
+.blog .bpost:hover,.blog .bpost:focus-visible{border-color:var(--hs-gold,#f7b32b)}
+.blog .bpost b{display:block;font-size:19px;line-height:1.25;margin:2px 0 4px}
+.blog .bmeta{font-size:12px;opacity:.75;letter-spacing:.02em}
+.blog .btag{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--hs-gold,#c98a12);margin-right:8px}
+.blog article h1{font-size:28px;line-height:1.2;margin:6px 0 6px}
+.blog article h3{font-size:20px;margin:22px 0 6px}.blog article h4{font-size:17px;margin:18px 0 4px}
+.blog article p,.blog article li{font-size:17px;line-height:1.6}
+.blog article p{margin:0 0 14px}.blog article ul{margin:0 0 14px;padding-left:22px}.blog article li{margin:0 0 6px}
+.blog article blockquote{margin:0 0 14px;padding:6px 14px;border-left:4px solid var(--hs-gold,#f7b32b);font-size:17px;line-height:1.6;opacity:.9}
+.blog article a{text-decoration:underline}
 .hcard .art{position:absolute;right:-20px;top:-22px;width:150px;height:150px;color:rgba(255,255,255,.22)}
 .hcard .k{font-family:var(--display);font-weight:700;font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--hs-gold2,#ffd76a)}
 .hcard .t{font-family:var(--display);font-weight:800;font-size:27px;line-height:1;text-transform:uppercase;letter-spacing:.02em;text-shadow:0 2px 0 rgba(0,0,0,.25)}
@@ -769,7 +782,7 @@ function render(){
   if(UI.tab==='log'){UI.tab='trade';UI.tView='log'}
   if(!isFocus())UI.homeTab=UI.tab;document.body.classList.toggle('focus-on',isFocus());document.body.classList.toggle('hub-on',UI.tab==='hub');
   if(UI.tab==='hub'){$('#app').innerHTML=hubHTML();renderBanner();renderNav();return}
-  if(isFocus()){$('#app').innerHTML=focusHTML(({trade:renderTrade,season:renderSeason,milb:renderMilb})[UI.tab]());renderBanner();renderNav();applyCollapse();return}
+  if(isFocus()){$('#app').innerHTML=focusHTML(({trade:renderTrade,season:renderSeason,milb:renderMilb,blog:renderBlog})[UI.tab]());renderBanner();renderNav();applyCollapse();return}
   $('#app').innerHTML=`
   <div class="grid">
     <section>${renderDepth()}</section>
@@ -789,9 +802,9 @@ function renderNav(){const el=$('#topnavIn');if(!el)return;const cur=UI.navAt||U
   const b=el.querySelector('[aria-selected="true"]');if(b&&b.scrollIntoView&&!UI.navNoScroll)b.scrollIntoView({block:'nearest',inline:'nearest'})}
 function goTo(k){if(k==='home'){window.scrollTo({top:0});return}const t=k==='roster'?$('.grid'):k==='cbt'?$('.cbtcol'):$('.desk');if(t)t.scrollIntoView({block:'start'})}
 /* ===== Separate screens: the Trade Machine and the Season each take over the page, with a way back home ===== */
-const FOCUS={trade:'Trade Machine',season:'2027 Season',milb:'Minor Leagues'};
+const FOCUS={trade:'Trade Machine',season:'2027 Season',milb:'Minor Leagues',blog:'The Blog'};
 const isFocus=()=>!!FOCUS[UI.tab]||UI.tab==='hub';
-function goHome(){UI.tab='hub';UI.navAt=null;render();window.scrollTo(0,0)}
+function goHome(){if(UI.tab==='blog'){try{history.replaceState(null,'',location.pathname)}catch(e){}}UI.tab='hub';UI.navAt=null;render();window.scrollTo(0,0)}
 function goFront(where){UI.tab=UI.homeTab||'fa';UI.navAt=null;render();if(where)goTo(where);else window.scrollTo(0,0)}
 const DIAMOND=`<svg class="art" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 14 186 100 100 186 14 100Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M100 52 148 100 100 148 52 100Z" fill="currentColor" opacity=".18"/><circle cx="100" cy="100" r="9" fill="currentColor"/><rect x="92" y="6" width="16" height="16" transform="rotate(45 100 14)" fill="currentColor"/><rect x="178" y="92" width="16" height="16" transform="rotate(45 186 100)" fill="currentColor"/><rect x="6" y="92" width="16" height="16" transform="rotate(45 14 100)" fill="currentColor"/><path d="M100 186 60 226M100 186 140 226" stroke="currentColor" stroke-width="3"/></svg>`;
 const SWAP=`<svg class="art" viewBox="0 0 200 200" aria-hidden="true"><circle cx="62" cy="70" r="40" fill="none" stroke="currentColor" stroke-width="3"/><path d="M36 52c14 10 14 28 0 38M88 52c-14 10-14 28 0 38" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5"/><circle cx="138" cy="132" r="40" fill="currentColor" opacity=".18"/><circle cx="138" cy="132" r="40" fill="none" stroke="currentColor" stroke-width="3"/><path d="M112 114c14 10 14 28 0 38M164 114c-14 10-14 28 0 38" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5"/><path d="M118 44h46l-12-12M164 44l-12 12M82 158H36l12 12M36 158l12-12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -860,6 +873,26 @@ function mbTable(){const U=mbState(),d=MB,k=U.k,rows=mbRows(),per=50,pages=Math.
   return `<p class="hint" style="margin:6px 0">${rows.length.toLocaleString()} ${k==='b'?'hitter':'pitcher'} line${rows.length===1?'':'s'}${U.q?' matching "'+esc(U.q)+'"':''}. Tap a column to sort, a name for his full record. ★ = he is in the game.</p>
   <div class="scroll"><table class="list frz"><thead><tr><th data-mb="sort" data-v="name" style="cursor:pointer" role="button">Player${arrow('name')}</th>${cols.map(([c,l])=>th(c,l)).join('')}</tr></thead><tbody>${body||`<tr><td colspan="${cols.length+1}" class="hint">Nobody matches. Lower the minimum or clear a filter.</td></tr>`}</tbody></table></div>
   <div class="dact" style="justify-content:space-between;align-items:center"><button class="btn" type="button" data-mb="pg" data-v="-1"${U.pg<=0?' disabled':''}>‹ Previous</button><span class="hint">Page ${U.pg+1} of ${pages}</span><button class="btn" type="button" data-mb="pg" data-v="1"${U.pg>=pages-1?' disabled':''}>Next ›</button></div>`}
+/* ---------- Blog (owner, 11/29: "we need to add a blog to the site") ----------
+   Posts are plain text files in the source repo's blog/ folder; scripts/build_blog.py turns them into blog.json (already safe HTML).
+   A post has its own link (#blog=slug) so it can be shared; opening that link lands on the post. */
+let BLOG=null,BLOGL=0;
+const PENI=`<svg class="art" viewBox="0 0 200 200" aria-hidden="true"><path d="M40 160l10-40 84-84 30 30-84 84z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M118 52l30 30M50 120l30 30" stroke="currentColor" stroke-width="4"/><path d="M40 160l40-10-30-30z" fill="currentColor" opacity=".5"/><path d="M96 170h70" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".7"/></svg>`;
+function blogLoad(){if(BLOG||BLOGL===1)return;BLOGL=1;fetch('blog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{BLOG={posts:(d&&d.posts)||[]};BLOGL=0;if(UI.tab==='blog'||UI.tab==='hub')render()}).catch(()=>{BLOGL=2;if(UI.tab==='blog')render()})}
+const blogDate=d=>{const m=String(d).match(/^(\d{4})-(\d{2})-(\d{2})/);return m?['January','February','March','April','May','June','July','August','September','October','November','December'][+m[2]-1]+' '+(+m[3])+', '+m[1]:''};
+const blogUrl=slug=>location.origin+location.pathname+'#blog='+slug;
+function blogHash(){const m=location.hash.match(/^#blog(?:=([a-z0-9-]*))?$/);if(!m)return false;UI.tab='blog';UI.blog=m[1]||null;return true}
+function renderBlog(){if(!BLOG){blogLoad();return `<div class="blog"><h2 style="margin-top:0">The Blog</h2><p class="hint">${BLOGL===2?'The blog did not load. Check your connection and open this screen again.':'Loading…'}</p></div>`}
+  const meta=p=>`<div class="bmeta">${p.tag?`<span class="btag">${esc(p.tag)}</span>`:''}${blogDate(p.date)}${p.author?' · '+esc(p.author):''} · ${p.min} min read</div>`;
+  const post=UI.blog&&BLOG.posts.find(p=>p.slug===UI.blog);
+  if(post){const i=BLOG.posts.indexOf(post),nx=BLOG.posts[i-1],pv=BLOG.posts[i+1];
+    return `<div class="blog"><p style="margin:0 0 10px"><button class="btn sm" type="button" data-act="blog-list">‹ All posts</button> <button class="btn sm" type="button" data-act="blog-share" data-id="${post.slug}">Copy link to this post</button></p>
+    <article>${meta(post)}<h1>${esc(post.title)}</h1>${post.html}</article>
+    <p style="margin:20px 0 0;display:flex;gap:8px;flex-wrap:wrap">${pv?`<button class="btn sm" type="button" data-act="blog-open" data-id="${pv.slug}">‹ Older: ${esc(pv.title)}</button>`:''}${nx?`<button class="btn sm" type="button" data-act="blog-open" data-id="${nx.slug}">Newer: ${esc(nx.title)} ›</button>`:''}</p></div>`}
+  return `<div class="blog"><h2 style="margin-top:0">The Blog</h2>${BLOG.posts.length?BLOG.posts.map(p=>`<button type="button" class="bpost" data-act="blog-open" data-id="${p.slug}">${meta(p)}<b>${esc(p.title)}</b><span>${esc(p.sum)}</span></button>`).join(''):'<p class="hint">No posts yet.</p>'}</div>`}
+function blogAct(a,id){if(a==='blog-open'){UI.blog=id;try{history.replaceState(null,'','#blog='+id)}catch(e){}render();window.scrollTo(0,0)}
+  else if(a==='blog-list'){UI.blog=null;try{history.replaceState(null,'','#blog')}catch(e){}render();window.scrollTo(0,0)}
+  else if(a==='blog-share')copy(blogUrl(id),'Link copied')}
 function renderMilb(){const U=mbState();if(!MB){mbLoad();return `<div id="mbAll"><h2 style="margin-top:0">Minor League Database</h2><p class="hint">${MBL===2?'The database did not load. Check your connection and open this screen again.':'Loading every minor leaguer…'}</p></div>`}
   const d=MB,k=U.k,sel=(key,opts,cur)=>`<select data-mbs="${key}" aria-label="${key}">${opts.map(([v,l])=>`<option value="${v}"${String(v)===String(cur)?' selected':''}>${l}</option>`).join('')}</select>`;
   return `<div id="mbAll"><h2 style="margin-top:0">Minor League Database</h2>
@@ -907,6 +940,7 @@ function hubHTML(){const codes=Object.keys(D.teams).sort((a,b)=>tnm(a).localeCom
       ${card('draft',DRAFT,'War room','2027 Draft','Our own draft board, the lottery, and a mock draft with pick trades.','data-tab="draft"','Open')}
       ${card('milb',FARM,'The farm','Minor League Database','Every player at every level, 2024 to 2026. Sort, filter and look anyone up.','data-tab="milb"','Open')}
       ${card('news',NEWSI,'Around the league',"Today's Moves",'Real trades, signings and roster moves as they happen.','data-tab="moves"','Open')}
+      ${card('blog',PENI,'From the front office','The Blog',BLOG&&BLOG.posts.length?'Latest: '+esc(BLOG.posts[0].title):'How the offseason is going, what the engine thinks, and what is new.','data-tab="blog"','Read')}
     </div></section>
     <p class="hfoot">${BRAND} · working title · a free sandbox, not affiliated with MLB or any club</p></div>`}
 /* trade screen banner: the two clubs in their own colors */
@@ -4031,7 +4065,7 @@ async function unpackSaves(code){const tag=code[0];const b64=code.slice(1).repla
 async function sendSaves(){try{const {code,teams}=await packSaves();const url=location.origin+location.pathname+'#save='+code;
   if(navigator.share){try{await navigator.share({title:'Hot Stove GM save',text:`My Hot Stove GM saves (${teams} team${teams===1?'':'s'}). Open this link on the other device.`,url});return}catch(e){if(e&&e.name==='AbortError')return}}
   copy(url,`Link copied (${teams} team${teams===1?'':'s'}). Open it on the other device.`)}catch(e){toast('Could not build the link on this browser')}}
-window.addEventListener('hashchange',()=>{if(/^#save=/.test(location.hash))location.reload()});
+window.addEventListener('hashchange',()=>{if(/^#save=/.test(location.hash))location.reload();else if(blogHash()){render();window.scrollTo(0,0)}});
 async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!m)return false;
   let o;try{o=await unpackSaves(m[1])}catch(e){toast('That save link is damaged');history.replaceState(null,'',location.pathname);return false}
   const n=Object.keys(o).filter(k=>k.startsWith(SAVEPFX)).length;
@@ -4040,7 +4074,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261128024941';
+const BUILD='20261129030427';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
@@ -4233,6 +4267,7 @@ document.addEventListener('click',e=>{
   switch(a){
     case 'unsel':UI.sel=null;renderBanner();render();break;
     case 'gohome':goHome();break;
+    case 'blog-open':case 'blog-list':case 'blog-share':blogAct(a,id);break;
     case 'gofront':goFront();break;
     case 'goroster':goFront('roster');break;
     case 'closedrawer':closeDrawer();break;
@@ -4424,7 +4459,7 @@ fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status
   $('#teamPick').innerHTML=codes.map(c=>`<option value="${c}">${esc(d.teams[c].name)}</option>`).join('');
   $('#teamPick').onchange=e=>switchTeam(e.target.value);
   switchTeam(d.teams[last]?last:'NYM');
-  loadNews();setInterval(loadNews,5*60*1000);loadMeta();loadExtra();
+  loadNews();setInterval(loadNews,5*60*1000);loadMeta();loadExtra();blogLoad();if(blogHash()){render();window.scrollTo(0,0)}
   if(imported)toast('Saves loaded from your other device');
 }).catch(err=>{$('#app').innerHTML=`<div class="loading">The roster data didn't load (${esc(err.message)}). Reload the page to try again.</div>`});
 </script>
