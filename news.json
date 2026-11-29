@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Former Cub Imanaga to join Rangers' staff on 3-year deal, sources say",
+   "blurb": "Free agent left-hander Shota Imanaga has reached agreement with the Texas Rangers on a three-year contract, sources tell ESPN. Financial details were not immediately available.",
+   "link": "https://www.espn.com/mlb/story/_/id/50632981/imanaga-join-rangers-pitching-staff-3-year-deal-sources-say",
+   "time": "2026-11-29T15:30:54Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "TEX"
+   ]
+  },
+  {
    "title": "Rangers To Sign Luke Raley",
    "blurb": "The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal, according to Jon Heyman of The New York Post. The financial terms are not yet known. Robert Murray of FanSided first reported that the Rangers and Raley were making progress on a deal. Raley was non-tendered by the Marine",
    "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
@@ -3225,19 +3236,7 @@
     "PHI",
     "CHW"
    ]
-  },
-  {
-   "title": "White Sox Trade Jordan Leasure To Phillies",
-   "blurb": "The White Sox have traded reliever Jordan Leasure to the Phillies for minor league pitcher Christian Coppola, according to announcements from both clubs. Philadelphia immediately agreed to a deal with Leasure to avoid arbitration. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-trade-jordan-leasure-to-phillies.html",
-   "time": "2026-11-20T22:34:35Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "CHW",
-    "PHI"
-   ]
   }
  ],
- "updated": "2026-11-29T15:20:33Z"
+ "updated": "2026-11-29T15:40:38Z"
 }
