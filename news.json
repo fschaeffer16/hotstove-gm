@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Braves, Andy Ibáñez Agree To Minor League Deal",
+   "blurb": "The Braves are signing utility player Andy Ibáñez to a minor league deal, as first reported by Francys Romero. He&#8217;d previously been with the Mariners on a minors pact and elected minor league free agency at the start of this month. Ibáñez gets a non-roster invite to big league Spring Training ",
+   "link": "https://www.mlbtraderumors.com/2026/11/braves-andy-ibanez-agree-to-minor-league-deal.html",
+   "time": "2026-11-29T20:00:23Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "Blue Jays Designate Shawn Ross For Assignment",
    "blurb": "The Blue Jays officially announced their signing of Jazz Chisholm Jr. this afternoon. To clear 40-man roster space, catcher Shawn Ross has been designated for assignment, per Mitch Bannon of The Athletic. Another move will be needed to accommodate Adrian Morejon, who signed a five-year, $115MM deal ",
    "link": "https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html",
@@ -3221,19 +3232,7 @@
     "LAD",
     "MIN"
    ]
-  },
-  {
-   "title": "San Francisco Giants traded SS Christian Koss to Tampa Bay Rays for RHP Cole Stokes.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-20T23:16:46Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TBR",
-    "SFG"
-   ]
   }
  ],
- "updated": "2026-11-29T19:11:26Z"
+ "updated": "2026-11-29T20:01:39Z"
 }
