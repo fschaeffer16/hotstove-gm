@@ -4528,9 +4528,20 @@
      "2029": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign",
+   "summary": "Rangers To Sign Shota Imanaga",
+   "name": "Shota Imanaga",
+   "team": "TEX",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-29T04:28:28Z",
+ "live": "2026-11-29T14:50:27Z",
  "seen_sids": [
   950119,
   950220,
