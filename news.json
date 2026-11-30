@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "A brief history of MLB labor stoppages ahead of expected lockout",
+   "blurb": "With the Dec. 1 deadline looming, here's when MLB has had labor issues in the past, how they were resolved and what it means for this winter.",
+   "link": "https://www.espn.com/mlb/story/_/id/50634601/history-lessons-labor-stoppages-lockout",
+   "time": "2026-11-30T12:31:20Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Sources: Giants, veteran closer Kenley Jansen reach 1-year, $9 million deal",
    "blurb": "The Giants, in search of bullpen help this offseason, have agreed to a one-year, $9 million deal with veteran closer Kenley Jansen, sources told ESPN, confirming a report by The Athletic.",
    "link": "https://www.espn.com/mlb/story/_/id/50642323/san-francisco-giants-kenley-jansen-reach-1-year-deal",
@@ -3220,18 +3229,7 @@
    "teams": [
     "TBR"
    ]
-  },
-  {
-   "title": "Texas Rangers signed free agent C Cooper Johnson to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-21T15:14:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TEX"
-   ]
   }
  ],
- "updated": "2026-11-30T06:24:12Z"
+ "updated": "2026-11-30T12:35:15Z"
 }
