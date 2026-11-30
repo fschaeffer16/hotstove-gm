@@ -4981,9 +4981,20 @@
    "src": "MLB Stats API",
    "sid": 951433,
    "status": "official"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Dodgers Working On Deal With Clay Holmes",
+   "name": "Clay Holmes",
+   "team": "LAD",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-30T20:37:48Z",
+ "live": "2026-11-30T21:07:57Z",
  "seen_sids": [
   950119,
   950220,
