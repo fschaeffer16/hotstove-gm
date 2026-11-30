@@ -1337,23 +1337,6 @@
    "status": "official"
   },
   {
-   "type": "claim",
-   "players": [
-    {
-     "name": "Philip Abner",
-     "from": "BAL",
-     "to": "WSN",
-     "forty": true,
-     "pos": "LHP"
-    }
-   ],
-   "date": "2026-11-17",
-   "summary": "Washington Nationals claimed LHP Philip Abner off waivers from Baltimore Orioles.",
-   "src": "MLB Stats API",
-   "sid": 950344,
-   "status": "official"
-  },
-  {
    "type": "trade",
    "players": [
     {
@@ -2907,15 +2890,15 @@
    "src": "MLB.com press release; MLB Trade Rumors (Murray, FanSided; Passan, ESPN)"
   },
   {
+   "status": "reported",
+   "sid": 951430,
    "date": "2026-11-20",
    "type": "sign_minor",
    "summary": "Orioles re-sign INF Luis Vázquez to a minor league deal with a spring training invite (Jorge Castillo, ESPN)",
    "name": "Luis Vázquez",
    "team": "BAL",
    "pos": "INF",
-   "status": "official",
-   "src": "Jorge Castillo, ESPN (Nov. 20, 2026), as logged in the artifact tracker",
-   "sid": 951430
+   "src": "Jorge Castillo, ESPN (Nov. 20, 2026), as logged in the artifact tracker"
   },
   {
    "date": "2026-11-21",
@@ -3308,7 +3291,8 @@
    "sid": 951269
   },
   {
-   "status": "official",
+   "status": "reported",
+   "sid": 951434,
    "date": "2026-11-24",
    "type": "sign",
    "summary": "White Sox sign OF Tyrone Taylor: 2 yrs, $17M (Heyman, NY Post; Feinsand, MLB.com)",
@@ -3325,8 +3309,7 @@
      "2029": "FREE AGENT"
     }
    },
-   "src": "MLB.com (Feinsand) https://www.mlb.com/news/tyrone-taylor-white-sox-free-agent-contract; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html",
-   "sid": 951434
+   "src": "MLB.com (Feinsand) https://www.mlb.com/news/tyrone-taylor-white-sox-free-agent-contract; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html"
   },
   {
    "date": "2026-11-24",
@@ -4358,9 +4341,10 @@
   },
   {
    "status": "official",
+   "sid": 951429,
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "White Sox sign RHP Nick Martinez: 2 yrs, $44M, no opt-outs (Jon Heyman, NY Post; Bob Nightengale, USA Today; ESPN sources). MLBTR had him No. 19 among free agents; first-time All-Star with the Rays in 2026. Third big rotation move for Chicago after Dustin May and the Castillo/Martin trade.",
+   "summary": "White Sox sign RHP Nick Martinez: 2 yrs, $44M, no opt-outs (Jon Heyman, NY Post; Bob Nightengale, USA Today; ESPN sources). MLBTR had him No. 19 among free agents; first-time All-Star with the Rays in 2026. Third big rotation move for Chicago after Dustin May and the Castillo/Martin trade. Made official Nov. 30 (MLB transaction log).",
    "name": "Nick Martinez",
    "team": "CHW",
    "pos": "SP",
@@ -4374,8 +4358,7 @@
      "2029": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
-   "sid": 951429
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html"
   },
   {
    "status": "reported",
@@ -4598,9 +4581,10 @@
   },
   {
    "status": "official",
+   "sid": 951419,
    "date": "2026-11-29",
    "type": "sign",
-   "summary": "Rangers sign CF Cedric Mullins: 1 yr, $3.75M (Ken Rosenthal, The Athletic; Evan Grant, Dallas Morning News, first had them nearing a deal; via MLBTR). Gives Texas a center fielder while Evan Carter recovers from surgery.",
+   "summary": "Rangers sign CF Cedric Mullins: 1 yr, $3.75M (Ken Rosenthal, The Athletic; Evan Grant, Dallas Morning News, first had them nearing a deal; via MLBTR). Gives Texas a center fielder while Evan Carter recovers from surgery. Official Nov. 30 (MLB transaction log).",
    "name": "Cedric Mullins",
    "team": "TEX",
    "pos": "CF",
@@ -4613,8 +4597,7 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html",
-   "sid": 951419
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html"
   },
   {
    "date": "2026-11-29",
@@ -4628,15 +4611,23 @@
   },
   {
    "status": "official",
+   "sid": 951432,
    "date": "2026-11-29",
    "type": "sign",
-   "summary": "Rangers sign OF/1B Luke Raley: 1 yr (Jon Heyman, NY Post; Robert Murray, FanSided, first had the sides making progress; via MLBTR). Salary not yet reported, so no CBT number yet. Seattle non-tendered him Nov. 20; he's a DH option for Texas, and his August flexor tendon surgery could come up in the physical.",
+   "summary": "Rangers sign OF/1B Luke Raley: 1 yr, $3.25M (Evan Grant, Dallas Morning News; Jeff Wilson, DLLS Sports, has about $2M), pending a physical (Jon Heyman, NY Post; Robert Murray, FanSided, first had the sides making progress; via MLBTR). Seattle non-tendered him Nov. 20; he's a DH option for Texas, and his August flexor tendon surgery could come up in the physical.",
    "name": "Luke Raley",
    "team": "TEX",
    "pos": "OF",
    "forty": true,
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
-   "sid": 951432
+   "contract": {
+    "aav": 3250000,
+    "desc": "1 yr, $3.25M (2027) per Evan Grant, Dallas Morning News; Jeff Wilson (DLLS Sports) reports about $2M",
+    "yrs": {
+     "2027": 3250000,
+     "2028": "FREE AGENT"
+    }
+   }
   },
   {
    "status": "reported",
@@ -4729,14 +4720,14 @@
    "src": "MLB.com https://www.mlb.com/news/joel-payamps-mets-minor-league-contract"
   },
   {
+   "status": "reported",
    "date": "2026-11-29",
    "type": "sign_minor",
-   "status": "reported",
    "name": "Ian Hamilton",
    "team": "ARI",
    "pos": "RHP",
-   "summary": "ARI signed RHP Ian Hamilton to a minor league contract for 2027.",
-   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+   "summary": "Diamondbacks signed RHP Ian Hamilton, presumably to a minor league deal; he'd make $2M in the majors plus incentives (Jon Heyman, NY Post, via MLBTR).",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/diamondbacks-sign-ian-hamilton-reliever.html"
   },
   {
    "date": "2026-11-29",
@@ -4790,6 +4781,33 @@
    "src": "MLB.com https://www.mlb.com/news/alec-burleson-st-louis-cardinals-extension ; Roster Resource offseason tracker (owner upload, 11/30)"
   },
   {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Vinny Capra",
+   "team": "SDP",
+   "pos": "IF",
+   "summary": "Padres signed IF Vinny Capra to a minor league deal, presumably with an invite to big league camp (Robert Murray, FanSided, via MLBTR).",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-sign-vinny-capra-to-minors-deal.html"
+  },
+  {
+   "sid": 950344,
+   "status": "official",
+   "date": "2026-11-30",
+   "type": "claim",
+   "summary": "Yankees claimed LHP Philip Abner off waivers from the Nationals (club announcement, via MLBTR).",
+   "players": [
+    {
+     "name": "Philip Abner",
+     "from": "WSN",
+     "to": "NYY",
+     "forty": true,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (sid 951437) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-claim-philip-abner-outright-chase-hampton.html"
+  },
+  {
    "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
@@ -4837,7 +4855,7 @@
    "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres re-sign RHP Michael King: 4 years, $108M with an opt-out after the second year and a limited no-trade clause (ESPN sources). Yearly salaries not reported; spread evenly.",
+   "summary": "Padres re-sign RHP Michael King: 4 years, $108M including an $8M signing bonus, with an opt-out after the second year (Passan, ESPN); $60M (bonus included) is front-loaded into 2027-28 (Ari Alexander, 7News); he can block trades to 10 clubs (Sherman, NY Post). No deferrals reported.",
    "name": "Michael King",
    "team": "SDP",
    "pos": "SP",
@@ -4845,7 +4863,7 @@
    "forty": true,
    "contract": {
     "aav": 27000000,
-    "desc": "4 yr, $108M (2027-30), opt-out after 2028, limited no-trade clause",
+    "desc": "4 yr, $108M (2027-30) incl. $8M signing bonus; $60M front-loaded into 2027-28, exact split not reported (shown evenly; CBT AAV $27M either way); opt-out after 2028; 10-team no-trade list",
     "yrs": {
      "2027": 27000000,
      "2028": 27000000,
@@ -4897,18 +4915,18 @@
    }
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Marlins To Sign Ildemaro Vargas",
+   "summary": "Marlins sign UT Ildemaro Vargas: 1 yr, $3M (Jeff Passan, ESPN, via MLB Trade Rumors). No options, bonus or deferrals reported. He's 35 next season, hit .254/.298/.377 in 486 PA for Arizona in 2026, and can play 1B, 2B, 3B and the corner outfield.",
    "name": "Ildemaro Vargas",
    "team": "MIA",
    "pos": "3B/2B/1B",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/marlins-sign-ildemaro-vargas.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 3000000,
-    "desc": "1 yr, $3M (2027-27)",
+    "desc": "1 yr, $3M (2027)",
     "yrs": {
      "2027": 3000000,
      "2028": "FREE AGENT"
@@ -4916,18 +4934,22 @@
    }
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Athletics To Sign Isiah Kiner-Falefa",
+   "summary": "Athletics sign UT Isiah Kiner-Falefa to a one-year major league deal (Jeff Passan, ESPN, the agreement; Martin Gallegos, MLB.com, the major league deal; via MLB Trade Rumors). Salary not reported yet. He hit .242/.322/.311 (80 wRC+) in 66 games for Boston in 2026; first free agent add under new baseball ops president Taylor Smith.",
    "name": "Isiah Kiner-Falefa",
    "team": "ATH",
    "pos": "SS/3B/2B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/athletics-sign-isiah-kiner-falefa.html",
-   "status": "reported",
-   "forty": true
+   "forty": true,
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/athletics-sign-isiah-kiner-falefa.html"
   },
   {
+   "sid": 951428,
+   "status": "reported",
+   "date": "2026-11-30",
    "type": "claim",
+   "summary": "Mariners claimed RHP Jack Anderson off waivers from the Mets (Anthony DiComo, MLB.com, via MLBTR). The Mets DFA'd him last week; Seattle has 40-man room, so no corresponding move.",
    "players": [
     {
      "name": "Jack Anderson",
@@ -4937,36 +4959,44 @@
      "pos": "RHP"
     }
    ],
-   "date": "2026-11-30",
-   "summary": "Seattle Mariners claimed RHP Jack Anderson off waivers from New York Mets.",
-   "src": "MLB Stats API",
-   "sid": 951428,
-   "status": "official"
+   "src": "https://www.mlbtraderumors.com/2026/11/mariners-claim-jack-anderson-waivers-mets.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Twins, Steven Okert Agree To Deal",
+   "summary": "Twins sign LHP Steven Okert: 1 yr, $7M with a 2028 club option (Jeff Passan, ESPN, via MLBTR and NBC Sports; Jon Heyman, NY Post, says the deal is in place; Will Sammon, The Athletic, first had it). Option terms not reported. Fills the Twins' left-handed relief need.",
    "name": "Steven Okert",
    "team": "MIN",
    "pos": "RP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
-   "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 7000000,
+    "desc": "1 yr, $7M (2027), 2028 club option (terms not reported)",
+    "yrs": {
+     "2027": 7000000,
+     "2028": "FREE AGENT"
+    }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html ; NBC Sports https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal"
   },
   {
+   "sid": 951435,
+   "status": "official",
+   "date": "2026-11-30",
    "type": "dfa",
    "name": "Rikuu Nishida",
    "team": "CHW",
    "pos": "RF",
-   "date": "2026-11-30",
-   "summary": "Chicago White Sox designated RF Rikuu Nishida for assignment.",
-   "src": "MLB Stats API",
-   "sid": 951435,
-   "status": "official"
+   "summary": "White Sox designated OF Rikuu Nishida for assignment to open a 40-man spot after the Nick Martinez and Tyrone Taylor signings became official (club announcement, via MLBTR).",
+   "src": "MLB Stats API (sid 951435) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-designate-rikuu-nishida-for-assignment.html"
   },
   {
+   "sid": 951433,
+   "status": "official",
+   "date": "2026-11-30",
    "type": "claim",
+   "summary": "Rangers claimed LHP Hayden Harris off waivers from the Rockies (announcements from both clubs, via MLBTR). Colorado had DFA'd him Nov. 27.",
    "players": [
     {
      "name": "Hayden Harris",
@@ -4976,11 +5006,7 @@
      "pos": "LHP"
     }
    ],
-   "date": "2026-11-30",
-   "summary": "Texas Rangers claimed LHP Hayden Harris off waivers from Colorado Rockies.",
-   "src": "MLB Stats API",
-   "sid": 951433,
-   "status": "official"
+   "src": "https://www.mlbtraderumors.com/2026/11/rangers-claim-hayden-harris-waivers-rockies.html"
   },
   {
    "date": "2026-11-30",
@@ -5003,15 +5029,15 @@
    }
   },
   {
+   "sid": 951436,
+   "status": "official",
+   "date": "2026-11-30",
    "type": "outright",
    "name": "Chase Hampton",
    "team": "NYY",
    "pos": "RHP",
-   "date": "2026-11-30",
-   "summary": "New York Yankees sent RHP Chase Hampton outright to Scranton/Wilkes-Barre Highlanders.",
-   "src": "MLB Stats API",
-   "sid": 951436,
-   "status": "official"
+   "summary": "Yankees outrighted RHP Chase Hampton to Triple-A Scranton/Wilkes-Barre (club announcement, via MLBTR).",
+   "src": "MLB Stats API (sid 951436) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-claim-philip-abner-outright-chase-hampton.html"
   },
   {
    "date": "2026-11-30",
@@ -5112,16 +5138,16 @@
    }
   },
   {
+   "status": "official",
    "date": "2026-11-30",
    "type": "extend",
-   "status": "official",
    "name": "Drew Rasmussen",
    "team": "TBR",
    "pos": "SP",
-   "summary": "Rays extend RHP Drew Rasmussen: 3 yrs, $60M through 2029, with full no-trade protection; escalators can take it to $102M (Jeff Passan, ESPN; The Athletic; the club confirmed it). It replaces the $20M 2027 option the Rays had exercised.",
+   "summary": "Rays extend RHP Drew Rasmussen: 3 yrs, $60M through 2029 (Jeff Passan, ESPN, the terms; club announcement via MLB.com). He was signed only through 2027 ($8M after Tampa exercised his club option).",
    "contract": {
     "aav": 20000000,
-    "desc": "3 yr, $60M extension (2027-29), full no-trade clause; escalators can raise it to $102M (not counted until earned). Year-by-year salaries not reported, shown evenly.",
+    "desc": "3 yr, $60M extension through 2029 (assumed 2027-29, replacing his $8M 2027 salary). Yearly salaries, bonus and any options not reported; spread evenly.",
     "yrs": {
      "2027": 20000000,
      "2028": 20000000,
@@ -5129,19 +5155,19 @@
      "2030": "FREE AGENT"
     }
    },
-   "src": "ESPN https://www.espn.co.uk/mlb/story/_/id/50646804/rays-give-drew-rasmussen-3-year-60m-extension-sources-say"
+   "src": "https://www.mlb.com/news/drew-rasmussen-rays-extension ; https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "extend",
-   "status": "reported",
    "name": "Javier Sanoja",
    "team": "MIA",
-   "pos": "UT",
-   "summary": "Marlins extend UT Javier Sanoja: 7 yrs, $65M (source to MLB.com; AP says it could be worth up to $65M). The club has not confirmed it. The largest Marlins deal since Stanton.",
+   "pos": "3B",
+   "summary": "Marlins extend 3B/UT Javier Sanoja: 7 yrs, $65M guaranteed (Daniel Alvarez Montes, El Extra Base, via MLB Trade Rumors). Seasons, yearly salaries, bonus and options not yet reported.",
    "contract": {
     "aav": 9285714,
-    "desc": "7 yr, $65M extension (2027-33). Year-by-year salaries not reported, shown evenly.",
+    "desc": "7 yr, $65M extension (assumed 2027-33). Year-by-year salaries, signing bonus and any options not reported; spread evenly.",
     "yrs": {
      "2027": 9285714,
      "2028": 9285714,
@@ -5153,7 +5179,129 @@
      "2034": "FREE AGENT"
     }
    },
-   "src": "MLB.com https://www.mlb.com/news/javier-sanoja-marlins-extension"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/marlins-sign-javier-sanoja-extension-seven-years.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Jake Cousins",
+   "team": "LAD",
+   "pos": "RHP",
+   "summary": "Dodgers re-signed RHP Jake Cousins to a minor league deal with an invite to big league camp; LA designated him Nov. 17 and non-tendered him Nov. 20 (Rotoworld/NBC Sports).",
+   "src": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/dodgers-bring-back-jake-cousins-on-minors-deal"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "release",
+   "status": "reported",
+   "name": "Garrett Acton",
+   "team": "MIN",
+   "pos": "RHP",
+   "summary": "Twins are releasing RHP Garrett Acton so he can pursue an opportunity with an overseas club (Dan Hayes, The Athletic, via MLBTR). Minnesota's 40-man drops to 36 before Fitzgerald and Sosa are finalized.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-release-garrett-acton-to-pursue-overseas-opportunity.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Reds sign RHP Cole Sulser: 1 yr, $1.25M major league deal (Mark Sheldon, MLB.com, the agreement; Charlie Goldsmith, Fox 19, the salary; via MLB Trade Rumors). Tampa Bay non-tendered him Nov. 20. Cincinnati's 40-man is at 38 with four reported MLB deals pending (Montas, De Los Santos, Herget, Sulser), so two spots must still be opened.",
+   "name": "Cole Sulser",
+   "team": "CIN",
+   "pos": "RHP",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 1250000,
+    "desc": "1 yr, $1.25M (2027)",
+    "yrs": {
+     "2027": 1250000,
+     "2028": "FREE AGENT"
+    }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-cole-sulser-to-major-league-contract.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "outright",
+   "status": "official",
+   "name": "Brett Kerry",
+   "team": "LAA",
+   "pos": "RHP",
+   "summary": "Angels outrighted RHP Brett Kerry to Triple-A Salt Lake after he cleared waivers (club announcement, via MLBTR). LAA 40-man drops to 39.",
+   "src": "https://www.mlbtraderumors.com/2026/11/angels-outright-brett-kerry.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "claim",
+   "status": "official",
+   "summary": "Athletics claimed RHP Robert Stock off waivers from the Mets (club announcement, via MLBTR). The Mets had quietly placed him on waivers; LHP Joe Rock was DFA'd as the corresponding move.",
+   "players": [
+    {
+     "name": "Robert Stock",
+     "from": "NYM",
+     "to": "ATH",
+     "forty": true,
+     "pos": "RHP"
+    }
+   ],
+   "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "dfa",
+   "status": "official",
+   "name": "Joe Rock",
+   "team": "ATH",
+   "pos": "LHP",
+   "summary": "Athletics designated LHP Joe Rock for assignment to clear a 40-man spot for waiver claim Robert Stock (club announcement, via MLBTR).",
+   "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "claim",
+   "status": "reported",
+   "summary": "Braves claimed INF José Tena off waivers from the Guardians (Francys Romero, BeisbolFR, via MLBTR). Not yet announced; Atlanta's 40-man is full, so a corresponding move is coming.",
+   "players": [
+    {
+     "name": "José Tena",
+     "from": "CLE",
+     "to": "ATL",
+     "forty": true,
+     "pos": "IF"
+    }
+   ],
+   "src": "https://www.mlbtraderumors.com/2026/11/braves-to-claim-jose-tena.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "status": "reported",
+   "name": "Connor Wong",
+   "team": "PIT",
+   "pos": "C",
+   "forty": true,
+   "summary": "Pirates sign C Connor Wong: 1 yr, $1.225M major league deal plus $150K in incentives (Colin Beazley, Post-Gazette, the agreement; Alex Stumpf, the terms; via MLBTR). Boston non-tendered him Nov. 20.",
+   "contract": {
+    "aav": 1225000,
+    "desc": "1 yr, $1.225M (2027) + up to $150K incentives; remains arbitration-eligible for 2028",
+    "yrs": {
+     "2027": 1225000,
+     "2028": "ARB",
+     "2029": "FREE AGENT"
+    }
+   },
+   "src": "https://www.mlbtraderumors.com/2026/11/pirates-to-sign-connor-wong.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "status": "reported",
+   "name": "JP Sears",
+   "team": "PIT",
+   "pos": "SP",
+   "forty": true,
+   "summary": "Pirates sign LHP JP Sears to a major league deal, pending a physical (Ken Rosenthal, The Athletic; Alex Stumpf; via MLBTR). Terms not reported as of 11/30. San Diego non-tendered him Nov. 20.",
+   "src": "https://www.mlbtraderumors.com/2026/11/pirates-sign-jp-sears.html"
   }
  ],
  "live": "2026-11-30T22:08:25Z",
