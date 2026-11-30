@@ -1062,11 +1062,12 @@
   {
    "name": "Alec Burleson",
    "team": "STL",
-   "status": "listening",
-   "note": "Signed a 4-year, $55M extension through 2030 with a 2031 club option (MLB.com, 11/29). The Cardinals had turned away trade interest; part of the long-term core.",
+   "status": "untouchable",
+   "note": "Owner note (11/30): off the table for a year after his extension. Signed a 4-year, $55M extension through 2030 with a 2031 club option (MLB.com, 11/29); part of the Cardinals' long-term core.",
    "src": "https://www.mlbtraderumors.com/2026/11/cardinals-reportedly-turned-away-trade-interest-in-burleson-winn.html",
-   "price": "high",
-   "denied": true
+   "owner": true,
+   "noask": true,
+   "until": "2027-11-29"
   },
   {
    "name": "Masyn Winn",
