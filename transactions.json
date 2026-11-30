@@ -4707,9 +4707,20 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres To Sign Shane Bieber",
+   "name": "Shane Bieber",
+   "team": "SDP",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-30T02:53:12Z",
+ "live": "2026-11-30T03:13:16Z",
  "seen_sids": [
   950119,
   950220,
