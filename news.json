@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Sources: Giants, veteran closer Kenley Jansen reach 1-year, $9 million deal",
+   "blurb": "The Giants, in search of bullpen help this offseason, have agreed to a one-year, $9 million deal with veteran closer Kenley Jansen, sources told ESPN, confirming a report by The Athletic.",
+   "link": "https://www.espn.com/mlb/story/_/id/50642323/san-francisco-giants-kenley-jansen-reach-1-year-deal",
+   "time": "2026-11-30T06:20:10Z",
+   "source": "ESPN",
+   "kind": "report",
+   "teams": [
+    "SFG"
+   ]
+  },
+  {
    "title": "Astros Sign Nolan Jones To Minor League Contract",
    "blurb": "The Astros signed outfielder Nolan Jones to a minors contract, Jon Heyman of the New York Post reports. Jones will earn $2MM if he makes Houston&#8217;s active roster. The former top prospect has a .247/.336/.396 slash line and 30 home runs over 1218 plate appearances with the Guardians and Rockies ",
    "link": "https://www.mlbtraderumors.com/2026/11/astros-sign-nolan-jones-to-minor-league-contract.html",
@@ -3220,18 +3231,7 @@
    "teams": [
     "TEX"
    ]
-  },
-  {
-   "title": "Texas Rangers signed free agent RHP Dylan File to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-21T15:14:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TEX"
-   ]
   }
  ],
- "updated": "2026-11-30T06:14:07Z"
+ "updated": "2026-11-30T06:24:12Z"
 }
