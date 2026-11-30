@@ -4256,7 +4256,7 @@
    }
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-27",
    "type": "sign",
    "summary": "Twins sign UT Ryan Fitzgerald to a major league deal (Ken Rosenthal, The Athletic, via MLBTR); terms not yet reported, so no CBT number yet. Minnesota has open 40-man spots, so no corresponding move is needed. He debuted with the Twins in 2025 before the Dodgers claimed him. It is a split contract (Aaron Gleeman, via MLBTR, 11/28); salary still not reported.",
@@ -4264,7 +4264,8 @@
    "team": "MIN",
    "pos": "UT",
    "forty": true,
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-sign-ryan-fitzgerald-to-major-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-sign-ryan-fitzgerald-to-major-league-deal.html",
+   "sid": 951445
   },
   {
    "status": "reported",
@@ -5229,7 +5230,8 @@
    "team": "LAA",
    "pos": "RHP",
    "summary": "Angels outrighted RHP Brett Kerry to Triple-A Salt Lake after he cleared waivers (club announcement, via MLBTR). LAA 40-man drops to 39.",
-   "src": "https://www.mlbtraderumors.com/2026/11/angels-outright-brett-kerry.html"
+   "src": "https://www.mlbtraderumors.com/2026/11/angels-outright-brett-kerry.html",
+   "sid": 951444
   },
   {
    "date": "2026-11-30",
@@ -5255,7 +5257,8 @@
    "team": "ATH",
    "pos": "LHP",
    "summary": "Athletics designated LHP Joe Rock for assignment to clear a 40-man spot for waiver claim Robert Stock (club announcement, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html"
+   "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html",
+   "sid": 951441
   },
   {
    "date": "2026-11-30",
@@ -5332,9 +5335,20 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Rays Sign Zack Littell To Minors Contract",
+   "name": "Zack Littell",
+   "team": "TBR",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-30T22:48:35Z",
+ "live": "2026-11-30T23:08:43Z",
  "seen_sids": [
   950119,
   950220,
@@ -5637,6 +5651,11 @@
   951436,
   951437,
   951438,
-  951439
+  951439,
+  951440,
+  951441,
+  951443,
+  951444,
+  951445
  ]
 }
