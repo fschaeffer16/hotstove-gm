@@ -3685,9 +3685,10 @@
   },
   {
    "status": "official",
+   "sid": 951398,
    "date": "2026-11-25",
    "type": "sign",
-   "summary": "Marlins sign C Gary Sánchez: 1 yr, $6.5M (Passan, ESPN, via MLBTR); Miami had an open 40-man spot",
+   "summary": "Marlins sign C Gary Sánchez: 1 yr, $6.5M (Passan, ESPN, via MLBTR); Miami had an open 40-man spot. Made official Nov. 29 (MLB transaction log)",
    "name": "Gary Sánchez",
    "team": "MIA",
    "pos": "C",
@@ -3700,8 +3701,7 @@
      "2027": 6500000,
      "2028": "FREE AGENT"
     }
-   },
-   "sid": 951398
+   }
   },
   {
    "sid": 951130,
@@ -3788,9 +3788,10 @@
   },
   {
    "status": "official",
+   "sid": 951397,
    "date": "2026-11-25",
    "type": "sign",
-   "summary": "Rockies sign LHP Patrick Sandoval: 3 yrs, $42M (Jeff Passan, ESPN, via MLBTR); 30, 5.12 ERA in 70 1/3 IP for Boston in 2026 after UCL surgery",
+   "summary": "Rockies sign LHP Patrick Sandoval: 3 yrs, $42M (Jeff Passan, ESPN, via MLBTR); 30, 5.12 ERA in 70 1/3 IP for Boston in 2026 after UCL surgery. Made official Nov. 29 (MLB transaction log)",
    "name": "Patrick Sandoval",
    "team": "COL",
    "pos": "SP",
@@ -3805,8 +3806,7 @@
      "2030": "FREE AGENT"
     }
    },
-   "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rockies-patrick-sandoval-agree-to-three-year-deal.html",
-   "sid": 951397
+   "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rockies-patrick-sandoval-agree-to-three-year-deal.html"
   },
   {
    "type": "sign_minor",
@@ -4178,14 +4178,15 @@
   },
   {
    "status": "official",
+   "sid": 951396,
    "date": "2026-11-27",
    "type": "sign",
-   "summary": "Blue Jays sign 2B Jazz Chisholm Jr.: 1 yr plus a $16M 2028 player option, $34.5M guaranteed (Jeff Passan, ESPN); if he declines, it becomes a $40M club option",
+   "summary": "Blue Jays sign 2B Jazz Chisholm Jr.: 1 yr plus a $16M 2028 player option, $34.5M guaranteed (Jeff Passan, ESPN); if he declines, it becomes a $40M club option. Made official Nov. 29 (club announcement; MLB transaction log)",
    "name": "Jazz Chisholm Jr.",
    "team": "TOR",
    "pos": "2B",
    "forty": true,
-   "src": "https://www.espn.com/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal; https://www.mlbtraderumors.com/2026/11/blue-jays-nearing-deal-with-jazz-chisholm-j.html",
+   "src": "https://www.espn.com/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal; https://www.mlbtraderumors.com/2026/11/blue-jays-nearing-deal-with-jazz-chisholm-j.html; https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html",
    "contract": {
     "aav": 17250000,
     "desc": "$34.5M guaranteed: $6M signing bonus (Heyman, NY Post), $12.5M 2027 salary and a $16M 2028 player option (Passan, ESPN). If he declines the player option it becomes a $40M club option with a $1.5M buyout, paid only if both sides decline. Player option counts as guaranteed, so the CBT AAV is $34.5M over 2 yrs = $17.25M (2027-28). No deferrals reported.",
@@ -4194,8 +4195,7 @@
      "2028": 16000000,
      "2029": "FREE AGENT"
     }
-   },
-   "sid": 951396
+   }
   },
   {
    "sid": 951282,
@@ -4358,7 +4358,7 @@
    "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Cardinals sign RHP Griffin Canning: 1 yr, $3.25M (Jeff Passan, ESPN; salary per Mark Feinsand, MLB.com). He made 11 starts and 19 relief outings for San Diego in 2026 (5.68 ERA, 88 2/3 IP).",
+   "summary": "Cardinals sign RHP Griffin Canning: 1 yr, $3.25M (Jeff Passan, ESPN; salary per Mark Feinsand, MLB.com). He made 11 starts and 19 relief outings for San Diego in 2026 (5.68 ERA, 88 2/3 IP). St. Louis plans to use him in the bullpen, his first full-time relief role (Derrick Goold, Post-Dispatch, via MLBTR, 11/29).",
    "name": "Griffin Canning",
    "team": "STL",
    "pos": "SP",
@@ -4375,9 +4375,10 @@
   },
   {
    "status": "official",
+   "sid": 951417,
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Blue Jays sign LHP Adrian Morejón: 5 yrs, $115M, a record for a reliever (reported, not yet official)",
+   "summary": "Blue Jays sign LHP Adrian Morejón: 5 yrs, $115M, a record for a reliever. Made official Nov. 29; SS Christian Cairo designated to clear the 40-man spot (MLBTR; MLB transaction log).",
    "name": "Adrian Morejon",
    "team": "TOR",
    "pos": "RP",
@@ -4394,14 +4395,13 @@
      "2032": "FREE AGENT"
     }
    },
-   "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html",
-   "sid": 951417
+   "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
   },
   {
    "status": "reported",
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Mets sign LHP Alex Vesia: 3 yrs, $39M (Will Sammon, The Athletic, via MLBTR); left-handed reliever from the Dodgers. Options, deferrals not reported.",
+   "summary": "Mets sign LHP Alex Vesia: 3 yrs, $39M (Will Sammon, The Athletic, via MLBTR); left-handed reliever from the Dodgers. A straight three-year deal with no options or deferrals (per Passan, ESPN, and DiComo, MLB.com, via MLB Data Warehouse, 11/29).",
    "name": "Alex Vesia",
    "team": "NYM",
    "pos": "RP",
@@ -4633,25 +4633,65 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-29",
    "type": "sign",
-   "summary": "Yankees To Sign Luis Arraez",
+   "summary": "Yankees sign 2B Luis Arraez: 3 yrs, $45M (2027-29) (Jeff Passan, ESPN; Mark Feinsand, MLB.com, via MLBTR). No options, opt-outs or deferrals reported; NYY had an open 40-man spot. Fills 2B after Jazz Chisholm Jr. left for Toronto.",
    "name": "Luis Arraez",
    "team": "NYY",
    "pos": "2B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 15000000,
-    "desc": "3 yr, $45M (2027-29)",
+    "desc": "3 yr, $45M (2027-29); year-by-year salaries not reported, spread evenly",
     "yrs": {
      "2027": 15000000,
      "2028": 15000000,
      "2029": 15000000,
      "2030": "FREE AGENT"
     }
-   }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html; ESPN https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "dfa",
+   "name": "Shawn Ross",
+   "team": "TOR",
+   "pos": "C",
+   "summary": "Blue Jays designated C Shawn Ross for assignment to clear a 40-man spot for Jazz Chisholm Jr., whose deal is now official (Mitch Bannon, The Athletic, via MLBTR). Toronto still needs another 40-man move to finalize Adrián Morejón (5 yrs, $115M).",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html",
+   "status": "official"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Andy Ibáñez",
+   "team": "ATL",
+   "pos": "UT",
+   "summary": "Braves signed UT Andy Ibáñez to a minor league deal with an invite to big league camp (Francys Romero, via MLBTR). He elected minor league free agency from the Mariners organization earlier this month.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-andy-ibanez-agree-to-minor-league-deal.html"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Zack Kelly",
+   "team": "LAD",
+   "pos": "RHP",
+   "summary": "Dodgers signed RHP Zack Kelly to a minor league deal with an invite to big league camp; he'd make $1.25M in the majors plus up to $500K in incentives (Chris Cotillo, MassLive, via MLBTR).",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-zack-kelly-agree-to-minor-league-deal.html"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "dfa",
+   "name": "Christian Cairo",
+   "team": "TOR",
+   "pos": "SS",
+   "summary": "Blue Jays designated SS Christian Cairo for assignment to clear a 40-man spot for LHP Adrián Morejón, whose 5-yr, $115M deal is now official (club announcement, via MLBTR). Toronto claimed Cairo from the Dodgers Nov. 19.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-christian-cairo-for-assignment.html",
+   "status": "official"
   },
   {
    "date": "2026-11-30",
