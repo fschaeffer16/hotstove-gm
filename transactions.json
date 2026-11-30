@@ -4374,7 +4374,7 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-28",
    "type": "sign",
    "summary": "Blue Jays sign LHP Adrian Morejón: 5 yrs, $115M, a record for a reliever (reported, not yet official)",
@@ -4394,7 +4394,8 @@
      "2032": "FREE AGENT"
     }
    },
-   "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
+   "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html",
+   "sid": 951417
   },
   {
    "status": "reported",
@@ -4943,6 +4944,7 @@
   951388,
   951396,
   951397,
-  951398
+  951398,
+  951417
  ]
 }
