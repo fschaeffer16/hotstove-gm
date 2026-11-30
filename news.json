@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Marlins, Javier Sanoja Agree To Extension",
+   "blurb": "The Marlins and breakout infielder Javier Sanoja are in agreement on a seven-year contract extension, reports Daniel Alvarez Montes of El Extra Base. The EVOLV Sports client will be guaranteed $65MM on the contract. More to come.",
+   "link": "https://www.mlbtraderumors.com/2026/11/marlins-sign-javier-sanoja-extension-seven-years.html",
+   "time": "2026-11-30T13:37:57Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "MIA"
+   ]
+  },
+  {
    "title": "A brief history of MLB labor stoppages ahead of expected lockout",
    "blurb": "With the Dec. 1 deadline looming, here's when MLB has had labor issues in the past, how they were resolved and what it means for this winter.",
    "link": "https://www.espn.com/mlb/story/_/id/50634601/history-lessons-labor-stoppages-lockout",
@@ -3218,18 +3229,7 @@
    "teams": [
     "SDP"
    ]
-  },
-  {
-   "title": "Tampa Bay Rays signed free agent LHP Julio Robaina to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-21T15:14:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TBR"
-   ]
   }
  ],
- "updated": "2026-11-30T12:35:15Z"
+ "updated": "2026-11-30T13:45:26Z"
 }
