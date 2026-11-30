@@ -4626,7 +4626,7 @@
    "status": "reported"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-29",
    "type": "sign",
    "summary": "Rangers sign OF/1B Luke Raley: 1 yr (Jon Heyman, NY Post; Robert Murray, FanSided, first had the sides making progress; via MLBTR). Salary not yet reported, so no CBT number yet. Seattle non-tendered him Nov. 20; he's a DH option for Texas, and his August flexor tendon surgery could come up in the physical.",
@@ -4634,7 +4634,8 @@
    "team": "TEX",
    "pos": "OF",
    "forty": true,
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+   "sid": 951432
   },
   {
    "status": "reported",
@@ -4940,9 +4941,20 @@
    "src": "MLB Stats API",
    "sid": 951428,
    "status": "official"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Twins, Steven Okert Agree To Deal",
+   "name": "Steven Okert",
+   "team": "MIN",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-30T19:57:37Z",
+ "live": "2026-11-30T20:27:45Z",
  "seen_sids": [
   950119,
   950220,
@@ -5237,6 +5249,7 @@
   951419,
   951428,
   951429,
-  951430
+  951430,
+  951432
  ]
 }
