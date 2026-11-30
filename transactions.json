@@ -4985,13 +4985,22 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Dodgers Working On Deal With Clay Holmes",
+   "summary": "Dodgers sign RHP Clay Holmes: 2 years, $34M ($2M signing bonus, $16M a season), plus $1M active-roster bonuses at 90, 120 and 150 days each year (Feinsand, MLB.com). The club has not confirmed it.",
    "name": "Clay Holmes",
    "team": "LAD",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
+   "src": "MLB.com https://www.mlb.com/news/clay-holmes-dodgers-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
    "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 17000000,
+    "desc": "2 yr, $34M (2027-28): $2M signing bonus plus $16M a season; $1M roster bonuses at 90, 120 and 150 active days each year (not counted until earned)",
+    "yrs": {
+     "2027": 17000000,
+     "2028": 17000000,
+     "2029": "FREE AGENT"
+    }
+   }
   },
   {
    "type": "outright",
@@ -5067,13 +5076,21 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Phillies To Sign Daulton Varsho",
+   "summary": "Phillies sign OF Daulton Varsho: 1 year, $12M (MLB.com, 11/30).",
    "name": "Daulton Varsho",
    "team": "PHI",
    "pos": "CF",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
+   "src": "MLB.com https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30 ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
    "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 12000000,
+    "desc": "1 yr, $12M (2027)",
+    "yrs": {
+     "2027": 12000000,
+     "2028": "FREE AGENT"
+    }
+   }
   },
   {
    "date": "2026-11-30",
@@ -5093,6 +5110,50 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "extend",
+   "status": "official",
+   "name": "Drew Rasmussen",
+   "team": "TBR",
+   "pos": "SP",
+   "summary": "Rays extend RHP Drew Rasmussen: 3 yrs, $60M through 2029, with full no-trade protection; escalators can take it to $102M (Jeff Passan, ESPN; The Athletic; the club confirmed it). It replaces the $20M 2027 option the Rays had exercised.",
+   "contract": {
+    "aav": 20000000,
+    "desc": "3 yr, $60M extension (2027-29), full no-trade clause; escalators can raise it to $102M (not counted until earned). Year-by-year salaries not reported, shown evenly.",
+    "yrs": {
+     "2027": 20000000,
+     "2028": 20000000,
+     "2029": 20000000,
+     "2030": "FREE AGENT"
+    }
+   },
+   "src": "ESPN https://www.espn.co.uk/mlb/story/_/id/50646804/rays-give-drew-rasmussen-3-year-60m-extension-sources-say"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "extend",
+   "status": "reported",
+   "name": "Javier Sanoja",
+   "team": "MIA",
+   "pos": "UT",
+   "summary": "Marlins extend UT Javier Sanoja: 7 yrs, $65M (source to MLB.com; AP says it could be worth up to $65M). The club has not confirmed it. The largest Marlins deal since Stanton.",
+   "contract": {
+    "aav": 9285714,
+    "desc": "7 yr, $65M extension (2027-33). Year-by-year salaries not reported, shown evenly.",
+    "yrs": {
+     "2027": 9285714,
+     "2028": 9285714,
+     "2029": 9285714,
+     "2030": 9285714,
+     "2031": 9285714,
+     "2032": 9285714,
+     "2033": 9285714,
+     "2034": "FREE AGENT"
+    }
+   },
+   "src": "MLB.com https://www.mlb.com/news/javier-sanoja-marlins-extension"
   }
  ],
  "live": "2026-11-30T22:08:25Z",
