@@ -5312,9 +5312,28 @@
    "pos": "SP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
    "status": "reported"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Phillies To Sign Gleyber Torres",
+   "name": "Gleyber Torres",
+   "team": "PHI",
+   "pos": "2B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 12000000,
+    "desc": "1 yr, $12M (2027-27)",
+    "yrs": {
+     "2027": 12000000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-30T22:28:30Z",
+ "live": "2026-11-30T22:48:35Z",
  "seen_sids": [
   950119,
   950220,

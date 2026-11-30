@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Sources: Yankees, former All-Star Blackburn agree on 2-year, $12 million deal",
+   "blurb": "The New York Yankees and veteran right-hander Paul Blackburn, 32, are in agreement on a two-year, $12 million contract, sources told ESPN on Monday, keeping him in the Bronx after a breakout performance in his first full season as a relief pitcher.",
+   "link": "https://www.espn.com/mlb/story/_/id/50647972/yankees-blackburn-agree-2-year-12-million-deal",
+   "time": "2026-11-30T22:41:31Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
+   "title": "Phillies To Sign Gleyber Torres",
+   "blurb": "The Phillies are reportedly in agreement with Gleyber Torres on a one-year, $12MM contract. Jon Heyman of The New York Post first reported the agreement, while Robert Murray of FanSided was on the contract terms. More to come.",
+   "link": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
+   "time": "2026-11-30T22:38:26Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
    "title": "Sources: Dodgers, RHP Clay Holmes agree to 2-year, $34M deal",
    "blurb": "The Dodgers agreed to terms on a two-year, $34 million contract with free-agent starter Clay Holmes on Monday, sources told ESPN.",
    "link": "https://www.espn.com/mlb/story/_/id/50647808/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal",
@@ -3218,28 +3240,7 @@
    "teams": [
     "CLE"
    ]
-  },
-  {
-   "title": "Luis Gil agrees to deal with Tigers after Yankees nontender",
-   "blurb": "Luis Gil agrees to deal with Tigers after Yankees nontender",
-   "link": "https://www.espn.com/video/clip/_/id/50575217/luis-gil-agrees-deal-tigers-yankees-nontender",
-   "time": "2026-11-23T18:54:13Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "DET",
-    "NYY"
-   ]
-  },
-  {
-   "title": "Tarik Skubal gives union 450 million more reasons to fight salary cap",
-   "blurb": "Baseball's free market isn't perfect, but it allows the best pitcher in the world to get paid what he's worth.",
-   "link": "https://www.espn.com/mlb/story/_/id/50573411/tarik-skubal-contract-salary-cap-union-owners",
-   "time": "2026-11-23T18:51:26Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-11-30T22:28:30Z"
+ "updated": "2026-11-30T22:48:35Z"
 }
