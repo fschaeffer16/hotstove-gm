@@ -4890,9 +4890,28 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Marlins To Sign Ildemaro Vargas",
+   "name": "Ildemaro Vargas",
+   "team": "MIA",
+   "pos": "3B/2B/1B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/marlins-sign-ildemaro-vargas.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 3000000,
+    "desc": "1 yr, $3M (2027-27)",
+    "yrs": {
+     "2027": 3000000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-30T05:33:55Z",
+ "live": "2026-11-30T14:36:02Z",
  "seen_sids": [
   950119,
   950220,
