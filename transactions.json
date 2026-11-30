@@ -5033,9 +5033,50 @@
      "2029": "FREE AGENT"
     }
    }
+  },
+  {
+   "type": "sign_minor",
+   "name": "Kosei Hiroike",
+   "team": "NYY",
+   "pos": "RHP",
+   "date": "2026-11-30",
+   "summary": "New York Yankees signed free agent RHP Kosei Hiroike to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951438,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Rays To Sign Matthew Boyd",
+   "name": "Matthew Boyd",
+   "team": "TBR",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 13000000,
+    "desc": "1 yr, $13M (2027-27)",
+    "yrs": {
+     "2027": 13000000,
+     "2028": "FREE AGENT"
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Phillies To Sign Daulton Varsho",
+   "name": "Daulton Varsho",
+   "team": "PHI",
+   "pos": "CF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-30T21:28:14Z",
+ "live": "2026-11-30T21:38:17Z",
  "seen_sids": [
   950119,
   950220,
@@ -5336,6 +5377,7 @@
   951434,
   951435,
   951436,
-  951437
+  951437,
+  951438
  ]
 }
