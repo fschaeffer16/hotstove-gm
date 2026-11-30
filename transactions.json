@@ -4520,7 +4520,7 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-29",
    "type": "sign",
    "summary": "Twins sign UT Edmundo Sosa: 2 yrs, $17.5M with an opt-out after 2027, plus up to $3.5M in incentives (Jeff Passan, ESPN; salaries per Jon Heyman, NY Post, via MLBTR). A second-base candidate after Royce Lewis was traded; hit .247/.283/.429 for the Phillies in 2026.",
@@ -4537,7 +4537,8 @@
      "2028": 10000000,
      "2029": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951439
   },
   {
    "status": "reported",
@@ -5635,6 +5636,7 @@
   951435,
   951436,
   951437,
-  951438
+  951438,
+  951439
  ]
 }
