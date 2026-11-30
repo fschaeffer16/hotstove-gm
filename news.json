@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Sources: Padres sign Suzuki, Bieber, Abreu while retaining King, France",
+   "blurb": "The Padres signed OF Seiya Suzuki, starting pitchers Michael King and Shane Bieber, 1B Ty France and setup man Bryan Abreu, sources told ESPN.",
+   "link": "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry",
+   "time": "2026-11-30T03:33:29Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "SDP"
+   ]
+  },
+  {
    "title": "Padres To Sign Shane Bieber",
    "blurb": "The Padres are somehow still at it, as ESPN&#8217;s Jeff Passan and Jesse Rogers report that San Diego has signed right-hander Shane Bieber (a client of Rosenhaus Sports Representation). More to come&#8230;",
    "link": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
@@ -3220,18 +3231,7 @@
    "teams": [
     "COL"
    ]
-  },
-  {
-   "title": "Philadelphia Phillies signed free agent LHP Josh Simpson to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-21T15:04:22Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PHI"
-   ]
   }
  ],
- "updated": "2026-11-30T03:13:16Z"
+ "updated": "2026-11-30T03:43:22Z"
 }
