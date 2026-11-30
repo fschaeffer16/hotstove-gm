@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Sources: Dodgers, RHP Clay Holmes agree to 2-year, $34M deal",
+   "blurb": "The Dodgers agreed to terms on a two-year, $34 million contract with free-agent starter Clay Holmes on Monday, sources told ESPN.",
+   "link": "https://www.espn.com/mlb/story/_/id/50647808/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal",
+   "time": "2026-11-30T22:25:04Z",
+   "source": "ESPN",
+   "kind": "report",
+   "teams": [
+    "LAD"
+   ]
+  },
+  {
+   "title": "Rays Sign Zack Littell To Minors Contract",
+   "blurb": "The Rays and right-hander Zack Littell have reunited, as The Athletic&#8217;s Will Sammon reports that the two sides have agreed to a minor league contract. Littell is represented by CAA Sports. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
+   "time": "2026-11-30T22:24:27Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "TBR"
+   ]
+  },
+  {
    "title": "Nationals To Sign Taylor Hearn",
    "blurb": "The Nationals have an agreement in place with left-hander Taylor Hearn, reports Jeff Passan of ESPN. It&#8217;s a one-year deal worth $2.5MM, plus a club option for 2028 worth $2.75MM. Hearn can also earn another $600K via incentives. More to come.",
    "link": "https://www.mlbtraderumors.com/2026/11/nationals-to-sign-taylor-hearn.html",
@@ -3217,27 +3239,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Pitching Coach Josh Miller Will Not Return To Astros In 2027",
-   "blurb": "The Astros previously announced that pitching coach Josh Miller would be back for the 2027 season, but it seems there&#8217;s been a change of plans. Brian McTaggart of MLB.com reports that Miller will not be back next year, ostensibly ending a 16-year run with the organization. Notably, the announc",
-   "link": "https://www.mlbtraderumors.com/2026/11/astros-pitching-coach-josh-miller-wont-return-2027.html",
-   "time": "2026-11-23T18:50:37Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "HOU"
-   ]
-  },
-  {
-   "title": "Tanner Rainey Signs With NPB’s Hokkaido Nippon-Ham Fighters",
-   "blurb": "Former Tigers reliever Tanner Rainey is heading to Japan. The righty has agreed to a deal with the Hokkaido Nippon-Ham Fighters, per a team announcement. Rainey appeared in six games with Detroit this past season. He allowed three earned runs over seven innings and had more walks (8) than strikeouts",
-   "link": "https://www.mlbtraderumors.com/2026/11/tanner-rainey-signs-with-npbs-hokkaido-nippon-ham-fighters.html",
-   "time": "2026-11-23T18:48:28Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-11-30T22:08:25Z"
+ "updated": "2026-11-30T22:28:30Z"
 }

@@ -5302,9 +5302,19 @@
    "forty": true,
    "summary": "Pirates sign LHP JP Sears to a major league deal, pending a physical (Ken Rosenthal, The Athletic; Alex Stumpf; via MLBTR). Terms not reported as of 11/30. San Diego non-tendered him Nov. 20.",
    "src": "https://www.mlbtraderumors.com/2026/11/pirates-sign-jp-sears.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign_minor",
+   "summary": "Rays Sign Zack Littell To Minors Contract",
+   "name": "Zack Littell",
+   "team": "TBR",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
+   "status": "reported"
   }
  ],
- "live": "2026-11-30T22:08:25Z",
+ "live": "2026-11-30T22:28:30Z",
  "seen_sids": [
   950119,
   950220,
