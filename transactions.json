@@ -4700,7 +4700,7 @@
    "name": "Seiya Suzuki",
    "team": "SDP",
    "pos": "RF/LF/DH",
-   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
+   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
    "status": "reported",
    "forty": true,
    "contract": {
@@ -4723,7 +4723,7 @@
    "name": "Bryan Abreu",
    "team": "SDP",
    "pos": "RP",
-   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
+   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
    "status": "reported",
    "forty": true,
    "contract": {
@@ -4744,7 +4744,7 @@
    "name": "Michael King",
    "team": "SDP",
    "pos": "SP",
-   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
    "status": "reported",
    "forty": true,
    "contract": {
@@ -4766,7 +4766,7 @@
    "name": "Ty France",
    "team": "SDP",
    "pos": "1B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
+   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
    "status": "reported",
    "forty": true
   },
@@ -4777,20 +4777,119 @@
    "name": "Shane Bieber",
    "team": "SDP",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
+   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
    "status": "reported",
    "forty": true
   },
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Giants To Sign Kenley Jansen",
+   "summary": "Giants sign RHP Kenley Jansen: 1 year, $9M, pending a physical (source to MLB.com, Brent Maguire). He closes, ahead of Randy Rodríguez and Camilo Doval.",
    "name": "Kenley Jansen",
    "team": "SFG",
    "pos": "RP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
+   "src": "MLB.com https://www.mlb.com/news/kenley-jansen-giants-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
    "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 9000000,
+    "desc": "1 yr, $9M (2027)",
+    "yrs": {
+     "2027": 9000000,
+     "2028": "FREE AGENT"
+    }
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Joel Payamps",
+   "team": "NYM",
+   "pos": "RHP",
+   "summary": "Mets signed RHP Joel Payamps to a minor league deal; he would make $2.5M in the majors plus incentives (Jon Heyman, via MLB.com).",
+   "src": "MLB.com https://www.mlb.com/news/joel-payamps-mets-minor-league-contract"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Ian Hamilton",
+   "team": "ARI",
+   "pos": "RHP",
+   "summary": "ARI signed RHP Ian Hamilton to a minor league contract for 2027.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Nolan Jones",
+   "team": "HOU",
+   "pos": "OF",
+   "summary": "HOU signed OF Nolan Jones to a minor league contract for 2027.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Blake Walston",
+   "team": "MIN",
+   "pos": "LHP",
+   "summary": "MIN signed LHP Blake Walston to a minor league contract for 2027.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Omar Cruz",
+   "team": "WSN",
+   "pos": "LHP",
+   "summary": "Nationals signed LHP Omar Cruz to a minor league contract for 2027.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Carlos Mendoza",
+   "team": "WSN",
+   "pos": "INF/OF",
+   "summary": "Nationals signed INF/OF Carlos Mendoza to a minor league contract for 2027.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "dfa",
+   "status": "reported",
+   "name": "Jeff Criswell",
+   "team": "COL",
+   "pos": "RHP",
+   "summary": "Rockies designated RHP Jeff Criswell for assignment (pending), to clear a 40-man spot.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "extend",
+   "status": "reported",
+   "name": "Alec Burleson",
+   "team": "STL",
+   "pos": "1B",
+   "summary": "Cardinals extend 1B Alec Burleson: 4 yrs, $55M (2027-30) with a club option for 2031; it can reach $77M (Mark Feinsand, MLB.com; Jon Heyman, NY Post). It buys out his last two arbitration years and his first two free-agent years.",
+   "contract": {
+    "aav": 13750000,
+    "desc": "4 yr, $55M extension (2027-30) plus a 2031 club option (value and buyout not reported; the deal can reach $77M). Year-by-year salaries not reported, shown evenly.",
+    "yrs": {
+     "2027": 13750000,
+     "2028": 13750000,
+     "2029": 13750000,
+     "2030": 13750000,
+     "2031": "FREE AGENT"
+    }
+   },
+   "src": "MLB.com https://www.mlb.com/news/alec-burleson-st-louis-cardinals-extension ; Roster Resource offseason tracker (owner upload, 11/30)"
   }
  ],
  "live": "2026-11-30T05:33:55Z",
