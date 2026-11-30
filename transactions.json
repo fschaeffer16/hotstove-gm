@@ -2913,8 +2913,9 @@
    "name": "Luis Vázquez",
    "team": "BAL",
    "pos": "INF",
-   "status": "reported",
-   "src": "Jorge Castillo, ESPN (Nov. 20, 2026), as logged in the artifact tracker"
+   "status": "official",
+   "src": "Jorge Castillo, ESPN (Nov. 20, 2026), as logged in the artifact tracker",
+   "sid": 951430
   },
   {
    "date": "2026-11-21",
@@ -4355,7 +4356,7 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-28",
    "type": "sign",
    "summary": "White Sox sign RHP Nick Martinez: 2 yrs, $44M, no opt-outs (Jon Heyman, NY Post; Bob Nightengale, USA Today; ESPN sources). MLBTR had him No. 19 among free agents; first-time All-Star with the Rays in 2026. Third big rotation move for Chicago after Dustin May and the Castillo/Martin trade.",
@@ -4372,7 +4373,8 @@
      "2029": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
+   "sid": 951429
   },
   {
    "status": "reported",
@@ -5233,6 +5235,8 @@
   951398,
   951417,
   951419,
-  951428
+  951428,
+  951429,
+  951430
  ]
 }
