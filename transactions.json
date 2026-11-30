@@ -2015,6 +2015,26 @@
    "status": "official"
   },
   {
+   "date": "2026-11-18",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Omar Cruz",
+   "team": "WSN",
+   "pos": "LHP",
+   "summary": "Nationals signed LHP Omar Cruz to a minor league contract for 2027.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Carlos Mendoza",
+   "team": "WSN",
+   "pos": "INF/OF",
+   "summary": "Nationals signed INF/OF Carlos Mendoza to a minor league contract for 2027.",
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
    "type": "claim",
    "players": [
     {
@@ -4694,113 +4714,6 @@
    "status": "official"
   },
   {
-   "date": "2026-11-30",
-   "type": "sign",
-   "summary": "Padres sign OF Seiya Suzuki: 5 years, $110M (Passan, ESPN; Feinsand, MLB.com). Yearly salaries not reported; spread evenly. He declined the Cubs' qualifying offer, so San Diego gives up draft picks.",
-   "name": "Seiya Suzuki",
-   "team": "SDP",
-   "pos": "RF/LF/DH",
-   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
-   "status": "reported",
-   "forty": true,
-   "contract": {
-    "aav": 22000000,
-    "desc": "5 yr, $110M (2027-31)",
-    "yrs": {
-     "2027": 22000000,
-     "2028": 22000000,
-     "2029": 22000000,
-     "2030": 22000000,
-     "2031": 22000000,
-     "2032": "FREE AGENT"
-    }
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "type": "sign",
-   "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly.",
-   "name": "Bryan Abreu",
-   "team": "SDP",
-   "pos": "RP",
-   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
-   "status": "reported",
-   "forty": true,
-   "contract": {
-    "aav": 12500000,
-    "desc": "3 yr, $37.5M (2027-29)",
-    "yrs": {
-     "2027": 12500000,
-     "2028": 12500000,
-     "2029": 12500000,
-     "2030": "FREE AGENT"
-    }
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "type": "sign",
-   "summary": "Padres re-sign RHP Michael King: 4 years, $108M with an opt-out after the second year and a limited no-trade clause (ESPN sources). Yearly salaries not reported; spread evenly.",
-   "name": "Michael King",
-   "team": "SDP",
-   "pos": "SP",
-   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
-   "status": "reported",
-   "forty": true,
-   "contract": {
-    "aav": 27000000,
-    "desc": "4 yr, $108M (2027-30), opt-out after 2028, limited no-trade clause",
-    "yrs": {
-     "2027": 27000000,
-     "2028": 27000000,
-     "2029": 27000000,
-     "2030": 27000000,
-     "2031": "FREE AGENT"
-    }
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "type": "sign",
-   "summary": "Padres Agree To Re-Sign Ty France (terms not reported as of 11/30)",
-   "name": "Ty France",
-   "team": "SDP",
-   "pos": "1B",
-   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
-   "status": "reported",
-   "forty": true
-  },
-  {
-   "date": "2026-11-30",
-   "type": "sign",
-   "summary": "Padres To Sign Shane Bieber (terms not reported as of 11/30)",
-   "name": "Shane Bieber",
-   "team": "SDP",
-   "pos": "SP",
-   "src": "MLB.com https://www.mlb.com/news/padres-multiple-free-agency-contracts ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
-   "status": "reported",
-   "forty": true
-  },
-  {
-   "date": "2026-11-30",
-   "type": "sign",
-   "summary": "Giants sign RHP Kenley Jansen: 1 year, $9M, pending a physical (source to MLB.com, Brent Maguire). He closes, ahead of Randy Rodríguez and Camilo Doval.",
-   "name": "Kenley Jansen",
-   "team": "SFG",
-   "pos": "RP",
-   "src": "MLB.com https://www.mlb.com/news/kenley-jansen-giants-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
-   "status": "reported",
-   "forty": true,
-   "contract": {
-    "aav": 9000000,
-    "desc": "1 yr, $9M (2027)",
-    "yrs": {
-     "2027": 9000000,
-     "2028": "FREE AGENT"
-    }
-   }
-  },
-  {
    "date": "2026-11-29",
    "type": "sign_minor",
    "status": "reported",
@@ -4841,26 +4754,6 @@
    "src": "Roster Resource offseason tracker (owner upload, 11/30)"
   },
   {
-   "date": "2026-11-18",
-   "type": "sign_minor",
-   "status": "reported",
-   "name": "Omar Cruz",
-   "team": "WSN",
-   "pos": "LHP",
-   "summary": "Nationals signed LHP Omar Cruz to a minor league contract for 2027.",
-   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
-  },
-  {
-   "date": "2026-11-18",
-   "type": "sign_minor",
-   "status": "reported",
-   "name": "Carlos Mendoza",
-   "team": "WSN",
-   "pos": "INF/OF",
-   "summary": "Nationals signed INF/OF Carlos Mendoza to a minor league contract for 2027.",
-   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
-  },
-  {
    "date": "2026-11-29",
    "type": "dfa",
    "status": "reported",
@@ -4890,6 +4783,113 @@
     }
    },
    "src": "MLB.com https://www.mlb.com/news/alec-burleson-st-louis-cardinals-extension ; Roster Resource offseason tracker (owner upload, 11/30)"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres sign OF Seiya Suzuki: 5 years, $110M (Passan, ESPN; Feinsand, MLB.com). Yearly salaries not reported; spread evenly. He declined the Cubs' qualifying offer, so San Diego gives up draft picks.",
+   "name": "Seiya Suzuki",
+   "team": "SDP",
+   "pos": "RF/LF/DH",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
+   "forty": true,
+   "contract": {
+    "aav": 22000000,
+    "desc": "5 yr, $110M (2027-31)",
+    "yrs": {
+     "2027": 22000000,
+     "2028": 22000000,
+     "2029": 22000000,
+     "2030": 22000000,
+     "2031": 22000000,
+     "2032": "FREE AGENT"
+    }
+   }
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly.",
+   "name": "Bryan Abreu",
+   "team": "SDP",
+   "pos": "RP",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
+   "forty": true,
+   "contract": {
+    "aav": 12500000,
+    "desc": "3 yr, $37.5M (2027-29)",
+    "yrs": {
+     "2027": 12500000,
+     "2028": 12500000,
+     "2029": 12500000,
+     "2030": "FREE AGENT"
+    }
+   }
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres re-sign RHP Michael King: 4 years, $108M with an opt-out after the second year and a limited no-trade clause (ESPN sources). Yearly salaries not reported; spread evenly.",
+   "name": "Michael King",
+   "team": "SDP",
+   "pos": "SP",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+   "forty": true,
+   "contract": {
+    "aav": 27000000,
+    "desc": "4 yr, $108M (2027-30), opt-out after 2028, limited no-trade clause",
+    "yrs": {
+     "2027": 27000000,
+     "2028": 27000000,
+     "2029": 27000000,
+     "2030": 27000000,
+     "2031": "FREE AGENT"
+    }
+   }
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres Agree To Re-Sign Ty France (terms not reported as of 11/30)",
+   "name": "Ty France",
+   "team": "SDP",
+   "pos": "1B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
+   "forty": true
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres To Sign Shane Bieber (terms not reported as of 11/30)",
+   "name": "Shane Bieber",
+   "team": "SDP",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
+   "forty": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Giants sign RHP Kenley Jansen: 1 year, $9M, pending a physical (source to MLB.com, Brent Maguire). He closes, ahead of Randy Rodríguez and Camilo Doval.",
+   "name": "Kenley Jansen",
+   "team": "SFG",
+   "pos": "RP",
+   "src": "MLB.com https://www.mlb.com/news/kenley-jansen-giants-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 9000000,
+    "desc": "1 yr, $9M (2027)",
+    "yrs": {
+     "2027": 9000000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
  "live": "2026-11-30T05:33:55Z",

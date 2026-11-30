@@ -413,10 +413,9 @@
   },
   "SDP": {
    "wants": [
-    "SP",
     "2B"
    ],
-   "note": "Missed on Skubal (offer near $400M with deferrals, Heyman); will 'do everything possible' to re-sign Michael King and wants Pivetta on a new structure, plus a corner OF: Suzuki or Duran (Sato went to the Cubs) (Nightengale, USA Today; Cassavell, MLB.com). Rotation targets Peralta (BAL) and Kaima Taira (TOR) signed elsewhere 11/24. One of six clubs interested in 2B Brandon Lowe (Morosi, MLB Network, 11/24). One of the 'big three' on Arozarena and Suzuki, either could play LF (Morosi, MLB Network, 11/25); Morosi doesn't expect a Morejón return. Agreed with LHP reliever JoJo Romero, 3 yrs/$21M (Passan, ESPN; Rosenthal, The Athletic, 11/25). Yankees thought to be interested in C Campusano or Fermin (Heyman, NY Post, 11/27); San Diego wants to clear catching time for Ethan Salas (MLBTR). Most focused on Michael King and also considering RHP Nick Martinez (Heyman, NY Post, via MLB.com, 11/27). Morejón (QO) signed with Toronto; SD gets a comp pick between Round 1 and Comp Round A (ESPN, 11/28). Now seen as the frontrunner for Seiya Suzuki (Ben Nicholson-Smith, Sportsnet, 11/28); still needs rotation help and a left fielder (MLBTR, 11/28). Five agreements late 11/29: OF Seiya Suzuki (5 yrs/$110M), RHP Michael King back (4 yrs/$108M, opt-out after 2028, limited no-trade), RHP Bryan Abreu (3 yrs/$37.5M), RHP Shane Bieber and 1B Ty France back (terms not reported) (Passan, ESPN; Feinsand, MLB.com, 11/29). The outfield and first base are settled; they still want another starter and may trade a catcher (Fermin or Campusano) for pitching (Cassavell, MLB.com).",
+   "note": "Missed on Skubal (offer near $400M with deferrals, Heyman); will 'do everything possible' to re-sign Michael King and wants Pivetta on a new structure, plus a corner OF: Suzuki or Duran (Sato went to the Cubs) (Nightengale, USA Today; Cassavell, MLB.com). Rotation targets Peralta (BAL) and Kaima Taira (TOR) signed elsewhere 11/24. One of six clubs interested in 2B Brandon Lowe (Morosi, MLB Network, 11/24). One of the 'big three' on Arozarena and Suzuki, either could play LF (Morosi, MLB Network, 11/25); Morosi doesn't expect a Morejón return. Agreed with LHP reliever JoJo Romero, 3 yrs/$21M (Passan, ESPN; Rosenthal, The Athletic, 11/25). Yankees thought to be interested in C Campusano or Fermin (Heyman, NY Post, 11/27); San Diego wants to clear catching time for Ethan Salas (MLBTR). Most focused on Michael King and also considering RHP Nick Martinez (Heyman, NY Post, via MLB.com, 11/27). Morejón (QO) signed with Toronto; SD gets a comp pick between Round 1 and Comp Round A (ESPN, 11/28). Now seen as the frontrunner for Seiya Suzuki (Ben Nicholson-Smith, Sportsnet, 11/28); still needs rotation help and a left fielder (MLBTR, 11/28). Five agreements late 11/29: OF Seiya Suzuki (5 yrs/$110M), RHP Michael King back (4 yrs/$108M, opt-out after 2028, limited no-trade), RHP Bryan Abreu (3 yrs/$37.5M), RHP Shane Bieber and 1B Ty France back (terms not reported) (Passan, ESPN; Feinsand, MLB.com, 11/29). The outfield and rotation needs are filled.",
    "win": "contend",
    "shedding": false,
    "src": [
@@ -438,12 +437,11 @@
     "RP"
    ],
    "shedding": true,
-   "note": "Finished 65-97, but Posey says the core can turn it around quickly; wants a starter, a closer and a left-handed reliever. Reported to want out of at least one of its huge contracts (Devers, Adames, Chapman). Collecting young arms: look at what they took back at the 2026 deadline (owner note, 11/27). Agreed with closer Kenley Jansen, 1 yr/$9M, pending a physical (MLB.com, Maguire, 11/29); he closes ahead of Randy Rodríguez and Camilo Doval.",
+   "note": "Finished 65-97, but Posey says the core can turn it around quickly; wants a starter, a closer and a left-handed reliever. Reported to want out of at least one of its huge contracts (Devers, Adames, Chapman). Collecting young arms: look at what they took back at the 2026 deadline (owner note, 11/27). owner note, 11/27). Agreed with closer Kenley Jansen, 1 yr/$9M, pending a physical (MLB.com, Maguire, 11/29); he closes ahead of Randy Rodríguez and Camilo Doval.",
    "win": "retool",
    "src": [
     "https://www.si.com/mlb/giants/onsi/giants-reportedly-want-to-shed-a-big-contract-putting-211-million-star-in-focus",
-    "https://www.mlb.com/news/questions-facing-giants-in-2026-27-offseason",
-    "https://www.mlb.com/news/kenley-jansen-giants-contract"
+    "https://www.mlb.com/news/questions-facing-giants-in-2026-27-offseason"
    ],
    "owner": true,
    "collect": [
