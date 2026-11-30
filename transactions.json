@@ -4652,9 +4652,20 @@
      "2030": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres To Sign Seiya Suzuki",
+   "name": "Seiya Suzuki",
+   "team": "SDP",
+   "pos": "RF/LF/DH",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-29T22:02:02Z",
+ "live": "2026-11-30T02:23:01Z",
  "seen_sids": [
   950119,
   950220,
