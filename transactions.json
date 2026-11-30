@@ -5013,9 +5013,29 @@
    "pos": "1B",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
    "status": "reported"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Yankees To Re-Sign Paul Blackburn",
+   "name": "Paul Blackburn",
+   "team": "NYY",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-re-sign-paul-blackburn-2.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 6000000,
+    "desc": "2 yr, $12M (2027-28)",
+    "yrs": {
+     "2027": 6000000,
+     "2028": 6000000,
+     "2029": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-30T21:18:10Z",
+ "live": "2026-11-30T21:28:14Z",
  "seen_sids": [
   950119,
   950220,
