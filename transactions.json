@@ -4696,9 +4696,20 @@
      "2031": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres Agree To Re-Sign Ty France",
+   "name": "Ty France",
+   "team": "SDP",
+   "pos": "1B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-30T02:33:05Z",
+ "live": "2026-11-30T02:53:12Z",
  "seen_sids": [
   950119,
   950220,
