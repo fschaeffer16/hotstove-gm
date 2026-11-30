@@ -5074,9 +5074,28 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Nationals To Sign Taylor Hearn",
+   "name": "Taylor Hearn",
+   "team": "WSN",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/nationals-to-sign-taylor-hearn.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 2500000,
+    "desc": "1 yr, $2.5M (2027-27)",
+    "yrs": {
+     "2027": 2500000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-30T21:38:17Z",
+ "live": "2026-11-30T22:08:25Z",
  "seen_sids": [
   950119,
   950220,
