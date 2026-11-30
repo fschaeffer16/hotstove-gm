@@ -408,11 +408,9 @@
   },
   "SDP": {
    "wants": [
-    "SP",
-    "OF",
     "2B"
    ],
-   "note": "Missed on Skubal (offer near $400M with deferrals, Heyman); will 'do everything possible' to re-sign Michael King and wants Pivetta on a new structure, plus a corner OF: Suzuki or Duran (Sato went to the Cubs) (Nightengale, USA Today; Cassavell, MLB.com). Rotation targets Peralta (BAL) and Kaima Taira (TOR) signed elsewhere 11/24. One of six clubs interested in 2B Brandon Lowe (Morosi, MLB Network, 11/24). One of the 'big three' on Arozarena and Suzuki, either could play LF (Morosi, MLB Network, 11/25); Morosi doesn't expect a Morejón return. Agreed with LHP reliever JoJo Romero, 3 yrs/$21M (Passan, ESPN; Rosenthal, The Athletic, 11/25). Yankees thought to be interested in C Campusano or Fermin (Heyman, NY Post, 11/27); San Diego wants to clear catching time for Ethan Salas (MLBTR). Most focused on Michael King and also considering RHP Nick Martinez (Heyman, NY Post, via MLB.com, 11/27). Morejón (QO) signed with Toronto; SD gets a comp pick between Round 1 and Comp Round A (ESPN, 11/28). Now seen as the frontrunner for Seiya Suzuki (Ben Nicholson-Smith, Sportsnet, 11/28); still needs rotation help and a left fielder (MLBTR, 11/28).",
+   "note": "Missed on Skubal (offer near $400M with deferrals, Heyman); will 'do everything possible' to re-sign Michael King and wants Pivetta on a new structure, plus a corner OF: Suzuki or Duran (Sato went to the Cubs) (Nightengale, USA Today; Cassavell, MLB.com). Rotation targets Peralta (BAL) and Kaima Taira (TOR) signed elsewhere 11/24. One of six clubs interested in 2B Brandon Lowe (Morosi, MLB Network, 11/24). One of the 'big three' on Arozarena and Suzuki, either could play LF (Morosi, MLB Network, 11/25); Morosi doesn't expect a Morejón return. Agreed with LHP reliever JoJo Romero, 3 yrs/$21M (Passan, ESPN; Rosenthal, The Athletic, 11/25). Yankees thought to be interested in C Campusano or Fermin (Heyman, NY Post, 11/27); San Diego wants to clear catching time for Ethan Salas (MLBTR). Most focused on Michael King and also considering RHP Nick Martinez (Heyman, NY Post, via MLB.com, 11/27). Morejón (QO) signed with Toronto; SD gets a comp pick between Round 1 and Comp Round A (ESPN, 11/28). Now seen as the frontrunner for Seiya Suzuki (Ben Nicholson-Smith, Sportsnet, 11/28); still needs rotation help and a left fielder (MLBTR, 11/28). Five agreements late 11/29: OF Seiya Suzuki (5 yrs/$110M), RHP Michael King back (4 yrs/$108M, opt-out after 2028, limited no-trade), RHP Bryan Abreu (3 yrs/$37.5M), RHP Shane Bieber and 1B Ty France back (terms not reported) (Passan, ESPN; Feinsand, MLB.com, 11/29). The outfield and rotation needs are filled.",
    "win": "contend",
    "shedding": false,
    "src": [
@@ -424,7 +422,8 @@
     "https://www.mlb.com/news/jojo-romero-padres-contract",
     "https://www.mlbtraderumors.com/2026/11/yankees-reportedly-considering-luis-campusano-freddy-fermin.html",
     "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-27",
-    "https://www.mlbtraderumors.com/2026/11/the-latest-on-seiya-suzukis-market.html"
+    "https://www.mlbtraderumors.com/2026/11/the-latest-on-seiya-suzukis-market.html",
+    "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry"
    ]
   },
   "SFG": {

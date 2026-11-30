@@ -4656,38 +4656,60 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres To Sign Seiya Suzuki",
+   "summary": "Padres sign OF Seiya Suzuki: 5 years, $110M (Passan, ESPN; Feinsand, MLB.com). Yearly salaries not reported; spread evenly. He declined the Cubs' qualifying offer, so San Diego gives up draft picks.",
    "name": "Seiya Suzuki",
    "team": "SDP",
    "pos": "RF/LF/DH",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
    "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 22000000,
+    "desc": "5 yr, $110M (2027-31)",
+    "yrs": {
+     "2027": 22000000,
+     "2028": 22000000,
+     "2029": 22000000,
+     "2030": 22000000,
+     "2031": 22000000,
+     "2032": "FREE AGENT"
+    }
+   }
   },
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres To Sign Bryan Abreu",
+   "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly.",
    "name": "Bryan Abreu",
    "team": "SDP",
    "pos": "RP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
    "status": "reported",
-   "forty": true
+   "forty": true,
+   "contract": {
+    "aav": 12500000,
+    "desc": "3 yr, $37.5M (2027-29)",
+    "yrs": {
+     "2027": 12500000,
+     "2028": 12500000,
+     "2029": 12500000,
+     "2030": "FREE AGENT"
+    }
+   }
   },
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres Re-Sign Michael King",
+   "summary": "Padres re-sign RHP Michael King: 4 years, $108M with an opt-out after the second year and a limited no-trade clause (ESPN sources). Yearly salaries not reported; spread evenly.",
    "name": "Michael King",
    "team": "SDP",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
    "status": "reported",
    "forty": true,
    "contract": {
     "aav": 27000000,
-    "desc": "4 yr, $108M (2027-30)",
+    "desc": "4 yr, $108M (2027-30), opt-out after 2028, limited no-trade clause",
     "yrs": {
      "2027": 27000000,
      "2028": 27000000,
@@ -4700,7 +4722,7 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres Agree To Re-Sign Ty France",
+   "summary": "Padres Agree To Re-Sign Ty France (terms not reported as of 11/30)",
    "name": "Ty France",
    "team": "SDP",
    "pos": "1B",
@@ -4711,7 +4733,7 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres To Sign Shane Bieber",
+   "summary": "Padres To Sign Shane Bieber (terms not reported as of 11/30)",
    "name": "Shane Bieber",
    "team": "SDP",
    "pos": "SP",
