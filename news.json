@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Sources: 1B Alec Burleson, Cardinals reach 4-year, $55 million extension",
+   "blurb": "First baseman Alec Burleson and the Cardinals are in agreement on a four-year, $55 million contract extension with a fifth-year club option, sources told ESPN's Jeff Passan.",
+   "link": "https://www.espn.com/mlb/story/_/id/50641375/alec-burleson-st-louis-cardinals-reach-4-year-extension",
+   "time": "2026-11-30T03:55:11Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "STL"
+   ]
+  },
+  {
    "title": "Sources: Padres sign Suzuki, Bieber, Abreu while retaining King, France",
    "blurb": "The Padres signed OF Seiya Suzuki, starting pitchers Michael King and Shane Bieber, 1B Ty France and setup man Bryan Abreu, sources told ESPN.",
    "link": "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry",
@@ -3220,18 +3231,7 @@
    "teams": [
     "MIA"
    ]
-  },
-  {
-   "title": "Colorado Rockies signed free agent RHP TJ Shook to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-21T15:04:22Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "COL"
-   ]
   }
  ],
- "updated": "2026-11-30T03:43:22Z"
+ "updated": "2026-11-30T04:03:27Z"
 }
