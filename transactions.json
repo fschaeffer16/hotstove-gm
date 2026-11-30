@@ -4909,9 +4909,20 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Athletics To Sign Isiah Kiner-Falefa",
+   "name": "Isiah Kiner-Falefa",
+   "team": "ATH",
+   "pos": "SS/3B/2B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/athletics-sign-isiah-kiner-falefa.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-11-30T14:36:02Z",
+ "live": "2026-11-30T17:16:56Z",
  "seen_sids": [
   950119,
   950220,
