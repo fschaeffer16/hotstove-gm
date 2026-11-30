@@ -941,7 +941,7 @@ function hubHTML(){const codes=Object.keys(D.teams).sort((a,b)=>tnm(a).localeCom
       ${card('season',DIAMOND,live?(SE.phase==='done'?'Season complete':SE.phase==='post'?'Postseason':'In progress'):'Play ball',live?`${SE.w[ME]}-${SE.l[ME]} · 2027 Season`:'Play the 2027 Season','Every game batter by batter. Standings, box scores, the deadline and October.','data-tab="season"',live?'Continue':'Start')}
       ${card('draft',DRAFT,'War room','2027 Draft','Our own draft board, the lottery, and a mock draft with pick trades.','data-tab="draft"','Open')}
       ${card('milb',FARM,'The farm','Minor League Database','Every player at every level, 2024 to 2026. Sort, filter and look anyone up.','data-tab="milb"','Open')}
-      ${card('rank',FARM,'Our own numbers','Prospect Rankings','Every minor leaguer ranked from the data alone: each club and all of the minors.','data-tab="rank"','Open')}
+      ${card('rank',FARM,'Our own numbers','Prospect Rankings','Our ranking of every minor leaguer, from MLB Pipeline, FanGraphs and our own data: each club and all of the minors.','data-tab="rank"','Open')}
       ${card('news',NEWSI,'Around the league',"Today's Moves",'Real trades, signings and roster moves as they happen.','data-tab="moves"','Open')}
       ${card('blog',PENI,'From the front office','The Blog',BLOG&&BLOG.posts.length?'Latest: '+esc(BLOG.posts[0].title):'How the offseason is going, what the engine thinks, and what is new.','data-tab="blog"','Read')}
     </div></section>
@@ -4280,7 +4280,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261129184733';
+const BUILD='20261130035502';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
