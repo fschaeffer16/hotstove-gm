@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "title": "Chicago White Sox designated RF Rikuu Nishida for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-11-30T20:37:48Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CHW"
+   ]
+  },
+  {
+   "title": "Texas Rangers claimed LHP Hayden Harris off waivers from Colorado Rockies.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-11-30T20:37:48Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "COL",
+    "TEX"
+   ]
+  },
+  {
    "title": "White Sox Designate Rikuu Nishida For Assignment",
    "blurb": "The White Sox announced that they have designated outfielder Rikuu Nishida for assignment. With their signings of right-hander Nick Martinez and outfielder Tyrone Taylor becoming official today, they need to open one spot on the 40-man roster. More to come.",
    "link": "https://www.mlbtraderumors.com/2026/11/white-sox-designate-rikuu-nishida-for-assignment.html",
@@ -3208,29 +3231,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Who will land remaining free agents? MLB execs predict offseason",
-   "blurb": "We surveyed the sport on the biggest free agents and trade candidates as baseball's hot stove heats up.",
-   "link": "https://www.espn.com/mlb/story/_/id/50552449/offseason-survey-free-agents-trades",
-   "time": "2026-11-23T13:14:32Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Astros, Blue Jays, Padres Interested In Randy Arozarena",
-   "blurb": "The Astros, Blue Jays, and Padres are among the teams &#8220;monitoring&#8221; Randy Arozarena&#8217;s market, according to reporter Francys Romero. This trio of clubs joins the Orioles, Phillies, and Yankees as teams linked to the free agent outfielder to date. Arozarena hits the open market in adv",
-   "link": "https://www.mlbtraderumors.com/2026/11/astros-blue-jays-padres-interested-in-randy-arozarena.html",
-   "time": "2026-11-23T05:02:32Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "TOR",
-    "HOU",
-    "SDP"
-   ]
   }
  ],
- "updated": "2026-11-30T20:27:45Z"
+ "updated": "2026-11-30T20:37:48Z"
 }

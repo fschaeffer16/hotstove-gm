@@ -3308,7 +3308,7 @@
    "sid": 951269
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-24",
    "type": "sign",
    "summary": "White Sox sign OF Tyrone Taylor: 2 yrs, $17M (Heyman, NY Post; Feinsand, MLB.com)",
@@ -3325,7 +3325,8 @@
      "2029": "FREE AGENT"
     }
    },
-   "src": "MLB.com (Feinsand) https://www.mlb.com/news/tyrone-taylor-white-sox-free-agent-contract; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html"
+   "src": "MLB.com (Feinsand) https://www.mlb.com/news/tyrone-taylor-white-sox-free-agent-contract; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html",
+   "sid": 951434
   },
   {
    "date": "2026-11-24",
@@ -4952,9 +4953,37 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "type": "dfa",
+   "name": "Rikuu Nishida",
+   "team": "CHW",
+   "pos": "RF",
+   "date": "2026-11-30",
+   "summary": "Chicago White Sox designated RF Rikuu Nishida for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951435,
+   "status": "official"
+  },
+  {
+   "type": "claim",
+   "players": [
+    {
+     "name": "Hayden Harris",
+     "from": "COL",
+     "to": "TEX",
+     "forty": true,
+     "pos": "LHP"
+    }
+   ],
+   "date": "2026-11-30",
+   "summary": "Texas Rangers claimed LHP Hayden Harris off waivers from Colorado Rockies.",
+   "src": "MLB Stats API",
+   "sid": 951433,
+   "status": "official"
   }
  ],
- "live": "2026-11-30T20:27:45Z",
+ "live": "2026-11-30T20:37:48Z",
  "seen_sids": [
   950119,
   950220,
@@ -5250,6 +5279,9 @@
   951428,
   951429,
   951430,
-  951432
+  951432,
+  951433,
+  951434,
+  951435
  ]
 }
