@@ -4921,9 +4921,26 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/athletics-sign-isiah-kiner-falefa.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "type": "claim",
+   "players": [
+    {
+     "name": "Jack Anderson",
+     "from": "NYM",
+     "to": "SEA",
+     "forty": true,
+     "pos": "RHP"
+    }
+   ],
+   "date": "2026-11-30",
+   "summary": "Seattle Mariners claimed RHP Jack Anderson off waivers from New York Mets.",
+   "src": "MLB Stats API",
+   "sid": 951428,
+   "status": "official"
   }
  ],
- "live": "2026-11-30T17:16:56Z",
+ "live": "2026-11-30T19:57:37Z",
  "seen_sids": [
   950119,
   950220,
@@ -5215,6 +5232,7 @@
   951397,
   951398,
   951417,
-  951419
+  951419,
+  951428
  ]
 }

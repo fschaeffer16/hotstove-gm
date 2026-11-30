@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "Seattle Mariners claimed RHP Jack Anderson off waivers from New York Mets.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-11-30T19:57:37Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM",
+    "SEA"
+   ]
+  },
+  {
    "title": "Twins, Taj Bradley Agree To Extension",
    "blurb": "The Twins and breakout righty Taj Bradley are in agreement on a contract extension of &#8220;at least&#8221; five years, reports Jon Heyman of the New York Post. More to come.",
    "link": "https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html",
@@ -3216,18 +3228,7 @@
    "source": "MLB Trade Rumors",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Blue Jays Offered Tarik Skubal Nine-Year Deal In $400MM Range",
-   "blurb": "The Mets outpaced the market in signing Tarik Skubal to a nine-year, $450MM agreement earlier today, setting a new record as the largest contract ever given to a pitcher. The Dodgers, Padres, and Blue Jays were the other suitors known to be in on Skubal, and The Athletic&#8217;s Mitch Bannon reports",
-   "link": "https://www.mlbtraderumors.com/2026/11/blue-jays-offered-tarik-skubal-nine-year-deal-in-400mm-range.html",
-   "time": "2026-11-23T01:00:40Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "TOR"
-   ]
   }
  ],
- "updated": "2026-11-30T19:27:31Z"
+ "updated": "2026-11-30T19:57:37Z"
 }
