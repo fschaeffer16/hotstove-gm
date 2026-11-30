@@ -5052,7 +5052,7 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Yankees To Re-Sign Paul Blackburn",
+   "summary": "Yankees re-sign RHP Paul Blackburn: 2 years, $12M (Feinsand, MLB.com). The club has not confirmed it.",
    "name": "Paul Blackburn",
    "team": "NYY",
    "pos": "RP",
@@ -5061,7 +5061,7 @@
    "forty": true,
    "contract": {
     "aav": 6000000,
-    "desc": "2 yr, $12M (2027-28)",
+    "desc": "2 yr, $12M (2027-28); year-by-year salaries not reported, spread evenly",
     "yrs": {
      "2027": 6000000,
      "2028": 6000000,
@@ -5083,16 +5083,16 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Rays To Sign Matthew Boyd",
+   "summary": "Rays sign LHP Matthew Boyd: 1 year, $13M (Feinsand, MLB.com). The club has not confirmed it.",
    "name": "Matthew Boyd",
    "team": "TBR",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
+   "src": "MLB.com https://www.mlb.com/news/matthew-boyd-rays-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
    "status": "reported",
    "forty": true,
    "contract": {
     "aav": 13000000,
-    "desc": "1 yr, $13M (2027-27)",
+    "desc": "1 yr, $13M (2027)",
     "yrs": {
      "2027": 13000000,
      "2028": "FREE AGENT"
@@ -5102,11 +5102,11 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Phillies sign OF Daulton Varsho: 1 year, $12M (MLB.com, 11/30).",
+   "summary": "Phillies sign OF Daulton Varsho: 1 year, $12M (Feinsand, MLB.com). The club has not confirmed it. A wrist problem (two cysts) hurt his bat late in 2026.",
    "name": "Daulton Varsho",
    "team": "PHI",
    "pos": "CF",
-   "src": "MLB.com https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30 ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
+   "src": "MLB.com https://www.mlb.com/news/daulton-varsho-phillies-contract ; MLB.com https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30 ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
    "status": "reported",
    "forty": true,
    "contract": {
@@ -5144,18 +5144,18 @@
    "name": "Drew Rasmussen",
    "team": "TBR",
    "pos": "SP",
-   "summary": "Rays extend RHP Drew Rasmussen: 3 yrs, $60M through 2029 (Jeff Passan, ESPN, the terms; club announcement via MLB.com). He was signed only through 2027 ($8M after Tampa exercised his club option).",
+   "summary": "Rays extend RHP Drew Rasmussen: 3 yrs, $60M (2027-29) with a full no-trade clause; $3M signing bonus, then $17M, $16M and $24M (Adam Berry, MLB.com; the club announced it). It replaces the $20M 2027 option.",
    "contract": {
     "aav": 20000000,
-    "desc": "3 yr, $60M extension through 2029 (assumed 2027-29, replacing his $8M 2027 salary). Yearly salaries, bonus and any options not reported; spread evenly.",
+    "desc": "3 yr, $60M extension (2027-29), full no-trade clause: $3M signing bonus, salaries of $17M (2027), $16M (2028) and $24M (2029). Escalators can raise it to $102M (not counted until earned).",
     "yrs": {
      "2027": 20000000,
-     "2028": 20000000,
-     "2029": 20000000,
+     "2028": 16000000,
+     "2029": 24000000,
      "2030": "FREE AGENT"
     }
    },
-   "src": "https://www.mlb.com/news/drew-rasmussen-rays-extension ; https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html"
+   "src": "MLB.com https://www.mlb.com/news/drew-rasmussen-rays-extension ; https://www.mlb.com/news/drew-rasmussen-rays-extension ; https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html"
   },
   {
    "status": "reported",
