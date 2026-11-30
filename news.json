@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Sources: Phillies reach 1-year, $12M deals with Daulton Varsho, Gleyber Torres",
+   "blurb": "The Phillies on Monday gave one-year, $12 million deals to center fielder Daulton Varsho and second baseman Gleyber Torres, sources told ESPN's Jeff Passan.",
+   "link": "https://www.espn.com/mlb/story/_/id/50648132/phillies-reach-1-year-deals-daulton-varsho-gleyber-torres",
+   "time": "2026-11-30T23:32:02Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
    "title": "Mets To Sign Riley Thompson",
    "blurb": "The Mets have signed right-hander Riley Thompson to a two-year, $7MM contract, The Athletic&#8217;s Will Sammon reports. The deal will become official when Thompson passes a physical, plus the Mets will have to clear a space on their 40-man roster. More to come&#8230;",
    "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html",
@@ -3227,18 +3238,7 @@
    "teams": [
     "WSN"
    ]
-  },
-  {
-   "title": "Washington Nationals signed free agent LHP Jared Simpson to a minor league contract and invited him to spring training.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-23T19:58:07Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "WSN"
-   ]
   }
  ],
- "updated": "2026-11-30T23:28:48Z"
+ "updated": "2026-11-30T23:38:52Z"
 }

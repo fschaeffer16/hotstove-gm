@@ -4405,7 +4405,7 @@
    "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-28",
    "type": "sign",
    "summary": "Mets sign LHP Alex Vesia: 3 yrs, $39M (Will Sammon, The Athletic, via MLBTR); left-handed reliever from the Dodgers. A straight three-year deal with no options or deferrals (per Passan, ESPN, and DiComo, MLB.com, via MLB Data Warehouse, 11/29).",
@@ -4423,7 +4423,8 @@
      "2029": 13000000,
      "2030": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951452
   },
   {
    "status": "reported",
@@ -4833,7 +4834,7 @@
    }
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly.",
@@ -4851,7 +4852,8 @@
      "2029": 12500000,
      "2030": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951454
   },
   {
    "status": "reported",
@@ -5656,6 +5658,8 @@
   951441,
   951443,
   951444,
-  951445
+  951445,
+  951452,
+  951454
  ]
 }
