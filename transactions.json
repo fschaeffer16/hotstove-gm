@@ -5040,28 +5040,28 @@
    "src": "MLB Stats API (sid 951436) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-claim-philip-abner-outright-chase-hampton.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign_minor",
-   "summary": "Reds To Sign Pavin Smith",
+   "summary": "Reds sign 1B Pavin Smith to a minor league deal with an invite to big league camp (Jon Heyman, NY Post; Mark Sheldon, MLB.com; via MLBTR).",
    "name": "Pavin Smith",
    "team": "CIN",
    "pos": "1B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
-   "status": "reported"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Yankees re-sign RHP Paul Blackburn: 2 years, $12M (Feinsand, MLB.com). The club has not confirmed it.",
+   "summary": "Yankees re-sign RHP Paul Blackburn: 2 yrs, $12M (Jorge Castillo, ESPN, via MLBTR). Yearly split, options and bonus not reported, so spread evenly. New York has one open 40-man spot and needs one more move to finalize both Blackburn and Luis Arraez.",
    "name": "Paul Blackburn",
    "team": "NYY",
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-re-sign-paul-blackburn-2.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 6000000,
-    "desc": "2 yr, $12M (2027-28); year-by-year salaries not reported, spread evenly",
+    "desc": "2 yrs, $12M (2027-28); yearly split not reported, spread evenly",
     "yrs": {
      "2027": 6000000,
      "2028": 6000000,
@@ -5081,14 +5081,14 @@
    "status": "official"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Rays sign LHP Matthew Boyd: 1 year, $13M (Feinsand, MLB.com). The club has not confirmed it.",
+   "summary": "Rays sign LHP Matthew Boyd: 1 yr, $13M (Jon Heyman, NY Post, the guarantee; Jeff Passan, ESPN, the length; via MLBTR). No options, bonus or deferrals reported.",
    "name": "Matthew Boyd",
    "team": "TBR",
    "pos": "SP",
-   "src": "MLB.com https://www.mlb.com/news/matthew-boyd-rays-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
-   "status": "reported",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
    "forty": true,
    "contract": {
     "aav": 13000000,
@@ -5100,14 +5100,14 @@
    }
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Phillies sign OF Daulton Varsho: 1 year, $12M (Feinsand, MLB.com). The club has not confirmed it. A wrist problem (two cysts) hurt his bat late in 2026.",
+   "summary": "Phillies sign OF Daulton Varsho: 1 yr, $12M (Matt Gelb, The Athletic, via MLBTR). No options, bonus or deferrals reported. MLBTR had predicted 2 yrs, $20M.",
    "name": "Daulton Varsho",
    "team": "PHI",
    "pos": "CF",
-   "src": "MLB.com https://www.mlb.com/news/daulton-varsho-phillies-contract ; MLB.com https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30 ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
-   "status": "reported",
+   "src": "MLB.com https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30 ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
    "forty": true,
    "contract": {
     "aav": 12000000,
@@ -5119,18 +5119,18 @@
    }
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Nationals To Sign Taylor Hearn",
+   "summary": "Nationals sign LHP Taylor Hearn: 1 yr, $2.5M with a $2.75M club option for 2028 and up to $600K in incentives (Jeff Passan, ESPN, via MLBTR). Buyout not reported; the option and incentives don't count toward the CBT until exercised or earned.",
    "name": "Taylor Hearn",
    "team": "WSN",
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/nationals-to-sign-taylor-hearn.html",
-   "status": "reported",
    "forty": true,
    "contract": {
     "aav": 2500000,
-    "desc": "1 yr, $2.5M (2027-27)",
+    "desc": "1 yr, $2.5M (2027) + $2.75M 2028 club option (buyout not reported); up to $600K incentives",
     "yrs": {
      "2027": 2500000,
      "2028": "FREE AGENT"
