@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Toronto Blue Jays sent C Shawn Ross outright to Buffalo Bisons.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-11-30T23:48:56Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "TOR"
+   ]
+  },
+  {
    "title": "Sources: Phillies reach 1-year, $12M deals with Daulton Varsho, Gleyber Torres",
    "blurb": "The Phillies on Monday gave one-year, $12 million deals to center fielder Daulton Varsho and second baseman Gleyber Torres, sources told ESPN's Jeff Passan.",
    "link": "https://www.espn.com/mlb/story/_/id/50648132/phillies-reach-1-year-deals-daulton-varsho-gleyber-torres",
@@ -3227,18 +3238,7 @@
    "teams": [
     "NYY"
    ]
-  },
-  {
-   "title": "Washington Nationals signed free agent RHP Marc Church to a minor league contract and invited him to spring training.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-23T19:58:07Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "WSN"
-   ]
   }
  ],
- "updated": "2026-11-30T23:38:52Z"
+ "updated": "2026-11-30T23:48:56Z"
 }

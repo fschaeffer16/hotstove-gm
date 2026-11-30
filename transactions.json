@@ -4680,7 +4680,8 @@
    "pos": "C",
    "summary": "Blue Jays designated C Shawn Ross for assignment to clear a 40-man spot for Jazz Chisholm Jr., whose deal is now official (Mitch Bannon, The Athletic, via MLBTR). Toronto still needs another 40-man move to finalize Adrián Morejón (5 yrs, $115M).",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html",
-   "status": "official"
+   "status": "official",
+   "sid": 951455
   },
   {
    "date": "2026-11-29",
@@ -4710,7 +4711,8 @@
    "pos": "SS",
    "summary": "Blue Jays designated SS Christian Cairo for assignment to clear a 40-man spot for LHP Adrián Morejón, whose 5-yr, $115M deal is now official (club announcement, via MLBTR). Toronto claimed Cairo from the Dodgers Nov. 19.",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-christian-cairo-for-assignment.html",
-   "status": "official"
+   "status": "official",
+   "sid": 951456
   },
   {
    "date": "2026-11-29",
@@ -5348,9 +5350,20 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "type": "outright",
+   "name": "Shawn Ross",
+   "team": "TOR",
+   "pos": "C",
+   "date": "2026-11-30",
+   "summary": "Toronto Blue Jays sent C Shawn Ross outright to Buffalo Bisons.",
+   "src": "MLB Stats API",
+   "sid": 951457,
+   "status": "official"
   }
  ],
- "live": "2026-11-30T23:08:43Z",
+ "live": "2026-11-30T23:48:56Z",
  "seen_sids": [
   950119,
   950220,
@@ -5660,6 +5673,9 @@
   951444,
   951445,
   951452,
-  951454
+  951454,
+  951455,
+  951456,
+  951457
  ]
 }
