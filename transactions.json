@@ -4663,9 +4663,42 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres To Sign Bryan Abreu",
+   "name": "Bryan Abreu",
+   "team": "SDP",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
+   "status": "reported",
+   "forty": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "summary": "Padres Re-Sign Michael King",
+   "name": "Michael King",
+   "team": "SDP",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 27000000,
+    "desc": "4 yr, $108M (2027-30)",
+    "yrs": {
+     "2027": 27000000,
+     "2028": 27000000,
+     "2029": 27000000,
+     "2030": 27000000,
+     "2031": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-11-30T02:23:01Z",
+ "live": "2026-11-30T02:33:05Z",
  "seen_sids": [
   950119,
   950220,
