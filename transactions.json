@@ -4992,9 +4992,30 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "type": "outright",
+   "name": "Chase Hampton",
+   "team": "NYY",
+   "pos": "RHP",
+   "date": "2026-11-30",
+   "summary": "New York Yankees sent RHP Chase Hampton outright to Scranton/Wilkes-Barre Highlanders.",
+   "src": "MLB Stats API",
+   "sid": 951436,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign_minor",
+   "summary": "Reds To Sign Pavin Smith",
+   "name": "Pavin Smith",
+   "team": "CIN",
+   "pos": "1B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
+   "status": "reported"
   }
  ],
- "live": "2026-11-30T21:07:57Z",
+ "live": "2026-11-30T21:18:10Z",
  "seen_sids": [
   950119,
   950220,
@@ -5293,6 +5314,8 @@
   951432,
   951433,
   951434,
-  951435
+  951435,
+  951436,
+  951437
  ]
 }
