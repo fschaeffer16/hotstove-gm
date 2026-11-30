@@ -4594,7 +4594,7 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-29",
    "type": "sign",
    "summary": "Rangers sign CF Cedric Mullins: 1 yr, $3.75M (Ken Rosenthal, The Athletic; Evan Grant, Dallas Morning News, first had them nearing a deal; via MLBTR). Gives Texas a center fielder while Evan Carter recovers from surgery.",
@@ -4610,7 +4610,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html",
+   "sid": 951419
   },
   {
    "date": "2026-11-29",
@@ -5213,6 +5214,7 @@
   951396,
   951397,
   951398,
-  951417
+  951417,
+  951419
  ]
 }
