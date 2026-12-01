@@ -1,6 +1,81 @@
 {
  "items": [
   {
+   "title": "Kansas City Royals designated RHP Steven Zobac for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-01T21:34:09Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "KCR"
+   ]
+  },
+  {
+   "title": "Kansas City Royals designated RHP Spencer Bivens for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-01T21:34:09Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "KCR"
+   ]
+  },
+  {
+   "title": "Why the Yankees didn't re-sign Jazz Chisholm Jr.",
+   "blurb": "Jorge Castillo and Buster Olney evaluate Jazz Chisholm Jr.'s deal with the Toronto Blue Jays",
+   "link": "https://www.espn.com/video/clip/_/id/50656818/why-yankees-re-sign-jazz-chisholm-jr",
+   "time": "2026-12-01T21:33:39Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
+   "title": "Is a reliever worth $115 million?",
+   "blurb": "David Schoenfield and Buster Olney evaluate the Adrian Morejon contract with the Blue Jays",
+   "link": "https://www.espn.com/video/clip/_/id/50656808/is-reliever-worth-115-million",
+   "time": "2026-12-01T21:33:26Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
+   "title": "Will the Mets big spending pay off?",
+   "blurb": "Buster Olney and Jorge Castillo discuss the Mets signing of Tarik Skubal and other pricey free agents",
+   "link": "https://www.espn.com/video/clip/_/id/50656769/will-mets-big-spending-pay-off",
+   "time": "2026-12-01T21:33:02Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "Cubs To Sign Yoan Moncada On Minor League Deal",
+   "blurb": "The Cubs and third baseman Yoan Moncada have agreed to a minor league contract, reports Francys Romero of BeisbolFR.com. The Movement Baseball client&#8217;s deal can max out at $3.2MM if he makes the club and hits all of the baked-in incentives, Romero adds. More to come.",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+   "time": "2026-12-01T21:32:57Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
+   "title": "Rockies To Acquire Rikuu Nishida",
+   "blurb": "The Rockies are acquiring utility player Rikuu Nishida from the White Sox, reports Mark Feinsand of MLB.com. Nishida was designated for assignment on Monday. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/12/rockies-to-acquire-rikuu-nishida.html",
+   "time": "2026-12-01T21:32:42Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "COL"
+   ]
+  },
+  {
    "title": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
    "blurb": "",
    "link": "",
@@ -3172,84 +3247,7 @@
    "teams": [
     "WSN"
    ]
-  },
-  {
-   "title": "Athletics signed free agent RHP Houston Roth to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATH"
-   ]
-  },
-  {
-   "title": "Houston Astros signed free agent RHP Nestor Lorant to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "HOU"
-   ]
-  },
-  {
-   "title": "Milwaukee Brewers signed free agent SS Braden Shewmake to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "MIL"
-   ]
-  },
-  {
-   "title": "Chicago White Sox signed free agent SS Eduardo Garcia to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CHW"
-   ]
-  },
-  {
-   "title": "Athletics signed free agent LHP Adam Seminaris to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATH"
-   ]
-  },
-  {
-   "title": "Arizona Diamondbacks signed free agent RHP Sandy Gaston to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ARI"
-   ]
-  },
-  {
-   "title": "Philadelphia Phillies signed free agent C Ricardo Olivar to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PHI"
-   ]
   }
  ],
- "updated": "2026-12-01T21:24:05Z"
+ "updated": "2026-12-01T21:34:09Z"
 }

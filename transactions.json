@@ -5491,8 +5491,9 @@
    "team": "KCR",
    "pos": "CF/LF/RF",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
-   "status": "reported",
-   "forty": true
+   "status": "official",
+   "forty": true,
+   "sid": 951530
   },
   {
    "date": "2026-12-01",
@@ -5639,9 +5640,41 @@
    "src": "MLB Stats API",
    "sid": 951525,
    "status": "official"
+  },
+  {
+   "type": "dfa",
+   "name": "Steven Zobac",
+   "team": "KCR",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Kansas City Royals designated RHP Steven Zobac for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951529,
+   "status": "official"
+  },
+  {
+   "type": "dfa",
+   "name": "Spencer Bivens",
+   "team": "KCR",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Kansas City Royals designated RHP Spencer Bivens for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951528,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign_minor",
+   "summary": "Cubs To Sign Yoan Moncada On Minor League Deal",
+   "name": "Yoán Moncada",
+   "team": "CHC",
+   "pos": "3B",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+   "status": "reported"
   }
  ],
- "live": "2026-12-01T21:24:05Z",
+ "live": "2026-12-01T21:34:09Z",
  "seen_sids": [
   950119,
   950220,
@@ -5971,6 +6004,9 @@
   951523,
   951524,
   951525,
-  951527
+  951527,
+  951528,
+  951529,
+  951530
  ]
 }
