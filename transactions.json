@@ -5428,6 +5428,36 @@
     }
    },
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign_minor",
+   "name": "LaMonte Wade Jr.",
+   "team": "ARI",
+   "pos": "1B",
+   "summary": "Diamondbacks sign 1B/OF LaMonte Wade Jr. to a minor league deal (Will Sammon, The Athletic, via MLBTR); left-handed depth as Arizona keeps looking for first base help.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/d-backs-lamonte-wade-jr-agree-to-minor-league-deal.html"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign_minor",
+   "name": "Jonathan Hernández",
+   "team": "ARI",
+   "pos": "RP",
+   "summary": "Diamondbacks sign RHP Jonathan Hernández to a minor league deal; $2M if he makes the big league roster (Jon Heyman, NY Post, via MLBTR).",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/d-backs-lamonte-wade-jr-agree-to-minor-league-deal.html"
+  },
+  {
+   "status": "reported",
+   "date": "2026-11-30",
+   "type": "sign_minor",
+   "name": "Andrew Saalfrank",
+   "team": "ARI",
+   "pos": "RP",
+   "summary": "Diamondbacks re-sign LHP Andrew Saalfrank to a minor league deal after non-tendering him; he missed 2026 after shoulder surgery (Nick Piecoro, Arizona Republic, via MLBTR).",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/d-backs-lamonte-wade-jr-agree-to-minor-league-deal.html"
   }
  ],
  "live": "2026-11-30T23:58:59Z",
