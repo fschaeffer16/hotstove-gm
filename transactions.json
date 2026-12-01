@@ -5566,9 +5566,28 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign",
+   "summary": "Phillies To Sign Ramón Laureano",
+   "name": "Ramón Laureano",
+   "team": "PHI",
+   "pos": "RF/LF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/phillies-talks-sign-ramon-laureano.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 12000000,
+    "desc": "1 yr, $12M (2027-27)",
+    "yrs": {
+     "2027": 12000000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-12-01T14:42:08Z",
+ "live": "2026-12-01T15:02:13Z",
  "seen_sids": [
   950119,
   950220,
