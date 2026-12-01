@@ -5485,9 +5485,28 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign",
+   "summary": "Rays To Sign Jeffrey Springs",
+   "name": "Jeffrey Springs",
+   "team": "TBR",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-to-sign-jeffrey-springs.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 4000000,
+    "desc": "1 yr, $4M (2027-27)",
+    "yrs": {
+     "2027": 4000000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-12-01T03:50:09Z",
+ "live": "2026-12-01T04:20:15Z",
  "seen_sids": [
   950119,
   950220,
