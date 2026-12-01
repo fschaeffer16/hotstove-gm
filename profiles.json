@@ -23,6 +23,51 @@
    "note": "the 2025 minor-league pitcher of the year; he spent 2026 learning new pitches, then finished well in Triple-A and in the majors",
    "src": "owner note (11/27/2026)",
    "owner": true
+  },
+  "Riley Thompson": {
+   "est": {
+    "war": 0.7,
+    "era": 4.55,
+    "fip": 4.5,
+    "ip": 105,
+    "gs": 16,
+    "g": 26,
+    "k": 0.215,
+    "bb": 0.085,
+    "hr": 0.033
+   },
+   "enote": "Our estimate from his overseas numbers, marked down for the jump to the majors. It is not a published projection. Korea, 2026: 2.69 ERA in 22 starts, about 29% strikeouts; 3.45 ERA in 30 starts in 2025.",
+   "src": "npb/kbo lines on file; MLB.com, 11/30/2026"
+  },
+  "Kona Takahashi": {
+   "est": {
+    "war": 0.8,
+    "era": 4.6,
+    "fip": 4.6,
+    "ip": 125,
+    "gs": 22,
+    "g": 24,
+    "k": 0.155,
+    "bb": 0.08,
+    "hr": 0.032
+   },
+   "enote": "Our estimate from his overseas numbers, marked down for the jump to the majors. It is not a published projection. Japan: 2.54 ERA in 138.1 innings in 2026 (21% strikeouts), 3.04 in 148 innings in 2025 (14%).",
+   "src": "npb.jp season lines, 2025-26"
+  },
+  "Hiromi Itoh": {
+   "est": {
+    "war": 1.1,
+    "era": 4.25,
+    "fip": 4.2,
+    "ip": 150,
+    "gs": 26,
+    "g": 27,
+    "k": 0.19,
+    "bb": 0.058,
+    "hr": 0.031
+   },
+   "enote": "Our estimate from his overseas numbers, marked down for the jump to the majors. It is not a published projection. Japan: 3.18 ERA in 172.2 innings in 2026 (22% strikeouts, 5% walks), 2.52 in 196.2 innings in 2025.",
+   "src": "npb.jp season lines, 2025-26"
   }
  }
 }
