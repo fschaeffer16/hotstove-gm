@@ -4256,7 +4256,8 @@
    }
   },
   {
-   "status": "official",
+   "status": "reported",
+   "sid": 951445,
    "date": "2026-11-27",
    "type": "sign",
    "summary": "Twins sign UT Ryan Fitzgerald to a major league deal (Ken Rosenthal, The Athletic, via MLBTR); terms not yet reported, so no CBT number yet. Minnesota has open 40-man spots, so no corresponding move is needed. He debuted with the Twins in 2025 before the Dodgers claimed him. It is a split contract (Aaron Gleeman, via MLBTR, 11/28); salary still not reported.",
@@ -4264,8 +4265,7 @@
    "team": "MIN",
    "pos": "UT",
    "forty": true,
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-sign-ryan-fitzgerald-to-major-league-deal.html",
-   "sid": 951445
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-sign-ryan-fitzgerald-to-major-league-deal.html"
   },
   {
    "status": "reported",
@@ -4405,7 +4405,8 @@
    "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
   },
   {
-   "status": "official",
+   "status": "reported",
+   "sid": 951452,
    "date": "2026-11-28",
    "type": "sign",
    "summary": "Mets sign LHP Alex Vesia: 3 yrs, $39M (Will Sammon, The Athletic, via MLBTR); left-handed reliever from the Dodgers. A straight three-year deal with no options or deferrals (per Passan, ESPN, and DiComo, MLB.com, via MLB Data Warehouse, 11/29).",
@@ -4423,8 +4424,7 @@
      "2029": 13000000,
      "2030": "FREE AGENT"
     }
-   },
-   "sid": 951452
+   }
   },
   {
    "status": "reported",
@@ -4522,7 +4522,8 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html"
   },
   {
-   "status": "official",
+   "status": "reported",
+   "sid": 951439,
    "date": "2026-11-29",
    "type": "sign",
    "summary": "Twins sign UT Edmundo Sosa: 2 yrs, $17.5M with an opt-out after 2027, plus up to $3.5M in incentives (Jeff Passan, ESPN; salaries per Jon Heyman, NY Post, via MLBTR). A second-base candidate after Royce Lewis was traded; hit .247/.283/.429 for the Phillies in 2026.",
@@ -4539,8 +4540,7 @@
      "2028": 10000000,
      "2029": "FREE AGENT"
     }
-   },
-   "sid": 951439
+   }
   },
   {
    "status": "reported",
@@ -4673,15 +4673,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html; ESPN https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
   },
   {
+   "status": "official",
+   "sid": 951455,
    "date": "2026-11-29",
    "type": "dfa",
    "name": "Shawn Ross",
    "team": "TOR",
    "pos": "C",
    "summary": "Blue Jays designated C Shawn Ross for assignment to clear a 40-man spot for Jazz Chisholm Jr., whose deal is now official (Mitch Bannon, The Athletic, via MLBTR). Toronto still needs another 40-man move to finalize Adrián Morejón (5 yrs, $115M).",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html",
-   "status": "official",
-   "sid": 951455
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html"
   },
   {
    "date": "2026-11-29",
@@ -4704,15 +4704,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-zack-kelly-agree-to-minor-league-deal.html"
   },
   {
+   "status": "official",
+   "sid": 951456,
    "date": "2026-11-29",
    "type": "dfa",
    "name": "Christian Cairo",
    "team": "TOR",
    "pos": "SS",
    "summary": "Blue Jays designated SS Christian Cairo for assignment to clear a 40-man spot for LHP Adrián Morejón, whose 5-yr, $115M deal is now official (club announcement, via MLBTR). Toronto claimed Cairo from the Dodgers Nov. 19.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-christian-cairo-for-assignment.html",
-   "status": "official",
-   "sid": 951456
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-christian-cairo-for-assignment.html"
   },
   {
    "date": "2026-11-29",
@@ -4755,15 +4755,15 @@
    "src": "Roster Resource offseason tracker (owner upload, 11/30)"
   },
   {
+   "status": "reported",
+   "sid": 951460,
    "date": "2026-11-29",
    "type": "dfa",
-   "status": "official",
    "name": "Jeff Criswell",
    "team": "COL",
    "pos": "RHP",
    "summary": "Rockies designated RHP Jeff Criswell for assignment (pending), to clear a 40-man spot.",
-   "src": "Roster Resource offseason tracker (owner upload, 11/30)",
-   "sid": 951460
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
   },
   {
    "date": "2026-11-29",
@@ -4837,7 +4837,8 @@
    }
   },
   {
-   "status": "official",
+   "status": "reported",
+   "sid": 951454,
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly.",
@@ -4855,8 +4856,7 @@
      "2029": 12500000,
      "2030": "FREE AGENT"
     }
-   },
-   "sid": 951454
+   }
   },
   {
    "status": "reported",
@@ -5228,15 +5228,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-cole-sulser-to-major-league-contract.html"
   },
   {
+   "status": "official",
+   "sid": 951444,
    "date": "2026-11-30",
    "type": "outright",
-   "status": "official",
    "name": "Brett Kerry",
    "team": "LAA",
    "pos": "RHP",
    "summary": "Angels outrighted RHP Brett Kerry to Triple-A Salt Lake after he cleared waivers (club announcement, via MLBTR). LAA 40-man drops to 39.",
-   "src": "https://www.mlbtraderumors.com/2026/11/angels-outright-brett-kerry.html",
-   "sid": 951444
+   "src": "https://www.mlbtraderumors.com/2026/11/angels-outright-brett-kerry.html"
   },
   {
    "date": "2026-11-30",
@@ -5255,15 +5255,15 @@
    "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html"
   },
   {
+   "status": "official",
+   "sid": 951441,
    "date": "2026-11-30",
    "type": "dfa",
-   "status": "official",
    "name": "Joe Rock",
    "team": "ATH",
    "pos": "LHP",
    "summary": "Athletics designated LHP Joe Rock for assignment to clear a 40-man spot for waiver claim Robert Stock (club announcement, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html",
-   "sid": 951441
+   "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html"
   },
   {
    "date": "2026-11-30",
@@ -5282,9 +5282,10 @@
    "src": "https://www.mlbtraderumors.com/2026/11/braves-to-claim-jose-tena.html"
   },
   {
+   "status": "reported",
+   "sid": 951461,
    "date": "2026-11-30",
    "type": "sign",
-   "status": "official",
    "name": "Connor Wong",
    "team": "PIT",
    "pos": "C",
@@ -5299,8 +5300,7 @@
      "2029": "FREE AGENT"
     }
    },
-   "src": "https://www.mlbtraderumors.com/2026/11/pirates-to-sign-connor-wong.html",
-   "sid": 951461
+   "src": "https://www.mlbtraderumors.com/2026/11/pirates-to-sign-connor-wong.html"
   },
   {
    "date": "2026-11-30",
@@ -5314,33 +5314,33 @@
    "src": "https://www.mlbtraderumors.com/2026/11/pirates-sign-jp-sears.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign_minor",
-   "summary": "Rays Sign Zack Littell To Minors Contract",
    "name": "Zack Littell",
    "team": "TBR",
    "pos": "SP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
-   "status": "reported"
+   "summary": "Rays re-sign RHP Zack Littell to a minor league deal (Will Sammon, The Athletic); he'd make $2.5M in the majors plus up to $1.5M in bonuses (Jon Heyman, NY Post; via MLBTR).",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Phillies To Sign Gleyber Torres",
    "name": "Gleyber Torres",
    "team": "PHI",
    "pos": "2B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
-   "status": "reported",
    "forty": true,
+   "summary": "Phillies sign 2B Gleyber Torres: 1 yr, $12M (Jon Heyman, NY Post, the agreement; Robert Murray, FanSided, the terms; via MLBTR). No options, bonus or deferrals reported. It's Philadelphia's second $12M one-year deal today, after Daulton Varsho.",
    "contract": {
     "aav": 12000000,
-    "desc": "1 yr, $12M (2027-27)",
+    "desc": "1 yr, $12M (2027); no options, bonus or deferrals reported",
     "yrs": {
      "2027": 12000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html"
   },
   {
    "date": "2026-11-30",
