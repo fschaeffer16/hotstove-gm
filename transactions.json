@@ -5458,6 +5458,22 @@
    "pos": "RP",
    "summary": "Diamondbacks re-sign LHP Andrew Saalfrank to a minor league deal after non-tendering him; he missed 2026 after shoulder surgery (Nick Piecoro, Arizona Republic, via MLBTR).",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/d-backs-lamonte-wade-jr-agree-to-minor-league-deal.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "trade",
+   "status": "reported",
+   "summary": "Mariners reacquire UT José Caballero from the Yankees for a relief pitcher and a pitching prospect, neither yet named (Jeff Passan, ESPN, via MLBTR). Caballero, 30, debuted with Seattle in 2023 and hit .231/.290/.365 with 14 HR in 136 games for New York in 2026; he plays 2B, SS, 3B and OF. Return to be filled in once named.",
+   "players": [
+    {
+     "name": "José Caballero",
+     "from": "NYY",
+     "to": "SEA",
+     "forty": true,
+     "pos": "UT"
+    }
+   ],
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html; Jeff Passan, ESPN https://x.com/JeffPassan/status/2127584299948122619"
   }
  ],
  "live": "2026-11-30T23:58:59Z",
