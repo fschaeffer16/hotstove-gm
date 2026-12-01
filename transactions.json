@@ -4898,7 +4898,7 @@
    "sid": 951501
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Padres To Sign Shane Bieber (terms not reported as of 11/30)",
@@ -4906,7 +4906,8 @@
    "team": "SDP",
    "pos": "SP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
-   "forty": true
+   "forty": true,
+   "sid": 951502
   },
   {
    "date": "2026-11-30",
@@ -5927,6 +5928,7 @@
   951492,
   951498,
   951499,
-  951501
+  951501,
+  951502
  ]
 }
