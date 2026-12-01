@@ -5559,8 +5559,9 @@
    "team": "BOS",
    "pos": "SP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
-   "status": "reported",
-   "forty": true
+   "status": "official",
+   "forty": true,
+   "sid": 951561
   },
   {
    "date": "2026-12-01",
@@ -5570,7 +5571,7 @@
    "team": "MIA",
    "pos": "LF/RF/DH",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/marlins-sign-randal-grichuk.html",
-   "status": "reported",
+   "status": "official",
    "forty": true,
    "contract": {
     "aav": 5000000,
@@ -5579,7 +5580,8 @@
      "2027": 5000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951562
   },
   {
    "date": "2026-12-01",
@@ -6089,6 +6091,8 @@
   951538,
   951545,
   951546,
-  951547
+  951547,
+  951561,
+  951562
  ]
 }

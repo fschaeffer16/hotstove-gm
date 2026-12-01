@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Braves, Taylor Trammell Agree To Minor League Deal",
+   "blurb": "The Braves have an agreement with outfielder Taylor Trammell on a minor league contract, as first reported by Robert Murray of FanSided. The CAA client gets a non-roster invite to Spring Training and will be paid a $1.35MM base salary if he cracks the big league roster, reports Jon Heyman of The New",
+   "link": "https://www.mlbtraderumors.com/2026/12/braves-taylor-trammell-agree-to-minor-league-deal.html",
+   "time": "2026-12-01T23:41:26Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
+   "title": "Marlins Designate Cameron Weston For Assignment",
+   "blurb": "The Marlins announced that right-hander Cameron Weston has been designated for assignment. That&#8217;s the corresponding move to open a 40-man spot for outfielder Randal Grichuk, whose signing is now official. More to come.",
+   "link": "https://www.mlbtraderumors.com/2026/12/marlins-designate-cameron-weston-for-assignment.html",
+   "time": "2026-12-01T23:35:26Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "MIA"
+   ]
+  },
+  {
    "title": "Padres, lefty reliever JoJo Romero reach 3-year deal worth $21 million",
    "blurb": "The Padres and lefty reliever JoJo Romero reached a three-year agreement worth $21 million on Tuesday.",
    "link": "https://www.espn.com/mlb/story/_/id/50657694/padres-reliever-jojo-romero-reach-3-year-deal-worth-21-million",
@@ -3230,27 +3252,7 @@
    "teams": [
     "MIL"
    ]
-  },
-  {
-   "title": "Brewers Sign Antonio Senzatela",
-   "blurb": "The Brewers announced that they have signed right-hander Antonio Senzatela to a one-year contract. The financial terms of the deal for the Republik Sports client have not yet been reported. First baseman/outfielder Tyler Black has been designated for assignment to open a 40-man roster spot. More to ",
-   "link": "https://www.mlbtraderumors.com/2026/11/brewers-sign-antonio-senzatela.html",
-   "time": "2026-11-25T19:04:17Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "MIL"
-   ]
-  },
-  {
-   "title": "MLB sues players' union, asking court to declare lockout legal",
-   "blurb": "Major League Baseball sued its players' association in federal court on Wednesday, asking that its contemplated lockout next week be declared legal",
-   "link": "https://www.espn.com/mlb/story/_/id/50595155/mlb-sues-players-union-asking-court-declare-lockout-legal",
-   "time": "2026-11-25T18:02:39Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-01T23:34:44Z"
+ "updated": "2026-12-01T23:44:48Z"
 }
