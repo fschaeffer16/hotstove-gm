@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Was Trevor Rogers the right signing for the Cubs?",
+   "blurb": "David Schoenfield and Buster Olney discuss the Cubs free agent additions",
+   "link": "https://www.espn.com/video/clip/_/id/50657000/was-trevor-rogers-right-signing-cubs",
+   "time": "2026-12-01T21:47:39Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
+   "title": "How to rate the Orioles signing of Freddy Peralta?",
+   "blurb": "Jorge Castillo and Buster Olney discuss the Orioles signings of Freddy Peralta and Luis Robert Jr.",
+   "link": "https://www.espn.com/video/clip/_/id/50656992/how-rate-orioles-signing-freddy-peralta",
+   "time": "2026-12-01T21:47:28Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "BAL"
+   ]
+  },
+  {
+   "title": "Did the White Sox overpay for their starting pitchers?",
+   "blurb": "David Schoenfield and Buster Olney discuss the White Sox signing starting pitchers Dustin May and Nick Martinez",
+   "link": "https://www.espn.com/video/clip/_/id/50656961/did-white-sox-overpay-their-starting-pitchers",
+   "time": "2026-12-01T21:47:17Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "CHW"
+   ]
+  },
+  {
    "title": "Braves signings were not flashy but very solid",
    "blurb": "Jorge Castillo and Buster Olney describe why the Atlanta Braves did well signing Tyler Mahle and Mauricio Dubon",
    "link": "https://www.espn.com/video/clip/_/id/50656911/braves-signings-were-not-flashy-very-solid",
@@ -9,6 +42,17 @@
    "kind": "news",
    "teams": [
     "ATL"
+   ]
+  },
+  {
+   "title": "Padres Planning To Sign At Least Two More Starting Pitchers",
+   "blurb": "The Padres have been extraordinarily active since last Sunday night, and we may not have heard the last of them in the run-up to the lockout. President of baseball operations A.J. Preller is still planning to sign a minimum of two more starting pitchers this winter, Kevin Acee of the San Diego Union",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-planning-to-sign-at-least-two-more-starting-pitchers.html",
+   "time": "2026-12-01T21:38:39Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "SDP"
    ]
   },
   {
@@ -3202,52 +3246,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Ripple effects of Tarik Skubal signing on Mets, Dodgers and more",
-   "blurb": "The impact of the record deal for MLB's top free agent extends past his new team to the top suitors who missed out on him.",
-   "link": "https://www.espn.com/mlb/story/_/id/50575245/ripple-effects-skubal-signing-dodgers-padres-blue-jays",
-   "time": "2026-11-25T12:26:36Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "LAD",
-    "NYM"
-   ]
-  },
-  {
-   "title": "Pittsburgh Pirates signed free agent RHP Carlos Guzman to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:37:29Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PIT"
-   ]
-  },
-  {
-   "title": "Tampa Bay Rays signed free agent RHP Alexander Cornielle to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:37:29Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TBR"
-   ]
-  },
-  {
-   "title": "San Diego Padres signed free agent SS Jose Devers to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:37:29Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SDP"
-   ]
   }
  ],
- "updated": "2026-12-01T21:44:13Z"
+ "updated": "2026-12-01T21:54:16Z"
 }
