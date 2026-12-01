@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Braves signings were not flashy but very solid",
+   "blurb": "Jorge Castillo and Buster Olney describe why the Atlanta Braves did well signing Tyler Mahle and Mauricio Dubon",
+   "link": "https://www.espn.com/video/clip/_/id/50656911/braves-signings-were-not-flashy-very-solid",
+   "time": "2026-12-01T21:39:10Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "Kansas City Royals designated RHP Steven Zobac for assignment.",
    "blurb": "",
    "link": "",
@@ -20,6 +31,28 @@
    "kind": "official",
    "teams": [
     "KCR"
+   ]
+  },
+  {
+   "title": "Why the Twins made one of the most surprising moves of the MLB offseason",
+   "blurb": "David Schoenfield and Buster Olney evaluate Sonny Gray's return to Minnesota",
+   "link": "https://www.espn.com/video/clip/_/id/50656862/why-twins-made-one-most-surprising-moves-mlb-offseason",
+   "time": "2026-12-01T21:34:06Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "MIN"
+   ]
+  },
+  {
+   "title": "Guardians made the right moves, focused on pitching",
+   "blurb": "Jorge Castillo and Buster Olney detail why Cleveland had a successful November",
+   "link": "https://www.espn.com/video/clip/_/id/50656831/guardians-made-right-moves-focused-pitching",
+   "time": "2026-12-01T21:33:54Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "CLE"
    ]
   },
   {
@@ -3214,40 +3247,7 @@
    "teams": [
     "SDP"
    ]
-  },
-  {
-   "title": "Texas Rangers signed free agent C Darrien Miller to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:37:29Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TEX"
-   ]
-  },
-  {
-   "title": "Texas Rangers signed free agent RF Bryce Johnson to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:37:29Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TEX"
-   ]
-  },
-  {
-   "title": "Washington Nationals signed free agent RHP Hagen Danner to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:37:29Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "WSN"
-   ]
   }
  ],
- "updated": "2026-12-01T21:34:09Z"
+ "updated": "2026-12-01T21:44:13Z"
 }

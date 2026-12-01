@@ -4977,7 +4977,7 @@
    "src": "https://www.mlbtraderumors.com/2026/11/mariners-claim-jack-anderson-waivers-mets.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Twins sign LHP Steven Okert: 1 yr, $7M with a 2028 club option (Jeff Passan, ESPN, via MLBTR and NBC Sports; Jon Heyman, NY Post, says the deal is in place; Will Sammon, The Athletic, first had it). Option terms not reported. Fills the Twins' left-handed relief need.",
@@ -4993,7 +4993,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html ; NBC Sports https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html ; NBC Sports https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal",
+   "sid": 951531
   },
   {
    "sid": 951435,
@@ -6007,6 +6008,7 @@
   951527,
   951528,
   951529,
-  951530
+  951530,
+  951531
  ]
 }
