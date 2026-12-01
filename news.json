@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "Busy Yankees trade José Caballero to Mariners, clear path for Anthony Volpe",
+   "blurb": "The Yankees stayed busy on Monday night, trading utilityman José Caballero to the Mariners for right-handed reliever Michael Rucker and minor league pitcher Nate Taylor, the club announced, one day after agreeing to terms with second baseman Luis Arraez.",
+   "link": "https://www.espn.com/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe",
+   "time": "2026-12-01T03:39:46Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "NYY",
+    "SEA"
+   ]
+  },
+  {
    "title": "Prosecutors make closing arguments in Emmanuel Clase sports betting trial",
    "blurb": "Emmanuel Clase sat still and composed while facing the jury as a federal prosecutor called him the \"lynchpin\" of a gambling conspiracy.",
    "link": "https://www.espn.com/mlb/story/_/id/50650010/prosecutors-make-closing-arguments-emmanuel-clase-trial",
@@ -3228,18 +3240,7 @@
    "source": "MLB Trade Rumors",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Sources: Free agent Trevor Rogers, Cubs reach 5-year deal",
-   "blurb": "The Cubs have agreed to a 5-year contract with free agent pitcher Trevor Rogers, sources told ESPN's Jesse Rogers.",
-   "link": "https://www.espn.com/mlb/story/_/id/50579432/sources-free-agent-trevor-rogers-cubs-reach-5-year-deal",
-   "time": "2026-11-24T04:06:54Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "CHC"
-   ]
   }
  ],
- "updated": "2026-12-01T03:20:02Z"
+ "updated": "2026-12-01T03:40:06Z"
 }
