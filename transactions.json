@@ -5721,9 +5721,20 @@
    "src": "MLB Stats API",
    "sid": 951538,
    "status": "official"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign",
+   "summary": "Cardinals To Sign Pete Fairbanks",
+   "name": "Pete Fairbanks",
+   "team": "STL",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cardinals-to-sign-pete-fairbanks.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-12-01T22:44:29Z",
+ "live": "2026-12-01T22:54:32Z",
  "seen_sids": [
   950119,
   950220,
