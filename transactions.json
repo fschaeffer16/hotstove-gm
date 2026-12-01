@@ -5096,7 +5096,7 @@
    "status": "official"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Rays sign LHP Matthew Boyd: 1 yr, $13M (Jon Heyman, NY Post, the guarantee; Jeff Passan, ESPN, the length; via MLBTR). No options, bonus or deferrals reported.",
@@ -5112,7 +5112,8 @@
      "2027": 13000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951523
   },
   {
    "status": "reported",
@@ -5501,7 +5502,7 @@
    "team": "TBR",
    "pos": "SP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-to-sign-jeffrey-springs.html",
-   "status": "reported",
+   "status": "official",
    "forty": true,
    "contract": {
     "aav": 4000000,
@@ -5510,7 +5511,8 @@
      "2027": 4000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951524
   },
   {
    "type": "trade",
@@ -5940,6 +5942,8 @@
   951498,
   951499,
   951501,
-  951502
+  951502,
+  951523,
+  951524
  ]
 }
