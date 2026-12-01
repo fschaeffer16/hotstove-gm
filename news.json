@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "title": "Tarik Skubal returns to MLBPA executive subcommittee after 'miscommunication'",
+   "blurb": "Tarik Skubal has been restored to the MLB Players Association's executive subcommittee after saying his removal was due to a \"miscommunication.\"",
+   "link": "https://www.espn.com/mlb/story/_/id/50654786/tarik-skubal-voted-back-mlbpa-executive-subcommittee",
+   "time": "2026-12-01T16:41:03Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
+   "title": "Tigers Designate Brenan Hanifee For Assignment",
+   "blurb": "The Tigers have designated right-hander Brenan Hanifee for assignment, per a team announcement. The move clears a 40-man roster spot for the recently signed Kevin Gausman. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/12/tigers-designate-brenan-hanifee-for-assignment.html",
+   "time": "2026-12-01T16:39:28Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "DET"
+   ]
+  },
+  {
+   "title": "Padres To Sign Shane Bieber",
+   "blurb": "Dec. 1: Bieber&#8217;s deal with the Padres is a one-year, $6MM contract, reports Kevin Acee of the San Diego Union-Tribune. It includes a mutual option for 2028. Nov. 29: The Padres are somehow still at it, as ESPN&#8217;s Jeff Passan and Jesse Rogers report that San Diego has signed right-hander S",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-to-sign-shane-bieber.html",
+   "time": "2026-12-01T16:33:57Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "SDP"
+   ]
+  },
+  {
    "title": "Padres To Re-Sign Ty France",
    "blurb": "Dec. 1: France&#8217;s contract is one of the more bizarrely structured deals in MLB history. It&#8217;s a six-year, $45MM contract that contains opt-outs after each season, Kevin Acee of the San Diego Union-Tribune reports. The Padres have the opportunity at various points in the contract to lock F",
    "link": "https://www.mlbtraderumors.com/2026/12/padres-close-to-agreement-with-ty-france.html",
@@ -3212,40 +3243,7 @@
    "teams": [
     "PIT"
    ]
-  },
-  {
-   "title": "Sources: Tigers, Ha-Seong Kim agree to 1-year, $5M contract",
-   "blurb": "Infielder Ha-Seong Kim and the Tigers are in agreement on a one-year, $5 million contract, sources told ESPN.",
-   "link": "https://www.espn.com/mlb/story/_/id/50584756/sources-tigers-ha-seong-kim-agree-1-year-5m-contract",
-   "time": "2026-11-24T18:55:26Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "DET"
-   ]
-  },
-  {
-   "title": "What signings of Sato, Rogers mean for Cubs",
-   "blurb": "Cubs landed Teruaki Sato on a six-year, $120 million deal, one day after signing Trevor Rogers.",
-   "link": "https://www.espn.com/video/clip/_/id/50584713/what-signings-sato-rogers-mean-cubs",
-   "time": "2026-11-24T18:50:15Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "CHC"
-   ]
-  },
-  {
-   "title": "Tigers To Sign Ha-Seong Kim",
-   "blurb": "The Tigers and infielder Ha-Seong Kim have agreed to a one-year, $5MM deal, reports Jeff Passan of ESPN. Kim is represented by the Boras Corporation. Detroit has a full 40-man roster and will need to make a corresponding move once this becomes official. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-to-sign-ha-seong-kim.html",
-   "time": "2026-11-24T18:17:41Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "DET"
-   ]
   }
  ],
- "updated": "2026-12-01T16:32:41Z"
+ "updated": "2026-12-01T16:42:45Z"
 }
