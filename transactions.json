@@ -4913,7 +4913,7 @@
    "team": "SFG",
    "pos": "RP",
    "src": "MLB.com https://www.mlb.com/news/kenley-jansen-giants-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
-   "status": "reported",
+   "status": "official",
    "forty": true,
    "contract": {
     "aav": 9000000,
@@ -4922,7 +4922,8 @@
      "2027": 9000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951492
   },
   {
    "status": "reported",
@@ -5909,6 +5910,7 @@
   951463,
   951467,
   951468,
-  951470
+  951470,
+  951492
  ]
 }
