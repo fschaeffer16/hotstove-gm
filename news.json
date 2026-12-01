@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Pittsburgh Pirates designated LF Tyler Callihan for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-01T23:14:40Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "PIT"
+   ]
+  },
+  {
+   "title": "Athletics To Sign Isiah Kiner-Falefa",
+   "blurb": "TODAY: Kiner-Falefa&#8217;s contract also includes a $9MM club option for 2028, as per FanSided&#8217;s Robert Murray. The deal is worth $6MM in guaranteed money, which breaks down as a $4.5MM base salary for 2027, and then a $1.5MM buyout on the option. NOVEMBER 30, 11:36am: It&#8217;s a one-year, ",
+   "link": "https://www.mlbtraderumors.com/2026/12/athletics-sign-isiah-kiner-falefa.html",
+   "time": "2026-12-01T23:10:26Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "ATH"
+   ]
+  },
+  {
    "title": "Pirates Designate Tyler Callihan For Assignment",
    "blurb": "The Pirates formally announced their agreement with JP Sears today. To clear space for Sears on the 40-man roster, the team designated outfielder Tyler Callihan for assignment. More to come&#8230;",
    "link": "https://www.mlbtraderumors.com/2026/12/pirates-designate-tyler-callihan-for-assignment.html",
@@ -3231,29 +3253,7 @@
    "teams": [
     "NYY"
    ]
-  },
-  {
-   "title": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T17:20:46Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "NYY"
-   ]
-  },
-  {
-   "title": "Toronto Blue Jays signed free agent RHP Eury Saldana to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T17:20:46Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TOR"
-   ]
   }
  ],
- "updated": "2026-12-01T23:04:36Z"
+ "updated": "2026-12-01T23:14:40Z"
 }

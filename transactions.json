@@ -5316,13 +5316,14 @@
   {
    "date": "2026-11-30",
    "type": "sign",
-   "status": "reported",
+   "status": "official",
    "name": "JP Sears",
    "team": "PIT",
    "pos": "SP",
    "forty": true,
    "summary": "Pirates sign LHP JP Sears to a major league deal, pending a physical (Ken Rosenthal, The Athletic; Alex Stumpf; via MLBTR). Terms not reported as of 11/30. San Diego non-tendered him Nov. 20.",
-   "src": "https://www.mlbtraderumors.com/2026/11/pirates-sign-jp-sears.html"
+   "src": "https://www.mlbtraderumors.com/2026/11/pirates-sign-jp-sears.html",
+   "sid": 951547
   },
   {
    "status": "reported",
@@ -5733,9 +5734,20 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cardinals-to-sign-pete-fairbanks.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "type": "dfa",
+   "name": "Tyler Callihan",
+   "team": "PIT",
+   "pos": "LF",
+   "date": "2026-12-01",
+   "summary": "Pittsburgh Pirates designated LF Tyler Callihan for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951546,
+   "status": "official"
   }
  ],
- "live": "2026-12-01T22:54:32Z",
+ "live": "2026-12-01T23:14:40Z",
  "seen_sids": [
   950119,
   950220,
@@ -6075,6 +6087,8 @@
   951536,
   951537,
   951538,
-  951545
+  951545,
+  951546,
+  951547
  ]
 }
