@@ -4817,7 +4817,7 @@
    "src": "MLB Stats API (sid 951437) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-claim-philip-abner-outright-chase-hampton.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Padres sign OF Seiya Suzuki: 5 years, $110M (Passan, ESPN; Feinsand, MLB.com). Yearly salaries not reported; spread evenly. He declined the Cubs' qualifying offer, so San Diego gives up draft picks.",
@@ -4837,7 +4837,8 @@
      "2031": 22000000,
      "2032": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951499
   },
   {
    "status": "official",
@@ -5923,6 +5924,7 @@
   951468,
   951470,
   951492,
-  951498
+  951498,
+  951499
  ]
 }
