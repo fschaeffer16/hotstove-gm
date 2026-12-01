@@ -5522,6 +5522,13 @@
      "to": "NYY",
      "forty": true,
      "pos": "RHP"
+    },
+    {
+     "name": "José Caballero",
+     "from": "NYY",
+     "to": "SEA",
+     "forty": true,
+     "pos": "SS"
     }
    ],
    "date": "2026-11-30",
@@ -5531,7 +5538,7 @@
    "status": "official"
   }
  ],
- "live": "2026-12-01T13:01:36Z",
+ "live": "2026-12-01T13:11:41Z",
  "seen_sids": [
   950119,
   950220,
