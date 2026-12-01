@@ -5399,7 +5399,7 @@
    "src": "MLB Stats API"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Mets sign RHP Riley Thompson: 2 yrs, $7M, pending a physical (Will Sammon, The Athletic, via MLBTR). He's 30 and has never pitched in the majors; 3.12 ERA in 52 starts over two KBO seasons with the NC Dinos (30.5% K rate). Likely a long man/swingman; the Mets must clear a 40-man spot.",
@@ -5416,7 +5416,8 @@
      "2029": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html",
+   "sid": 951545
   },
   {
    "date": "2026-11-30",
@@ -6073,6 +6074,7 @@
   951533,
   951536,
   951537,
-  951538
+  951538,
+  951545
  ]
 }
