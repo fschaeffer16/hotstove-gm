@@ -3720,7 +3720,7 @@
    "src": "MLB Stats API; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-designate-jack-anderson-yunior-tur-for-assignment.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-25",
    "type": "sign",
    "summary": "Tigers sign RHP Kevin Gausman: 1 yr, $25M (Passan, ESPN); pending physical",
@@ -3736,7 +3736,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/tigers-to-sign-kevin-gausman.html"
+   "src": "Jeff Passan, ESPN; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/tigers-to-sign-kevin-gausman.html",
+   "sid": 951470
   },
   {
    "status": "official",
@@ -5907,6 +5908,7 @@
   951461,
   951463,
   951467,
-  951468
+  951468,
+  951470
  ]
 }
