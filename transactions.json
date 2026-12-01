@@ -5536,9 +5536,20 @@
    "src": "MLB Stats API",
    "sid": 951468,
    "status": "official"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign",
+   "summary": "Red Sox To Sign Aaron Civale",
+   "name": "Aaron Civale",
+   "team": "BOS",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-12-01T13:11:41Z",
+ "live": "2026-12-01T14:12:01Z",
  "seen_sids": [
   950119,
   950220,
