@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Colorado Rockies designated RHP Blas Castaño for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-01T22:44:29Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "COL"
+   ]
+  },
+  {
+   "title": "Mets Designate Austin Warren For Assignment",
+   "blurb": "The Mets will be designating right-hander Austin Warren for assignment, the New York Post&#8217;s Joel Sherman reports. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/12/mets-designate-austin-warren-for-assignment.html",
+   "time": "2026-12-01T22:42:17Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
    "title": "Colorado Rockies traded LHP Garrett Brewer to Chicago White Sox.",
    "blurb": "",
    "link": "",
@@ -3231,29 +3253,7 @@
    "teams": [
     "KCR"
    ]
-  },
-  {
-   "title": "MLBTR Podcast: Skubal’s Deal, Cubs Signings, Starting Pitcher Contracts, And Other Hot Stove Action",
-   "blurb": "The latest episode of the MLB Trade Rumors Podcast is now live on Spotify, Apple Podcasts, and wherever you get your podcasts! Make sure you subscribe as well! You can also use the player at this link to listen, if you don’t use Spotify or Apple for podcasts. This week, host Darragh McDonald is join",
-   "link": "https://www.mlbtraderumors.com/2026/11/mlbtr-podcast-skubals-deal-cubs-signings-starting-pitcher-contracts-and-other-hot-stove-action.html",
-   "time": "2026-11-25T15:42:24Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "CHC"
-   ]
-  },
-  {
-   "title": "Royals To Sign Alec Bohm",
-   "blurb": "The Royals have reached a deal with free agent Alec Bohm, reports Jon Morosi of MLB Network. More to come&#8230;",
-   "link": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-alec-bohm.html",
-   "time": "2026-11-25T15:26:56Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "KCR"
-   ]
   }
  ],
- "updated": "2026-12-01T22:34:25Z"
+ "updated": "2026-12-01T22:44:29Z"
 }

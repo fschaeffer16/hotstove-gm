@@ -5686,6 +5686,13 @@
      "to": "CHW",
      "forty": false,
      "pos": "LHP"
+    },
+    {
+     "name": "Rikuu Nishida",
+     "from": "CHW",
+     "to": "COL",
+     "forty": true,
+     "pos": "RF"
     }
    ],
    "date": "2026-12-01",
@@ -5703,9 +5710,20 @@
    "pos": "CF/RF/LF",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
    "status": "reported"
+  },
+  {
+   "type": "dfa",
+   "name": "Blas Castaño",
+   "team": "COL",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Colorado Rockies designated RHP Blas Castaño for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951538,
+   "status": "official"
   }
  ],
- "live": "2026-12-01T22:34:25Z",
+ "live": "2026-12-01T22:44:29Z",
  "seen_sids": [
   950119,
   950220,
@@ -6043,6 +6061,7 @@
   951532,
   951533,
   951536,
-  951537
+  951537,
+  951538
  ]
 }
