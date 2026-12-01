@@ -5117,7 +5117,7 @@
    "sid": 951523
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Phillies sign OF Daulton Varsho: 1 yr, $12M (Matt Gelb, The Athletic, via MLBTR). No options, bonus or deferrals reported. MLBTR had predicted 2 yrs, $20M.",
@@ -5133,7 +5133,8 @@
      "2027": 12000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951536
   },
   {
    "status": "reported",
@@ -5675,9 +5676,36 @@
    "pos": "3B",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
    "status": "reported"
+  },
+  {
+   "type": "trade",
+   "players": [
+    {
+     "name": "Garrett Brewer",
+     "from": "COL",
+     "to": "CHW",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "date": "2026-12-01",
+   "summary": "Colorado Rockies traded LHP Garrett Brewer to Chicago White Sox.",
+   "src": "MLB Stats API",
+   "sid": 951537,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign_minor",
+   "summary": "Yankees, Victor Robles Agree To Minor League Deal",
+   "name": "Victor Robles",
+   "team": "NYY",
+   "pos": "CF/RF/LF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
+   "status": "reported"
   }
  ],
- "live": "2026-12-01T21:34:09Z",
+ "live": "2026-12-01T22:34:25Z",
  "seen_sids": [
   950119,
   950220,
@@ -6013,6 +6041,8 @@
   951530,
   951531,
   951532,
-  951533
+  951533,
+  951536,
+  951537
  ]
 }

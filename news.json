@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "title": "Colorado Rockies traded LHP Garrett Brewer to Chicago White Sox.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-01T22:34:25Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "COL",
+    "CHW"
+   ]
+  },
+  {
+   "title": "Yankees, Victor Robles Agree To Minor League Deal",
+   "blurb": "The Yankees have agreed to a minor league contract with outfielder Victor Robles, Will Sammon of The Athletic reports. The deal comes with a non-roster invitation to big league camp. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
+   "time": "2026-12-01T22:32:19Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
+   "title": "Rockies Designate Blas Castano For Assignment",
+   "blurb": "The Rockies officially announced their trade with the White Sox, with Rikuu Nishida coming to Colorado for minor league southpaw Garrett Brewer. To create a 40-man roster spot for Nishida, the Rox have designated right-hander Blas Castano for assignment. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/12/rockies-designate-blas-castano-for-assignment.html",
+   "time": "2026-12-01T22:26:39Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "COL"
+   ]
+  },
+  {
    "title": "Was Trevor Rogers the right signing for the Cubs?",
    "blurb": "David Schoenfield and Buster Olney discuss the Cubs free agent additions",
    "link": "https://www.espn.com/video/clip/_/id/50657000/was-trevor-rogers-right-signing-cubs",
@@ -3219,34 +3253,7 @@
    "teams": [
     "KCR"
    ]
-  },
-  {
-   "title": "Surfshark: How Baseball Fans Can Protect Themselves From Online Scams (Sponsored)",
-   "blurb": "You check Trade Rumors with your morning coffee. You buy the new jersey the minute it drops, and your tickets live in the stadium app. These days, a lot of being a fan happens on your phone. Scammers have noticed. They know fans move fast on deals and share their data with teams, ticket sites, [&#82",
-   "link": "https://www.mlbtraderumors.com/2026/11/surfshark-how-baseball-fans-can-protect-themselves-from-online-scams-sponsored.html",
-   "time": "2026-11-25T15:09:08Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "The Opener: Sato, Peralta, Taira",
-   "blurb": "Big names were flying off the board on Tuesday. More activity could follow today as teams and players try to sort out business before Thanksgiving. 1. Sato to the Cubs Teruaki Sato got the party started yesterday, inking a six-year, $120MM deal with the Cubs. It was back-to-back splashes for Chicago",
-   "link": "https://www.mlbtraderumors.com/2026/11/the-opener-sato-peralta-taira.html",
-   "time": "2026-11-25T14:41:53Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Superlatives for this MLB free agent class, from Lowe to Gausman",
-   "blurb": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top MLB free agents.",
-   "link": "https://www.espn.com/mlb/story/_/id/50575214/free-agent-class-superlatives",
-   "time": "2026-11-25T12:27:48Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-01T21:54:16Z"
+ "updated": "2026-12-01T22:34:25Z"
 }
