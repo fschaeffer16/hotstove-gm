@@ -1187,7 +1187,7 @@ function qoNote(id,total){const p=P[id],nth=((S.qo||[]).filter(q=>q.to===ME)).le
    he has not been called up. Who takes one is decided the way an agent would: a player with big-league offers does not; a fringe player takes
    one only where he can see a job and with an out; a player with no market takes it.  c = {sal ($M if he makes the club), opt: 'none'|'st'|'jun'|'jul'} */
 const MIN_SAL=.82,MOPT={none:'no opt-out',st:'an opt-out at the end of spring training',jun:'an opt-out on June 1',jul:'an opt-out on July 1'};
-function minorEval(id,c){const p=P[id],w=p.pwar!=null?p.pwar:(p.proj?p.proj.war:0),mt=p.mt||0,my=p.my||1,su=faSuitors(id),n=su.length,age=p.age||29,svc=parseFloat(p.svc)||0,nm=sn(id);
+function minorEval(id,c){const p=P[id],w=faW(id),mt=p.mt||0,my=p.my||1,su=faSuitors(id),n=su.length,age=p.age||29,svc=parseFloat(p.svc)||0,nm=sn(id);
   const clubs=su.slice(0,3).map(z=>D.teams[z.code].name).join(', ');
   if(p.qo)return {v:'no',say:`"He turned down a qualifying offer. A minor-league deal is not a conversation we are having."`};
   if(w>=1.2||mt>=5e6||(w>=.8&&n>=2))return {v:'no',say:`"${nm} has major-league offers${clubs?' ('+clubs+')':''}. He is not signing a minor-league deal. Make a big-league offer and we can talk."`};
@@ -1271,7 +1271,7 @@ function contractModal(id,mode){
       if(!ok)$('#mForce').onclick=()=>{const c2=mread();confirmBox('Force this signing?','His agent has not agreed. Forcing it records the signing as forced in your transaction log.','Force sign',()=>signMinor(id,c2,true))};
       if(ok)$('#mGo').onclick=()=>signMinor(id,c,false);d.scrollIntoView({block:'nearest'})};
     $('#mOffer').onclick=moffer;$('#mS').addEventListener('input',()=>{$('#mDec').hidden=true});$('#mO').addEventListener('change',()=>{$('#mDec').hidden=true});
-    {const w0=p.pwar!=null?p.pwar:(p.proj?p.proj.war:0);if(!p.qo&&w0<.4&&!(p.mt>=1.5e6))kind_(true)}/* a player with no big-league market opens on the minor-league deal */}
+    {const w0=faW(id);if(!p.qo&&w0<.4&&!(p.mt>=1.5e6))kind_(true)}/* a player with no big-league market opens on the minor-league deal */}
   const doSign=(force,pre)=>{
     const c=pre||read(),r=contractCalc(c);
     if(!force&&UI.negOK!==JSON.stringify(c)){toast('His agent has not agreed. Use their counter or Force sign.');return}
@@ -1865,6 +1865,9 @@ function valW(id){if(_vw[id])return _vw[id];const p=P[id],pj=p.proj||{},proj=pj.
       if(h&&h[1]-h[2]>=22&&h[3]<=3.3){const m=h[1]-h[2]>=26?.6:.45;w+=m;parts.push(['Minor-league record',`dominated the minors in ${yr} (${h[1]}% strikeouts, ${h[2]}% walks, ${h[3].toFixed(2)} FIP over ${Math.round(h[0])} innings): +${m.toFixed(2)}`]);notes.push(`he dominated the minors in ${yr}, and one uneven year since does not erase that`)}}
     else if(!p.p&&age<=25.5&&(car[0]||0)<350&&p.mh){let pa=0,ww=0;for(const k in p.mh)for(const y of ['2025','2024']){const a=p.mh[k][y];if(a&&a[0]>=80&&(k==='aaa'||k==='aa')){pa+=a[0];ww+=a[0]*a[1]}}
       if(pa>=300&&ww/pa>=135){w+=.4;parts.push(['Minor-league record',`hit in the upper minors in 2024-25 (${Math.round(ww/pa)} wRC+ over ${pa} PA): +0.40`]);notes.push('he hit all the way up the ladder')}}}
+  /* A man coming over from Japan or Korea: the projection is thin, so half of the gap between it and what his seasons there say is put back in. */
+  {const o=p.proj?ovRead(id):null;if(o){const real=!pj.est,d=Math.max(real?0:-.6,Math.min(real?.3:.8,(o.w-w)*.5));if(Math.abs(d)>=.1){w+=d;parts.push(['Record in '+o.where,`${o.line}: ${d>0?'+':''}${d.toFixed(2)}`]);
+    notes.push(d>0?`what he did in ${o.where} says more than the projection gives him (${o.line})`:`his numbers in ${o.where} were ordinary for that league (${o.line})`)}}}
   const M_=profOf(id);if(M_&&M_.war!=null){w=+M_.war;parts.push(['Profile correction',`${(+M_.war).toFixed(1)} WAR${M_.note?': '+M_.note:''}`]);if(M_.note)notes.push(M_.note)}
   const od=SN&&SN.od&&SN.od[id];let hf=1;if(od&&od.ret>=150){hf=.15;parts.push(['Health',`${od.what||'injured'}: expected to miss 2027`]);notes.push('he is expected to miss the 2027 season')}
     else if(od&&od.ret>=45){hf=Math.max(.5,1-od.ret/200);parts.push(['Health',`${od.what||'injured'}: out to start 2027`]);notes.push('he opens 2027 on the injured list')}
@@ -1965,7 +1968,9 @@ function gradeTo(id,code,incoming){
     {const M_=profOf(id);if(M_&&M_.adj){g+=Math.max(-6,Math.min(6,+M_.adj));if(M_.note)notes.push(M_.note)}}/* a profile note (injury, an adjustment year) moves a prospect's grade the same way it moves a big leaguer's */
     {const col=teamIntel(code).collect;if(incoming&&col&&col.includes(gp)&&(p.age||30)<=25.5){g+=2;notes.push(gp==='SP'?'they have been collecting young arms':`they have been collecting young ${WANT_TXT[gp]||gp}`)}}
   }else{const ow=!established(id)&&ownOf(id);if(ow){g=Math.max(36,hsGrade(id));notes.push(`No. ${ow[7]} in our prospect ranking, on neither public list`+(p.mxl?` (${p.mxl})`:''))}
-    else{g=p.mxg||(p.proj?Math.min(42,38+2*Math.max(0,p.proj.war)):36);notes.push(p.mxl?`organizational depth (${p.mxl})`:'organizational depth')}}
+    else{g=p.mxg||(p.proj?Math.min(42,38+2*Math.max(0,p.proj.war)):36);const o=p.proj?null:ovRead(id);
+      if(o){g=Math.max(34,Math.min(48,37+o.w*5));notes.push(`${o.line}${o.dom?': one of the better '+(p.p?'arms':'bats')+' in that league':o.weak?': ordinary for that league':''}`)}
+      else notes.push(p.mxl?`organizational depth (${p.mxl})`:'organizational depth')}}
   g=Math.max(20,Math.min(80,g));
   /* owner, 11/22: a player who has never played in the majors is not worth more than a star to a club trying to win. All-in clubs cap any prospect at 60, contenders at 63. */
   if(!established(id)&&p.fv&&(win==='allin'||win==='contend')){const cap=win==='allin'?60:63;if(g>cap){g=cap;notes.push('however good, he has not done it in the majors, and this club is trying to win now')}}
@@ -1976,7 +1981,8 @@ const pct=(x,d)=>x==null?'–':(x*100).toFixed(d||0)+'%';
 const stags=(id,n)=>scout(id).tags.slice(0,n||9).map(t=>`<span class="tag stg${/risk|Hurt|Out for|surgery|Declining|lucky|beat the contact|below average|Platoon|specialist/.test(t)?' warn':''}">${esc(t)}</span>`).join('');
 /* How a GM talks about a player: what he did and what he is, not a WAR figure (owner, 11/27: "we keep deciding trades based on WAR").
    Last season's line when he has one, else what he projects to do; with his age. */
-function gmDesc(id){const p=P[id],pj=p.proj;if(!pj)return '';const y=pj.y,a=p.age?`, ${Math.floor(p.age)} years old`:'';
+function gmDesc(id){const p=P[id],pj=p.proj,a=p.age?`, ${Math.floor(p.age)} years old`:'';{const o=ovRead(id),y0=pj&&pj.y;if(o&&!(y0&&(pj.t==='b'?y0.pa>=150:y0.ip>=25)))return o.line+a}
+  if(!pj)return '';const y=pj.y;
   if(pj.t==='b')return (y&&y.pa>=150?`hit ${f3(y.avg)}/${f3(y.obp)}/${f3(y.slg)} in ${y.pa} trips to the plate last year`:pj.ops?`projects for a ${pj.ops} OPS`:'a bat we have limited looks at')+a;
   const sp=isSPp(id);return (y&&y.ip>=(sp?60:25)?`${y.era.toFixed(2)} ERA over ${Math.round(y.ip)} innings last year${y.k?`, striking out ${pct(y.k)}`:''}`:pj.era?`projects for a ${(+pj.era).toFixed(2)} ERA${sp&&pj.ip?` over ${Math.round(pj.ip)} innings`:''}`:'an arm we have limited looks at')+a}
 function line26(id){const pj=P[id].proj,y=pj&&pj.y;if(!y)return '';
@@ -2588,8 +2594,12 @@ function evalTrade(code,outSel,inSel,cashM){
   R.quote=tradeQuote(R,code,c);
   _leaving=new Set();
   return R}
+/* A free agent's worth to the market: the projection (or our estimate), with half of the gap to his record in Japan or Korea put back in; a man with
+   no projection at all is priced off that record alone. */
+function faW(id){const p=P[id],has=p.pwar!=null||!!p.proj,w=p.pwar!=null?p.pwar:(p.proj?p.proj.war:0),o=ovRead(id);if(!o)return w;
+  const real=p.proj&&!p.proj.est;return has&&(w>0||p.proj)?w+Math.max(real?0:-.6,Math.min(real?.3:.8,(o.w-w)*.5)):Math.max(0,o.w*.8)}
 function faSuitors(id){
-  const p=P[id],g=pgrp(id),w=p.pwar||(p.proj?p.proj.war:0),ask=(p.maav||Math.max(1e6,w*7e6));const out=[];
+  const p=P[id],g=pgrp(id),w=faW(id),ask=(p.maav||Math.max(1e6,w*7e6));const out=[];
   for(const code of Object.keys(D.teams)){if(code===ME)continue;const t=D.teams[code];
     const room=capOf(code)*1e6-teamCBT(code);if(room<ask*.85)continue;
     if(t.win==='rebuild'&&(ask>10e6||(p.age||30)>=31))continue;
@@ -2607,7 +2617,8 @@ function agentEval(id,c,mode){
       let f=y?(y.type==='pre'?.12:y.type==='arb'?[.25,.4,.55,.65][Math.min(3,y.ai)]:1):.95;let yrNeed=mv*f*.85;if(y&&y.type==='guar'&&y.sal)yrNeed=Math.max(yrNeed,y.sal);need+=yrNeed}
     my=Y;askAAV=need/Y;notes.push(`Built from his ${p.proj?p.proj.war.toFixed(1):'0'} proj WAR with aging; years you already control are priced at pre-arb/arbitration rates, with a 15% discount for the security`);
   } else {
-    my=p.my||1;let mt=p.mt;if(!mt){const a=Math.max(1e6,(p.pwar||0)*7e6);my=p.pwar>=2?2:1;mt=a*my;notes.push('No crowdsource median: priced off his projection')}
+    my=p.my||1;let mt=p.mt;const ov=ovRead(id),fw=faW(id);if(!mt){const a=Math.max(1e6,fw*7e6);my=fw>=2?2:1;mt=a*my;notes.push(ov&&!p.proj?`No big-league record to price: his camp is going off ${ov.line}`:'No crowdsource median: priced off his projection')}
+      else if(ov){const k=Math.max(-.06,Math.min(.06,(ov.w-(p.pwar||0))*.04));if(Math.abs(k)>=.01){mt*=1+k;notes.push(k>0?`His camp is selling ${ov.line}: +${Math.round(k*100)}%`:`Ordinary numbers for ${ov.where} (${ov.line}): ${Math.round(k*100)}%`)}}
     const interest=((hashN(p.n+ME)%7)-3)/100,star=p.pwar>=4?.06:p.pwar>=2.5?.03:0;
     const su=faSuitors(id),n=su.length,comp=1+.025*Math.min(n,6)-(n===0?.08:0);
     const ask=mt*(1+star)*comp*(1+interest);askAAV=ask/my;
@@ -2694,6 +2705,9 @@ function agentReply(text,id,c,mode){const key=ME+'|'+mode+'|'+id,st=UI.neg[key];
         else{d+=.004;pts.push(`${core}. ${mates.length?'Good players, but':'That is'} ${wins<82?'not a playoff club on paper':'a club on the edge'}, and he's not taking less to find out. Show him more than names.`)}}}}
   if(has('injur','hurt','health',' il ','injured list','surgery','elbow','shoulder','durab','games played','innings')){const I=s.inj;
     pt('inj',!!(I&&I.r>=1.5),.02,`Fair: ${I?injLine(I,false):''}, and every club asks about it. We can give a little for that.`,"He's been healthy. That won't move us.")}
+  {const ov=ovRead(id);if(ov&&has('japan','korea','npb','kbo','overseas','never played in the majors','never pitched in the majors','never faced','big-league hitters','major league hitters','unproven','not proven',"hasn't proven",'translate','the jump','different league'))
+    pt('ovs',!ov.dom,.015,ov.weak?`You are right that ${ov.where} is not the majors, and ${ov.line} was not a big year there. We will come down some.`:`Fair: he has not done it against big-league hitters yet. But ${ov.line} is a real year, so I am only moving a little.`,
+      `He was one of the best in that league: ${ov.line}${ov.tr>=.6?', better than the year before':''}. Clubs have watched that kind of season come over and hold up. I am not discounting it.`)}
   if(has('age','old','older','decline','aging','prime','mid-30','thirties')){
     pt('age',age>=32||s.trend===-1,.015,age>=32?`He's ${Math.floor(age)}, we know. That's why the years matter more to us than the last dollar.`:'His last two seasons went the wrong way, I will give you that.',`He's ${Math.floor(age)} and in his prime. Age is a reason to pay him, not a discount.`)}
   if(has('lucky','luck','expected','xwoba','xera','statcast','underlying','regress','babip','hard-hit','hard hit','exit velo')){
@@ -3052,6 +3066,34 @@ function npbHTML(id){const R=npbOf(id);if(!R)return '';const p=P[id],Y=Object.ke
   else{h=`<div class="scroll"><table class="tbl"><thead><tr><th>Season</th><th>Club</th><th>G</th><th>PA</th><th>AVG</th><th>OBP</th><th>SLG</th><th>HR</th><th>2B</th><th>RBI</th><th>SB</th><th>K%</th><th>BB%</th></tr></thead><tbody>`+
     Y.map(y=>{const r=R[y],pa=nf(r[2]);return `<tr><td><b>${y}</b></td><td>${esc(r[0])}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[15]}</td><td>${r[17]}</td><td>${r[16]}</td><td><b>${r[8]}</b></td><td>${r[6]}</td><td>${r[9]}</td><td>${r[10]}</td><td>${pa?Math.round(nf(r[14])/pa*100)+'%':'-'}</td><td>${pa?Math.round(nf(r[12])/pa*100)+'%':'-'}</td></tr>`}).join('')+`</tbody></table></div>`}
   return h+`<p class="hint" style="margin:6px 0 0">Nippon Professional Baseball, Japan's top league. From the league's own records (npb.jp).${p.p?' Strikeouts above innings are green, hits above innings are red.':''}</p>`}
+/* ---- What a player did in Japan or Korea, read against that league (owner, 12/1: "Have the GMs and agents use the Korea and Japan data") ----
+   Only for a man whose latest overseas season is 2025 or later and who has little big-league time since 2022 (under 100 innings / 350 PA): once he has
+   a real record in the majors, that is what clubs go by. Seasons count 1 / .5 / .25 (a short stay counts for less, good or bad; a man who took a clear step forward in his latest season is read mostly on that season), newest first, each against its own league's averages (MX.ovl).
+   s = how far above the league he was (pitchers: strikeouts minus walks and ERA; hitters: on-base and slugging, less strikeouts), with Korea marked
+   down a little against Japan. w = what that is worth as a big leaguer, in the same units the engine grades on; the multipliers were set so the
+   players we have a real projection for land near it (Weiss, Imai, Taira). It is our read, shown with the line it came from. A real projection has
+   already read those seasons, so for such a player the read can only lift him (up to 0.3), never cut him; our own estimates move both ways. */
+let _ovR={};
+function ovRead(id){if(id in _ovR)return _ovR[id];const p=P[id];let out=null;
+  if(p&&MX&&MX.ovl){const k=npbKey(p.n),S=[],nf=x=>{const v=parseFloat(x);return isFinite(v)?v:0},ipn=x=>{const v=String(x).split('.');return (+v[0]||0)+(+(v[1]||0))/3};
+    for(const lg of ['npb','kbo']){const e=MX[lg]&&MX[lg][k],R=e&&(p.p?e.p:e.b);if(R&&!Array.isArray(R))for(const y in R){const L=MX.ovl[lg]&&MX.ovl[lg][y];if(L)S.push({y:+y,lg,r:R[y],L})}}
+    S.sort((a,b)=>b.y-a.y);const car=(p.proj&&p.proj.car)||[0,0];
+    if(S.length&&S[0].y>=2025&&(p.p?(car[1]||0)<100:(car[0]||0)<350)){const y0=S[0].y,W=[1,.5,.25];let sw=0,ss=0,first=null,prev=null;
+      for(const e of S){const d=y0-e.y;if(d>2)break;const r=e.r,k1=e.lg==='kbo';let s,q;
+        if(p.p){const bf=nf(r[6]),ip=ipn(r[7]),so=nf(r[k1?12:11]),bb=nf(r[10]),era=nf(r[k1?15:14]);if(bf<40||!ip)continue;
+          s=((so-bb)/bf-(e.L[0]-e.L[1]))*100/8+(1-era/e.L[3])*1.5;q=Math.min(1,bf/(ip/Math.max(1,nf(r[1]))>=4?400:160));
+          e.t={ip,g:nf(r[1]),era,k:so/bf,bb:bb/bf}}
+        else{const ab=nf(r[k1?2:3]),h=nf(r[k1?4:5]),d2=nf(r[k1?5:6]),d3=nf(r[k1?6:7]),hr=nf(r[k1?7:8]),bb=nf(r[k1?11:12]),hp=nf(r[k1?12:13]),so=nf(r[k1?13:14]),pa=ab+bb+hp;if(pa<80||!ab)continue;
+          const obp=(h+bb+hp)/pa,slg=(h+d2+2*d3+3*hr)/ab;s=(100*(obp/e.L[4]+slg/e.L[5]-1)-100)/25-((so/pa-e.L[6])*100)/10;q=Math.min(1,pa/400);
+          e.t={pa,avg:h/ab,obp,slg,hr,k:so/pa}}
+        s=Math.max(-2,Math.min(2.5,s))-(k1?.35:0);e.s=s;const w=W[d]*q;sw+=w;ss+=w*s;if(!first)first=e;else if(!prev)prev=e}
+      if(first){const bl=ss/sw,s=(first.s>bl?first.s*.75+bl*.25:bl)*Math.sqrt(Math.min(1,sw)),t=first.t,where=first.lg==='kbo'?'Korea':'Japan',age=p.age||29;let w,sp=false;
+        if(p.p){sp=t.ip/Math.max(1,t.g)>=4;w=sp?(.5+.6*s)*Math.max(.6,Math.min(1,t.ip/160)):.1+.3*s}
+        else w=(.3+.9*s)*Math.max(.5,Math.min(1,t.pa/520));
+        if(age>30)w-=Math.min(.5,(age-30)*.1);w=Math.max(-.3,w);
+        const line=p.p?`${t.era.toFixed(2)} ERA over ${Math.round(t.ip)} innings in ${where} in ${first.y}, striking out ${Math.round(t.k*100)}%`:`${f3(t.avg)}/${f3(t.obp)}/${f3(t.slg)} with ${t.hr} home run${t.hr===1?'':'s'} in ${Math.round(t.pa)} trips to the plate in ${where} in ${first.y}`;
+        out={where,lg:first.lg,y:first.y,s,w,sp,line,dom:s>=1.3,weak:s<.2,tr:prev?first.s-prev.s:0,n:S.length}}}}
+  return _ovR[id]=out}
 /* Korea (KBO), year by year, from the league's own site (scripts/fetch_kbo.py): MX.kbo = {name key: {p: {season: [club, G, W, L, SV, HLD, BF, IP, H, HR, BB, HBP, SO, R, ER, ERA]}}
    or {b: {season: [club, G, AB, R, H, 2B, 3B, HR, RBI, SB, CS, BB, HBP, SO, AVG]}}} */
 function kboHTML(id){const p=P[id];if(!p||!MX||!MX.kbo)return '';const e=MX.kbo[npbKey(p.n)];if(!e)return '';const R=p.p?e.p:e.b;if(!R||Array.isArray(R))return '';
@@ -3131,7 +3173,7 @@ function absHTML(id){const p=P[id];if(!p||!MX||!MX.abs)return '';const mid=p.mx|
 let _ownIx=null,_midIx=null;
 function ownOf(id){const p=P[id];if(!p||!MX||!MX.own)return null;if(!_ownIx){_ownIx={};for(const r of MX.own.rows){if(r[0])_ownIx[r[0]]=r;if(r[15])_ownIx['#'+r[15]]=r}}if(_ownIx['#'+id])return _ownIx['#'+id];const mid=p.mx||((metaOf(id)||{}).id);return (mid&&_ownIx[mid])||null}
 /* our ranking arrived or the id lookup changed: every cached prospect value, rank and backlog read is stale */
-function ownReset(){_rank=null;_ownV=null;_ownPos=null;_midIx=null;_vw={};try{_lgjK=''}catch(e){}}
+function ownReset(){_ovR={};_rank=null;_ownV=null;_ownPos=null;_midIx=null;_vw={};try{_lgjK=''}catch(e){}}
 function midToId(mid){if(!_midIx||_midIx._n!==Object.keys(P).length){_midIx={_n:Object.keys(P).length};for(const id in P){if(P[id].team==='DUP')continue;const m=P[id].mx||((metaOf(id)||{}).id);if(m&&!_midIx[m])_midIx[m]=id}}return _midIx[mid]||null}
 function ownHTML(id){const r=ownOf(id);if(!r)return '';const kv=(l,v)=>`<div class="kv"><span>${l}</span><b style="text-align:right">${v}</b></div>`,pl=r[10],fg=r[11];
   return kv('In all of the minors',`No. ${r[7]} <span class="hint" style="font-weight:400">of ${MX.own.n.toLocaleString()}</span>`)+kv(`In the ${esc(tnm(r[3])||r[3])} system`,`No. ${r[8]}`)+
@@ -3861,7 +3903,7 @@ function seMove(id,to){const from=owner(id),c=partnerCount(id)*seFrac();S.team[i
   if(D.teams[from])S.teamAdj[from]=(S.teamAdj[from]||0)-c;S.teamAdj[to]=(S.teamAdj[to]||0)+c;seSlotOut(id);seSlotIn(to,id)}
 /* ---- before Opening Day: the other 29 clubs sign the remaining free agents by need and budget ---- */
 function seAiSign(){const fa=faList().filter(id=>P[id].proj).sort((a,b)=>(P[b].pwar||seW(b))-(P[a].pwar||seW(a)));let n=0;
-  for(const id of fa){const p=P[id],w=p.pwar||seW(id);let ask=p.maav||Math.max(1e6,w*7e6),yrs=Math.max(1,p.my||1),pick=null;
+  for(const id of fa){const p=P[id],w=(ovRead(id)?faW(id):p.pwar)||seW(id);let ask=p.maav||Math.max(1e6,w*7e6),yrs=Math.max(1,p.my||1),pick=null;
     const su=faSuitors(id).filter(s=>SE.ai[s.code]);
     if(su.length)pick=su[Math.min(su.length-1,Math.floor(seRnd()*seRnd()*3))].code;
     else if(w>=.4){ask*=.7;yrs=Math.max(1,yrs-1);let best=.3;
@@ -4296,7 +4338,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261201014954';
+const BUILD='20261201022649';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
