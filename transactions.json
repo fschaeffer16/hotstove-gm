@@ -5601,9 +5601,20 @@
    "pos": "2B",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html",
    "status": "reported"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign",
+   "summary": "Royals To Re-Sign Craig Kimbrel",
+   "name": "Craig Kimbrel",
+   "team": "KCR",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/royals-to-re-sign-craig-kimbrel.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-12-01T18:53:16Z",
+ "live": "2026-12-01T20:53:57Z",
  "seen_sids": [
   950119,
   950220,
