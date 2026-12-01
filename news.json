@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Sources: Mason Miller, Padres reach long-term extension",
+   "blurb": "The Padres and star closer Mason Miller, who tied for the NL lead with 38 saves while posting a 1.67 ERA, have reached a long-term extension, sources told ESPN.",
+   "link": "https://www.espn.com/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
+   "time": "2026-12-01T15:20:25Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "SDP"
+   ]
+  },
+  {
+   "title": "Padres, Mason Miller Agree To Extension",
+   "blurb": "The Padres have agreed to a contract extension with closer Mason Miller, reports Jeff Passan of ESPN. It&#8217;s a six-year, $83MM agreement, per Jon Heyman of the New York Post. Miller is represented by Covenant Sports Group. More to come&#8230;",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
+   "time": "2026-12-01T15:13:16Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "SDP"
+   ]
+  },
+  {
    "title": "Phillies To Sign Ramón Laureano",
    "blurb": "Dec. 1: The Phillies and Laureano have now agreed to terms, Heyman reports. The deal is pending a physical. Nov. 30: The Phillies added one outfielder earlier today when they agreed to a one-year, $12MM contract with former Jays and D-backs center fielder Daulton Varsho. They&#8217;re not done addin",
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-talks-sign-ramon-laureano.html",
@@ -3223,29 +3245,7 @@
    "teams": [
     "BAL"
    ]
-  },
-  {
-   "title": "What signings of Sato, Rogers mean for Cubs",
-   "blurb": "What signings of Sato, Rogers mean for Cubs",
-   "link": "https://www.espn.com/video/clip/_/id/50583799/what-signings-sato-rogers-mean-cubs",
-   "time": "2026-11-24T16:57:33Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "CHC"
-   ]
-  },
-  {
-   "title": "Yankees Re-Sign Tim Hill To One-Year Deal",
-   "blurb": "November 24: The Yankees have officially announced the Hill signing. He rejoins a bullpen that also includes Brent Headrick and new addition Brent Suter from the left side. November 15: The Yankees are bringing back a known quantity for their bullpen. Left-hander Tim Hill is returning on a one-year,",
-   "link": "https://www.mlbtraderumors.com/2026/11/yankees-re-sign-tim-hill-to-one-year-deal.html",
-   "time": "2026-11-24T16:25:16Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "NYY"
-   ]
   }
  ],
- "updated": "2026-12-01T15:02:13Z"
+ "updated": "2026-12-01T15:22:18Z"
 }
