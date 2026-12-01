@@ -5612,11 +5612,36 @@
    "team": "KCR",
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/royals-to-re-sign-craig-kimbrel.html",
-   "status": "reported",
-   "forty": true
+   "status": "official",
+   "forty": true,
+   "sid": 951527
+  },
+  {
+   "type": "trade",
+   "players": [
+    {
+     "name": "Jack Brannigan",
+     "from": "PIT",
+     "to": "KCR",
+     "forty": true,
+     "pos": "SS"
+    },
+    {
+     "name": "Nolan Hoffman",
+     "from": "KCR",
+     "to": "PIT",
+     "forty": true,
+     "pos": "RHP"
+    }
+   ],
+   "date": "2026-12-01",
+   "summary": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
+   "src": "MLB Stats API",
+   "sid": 951525,
+   "status": "official"
   }
  ],
- "live": "2026-12-01T20:53:57Z",
+ "live": "2026-12-01T21:24:05Z",
  "seen_sids": [
   950119,
   950220,
@@ -5944,6 +5969,8 @@
   951501,
   951502,
   951523,
-  951524
+  951524,
+  951525,
+  951527
  ]
 }

@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "title": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-01T21:24:05Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "PIT",
+    "KCR"
+   ]
+  },
+  {
+   "title": "Royals Designate Spencer Bivens, Steven Zobac For Assignment",
+   "blurb": "The Royals announced Tuesday that right-handers Spencer Bivens and Steven Zobac have been designated for assignment. That opens a pair of 40-man roster spots for recent free agent additions Myles Straw (one year, $4.5MM) and Craig Kimbrel (one year, $1.5MM). (Kansas City also announced a trade swapp",
+   "link": "https://www.mlbtraderumors.com/2026/12/royals-dfa-spencer-bivens-steven-zobac.html",
+   "time": "2026-12-01T21:22:48Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "KCR"
+   ]
+  },
+  {
+   "title": "Royals sign Myles Straw to one-year, $4.5 million contract",
+   "blurb": "The Royals signed outfielder Myles Straw to a one-year, $4.5 million contract, giving them a defensive-minded, veteran alternative to Kyle Isbel in center field.",
+   "link": "https://www.espn.com/mlb/story/_/id/50656766/royals-sign-myles-straw-one-year-45-million-contract",
+   "time": "2026-12-01T21:21:13Z",
+   "source": "ESPN",
+   "kind": "report",
+   "teams": [
+    "KCR"
+   ]
+  },
+  {
+   "title": "Rays Sign Matthew Boyd",
+   "blurb": "Today: The Rays announced Boyd&#8217;s one-year contract this afternoon. November 30: The Rays and left-hander Matthew Boyd have reportedly agreed to a one-year deal worth $13MM. Jon Heyman of The New York Post first reported the guarantee. Jeff Passan of ESPN specified it was a one-year deal for th",
+   "link": "https://www.mlbtraderumors.com/2026/12/rays-to-sign-matthew-boyd.html",
+   "time": "2026-12-01T21:20:16Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "TBR"
+   ]
+  },
+  {
+   "title": "Rays Sign Jeffrey Springs",
+   "blurb": "Today: The Rays announced their one-year agreement with Springs this afternoon. November 30: The Rays are bringing back free agent left-hander Jeffrey Springs on a one-year, $4MM deal, report Will Sammon and Ken Rosenthal of The Athletic. There are an additional $4MM in performance bonuses for the A",
+   "link": "https://www.mlbtraderumors.com/2026/12/rays-to-sign-jeffrey-springs.html",
+   "time": "2026-12-01T21:19:23Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "TBR"
+   ]
+  },
+  {
+   "title": "Multiple Teams Interested In Sean Newcomb",
+   "blurb": "All four left-handed relief pitchers (and five of the six righties) on MLBTR&#8217;s Top 50 Free Agents list have come off the board. That leaves Sean Newcomb as arguably the best southpaw reliever still available, though he has company in the likes of Gregory Soto, José Alvarado, A.J. Minter, and B",
+   "link": "https://www.mlbtraderumors.com/2026/12/multiple-teams-interested-in-sean-newcomb.html",
+   "time": "2026-12-01T21:15:44Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Pirates Acquire Nolan Hoffman From Royals For Jack Brannigan",
    "blurb": "The Pirates and Royals connected on a small trade this afternoon. Pittsburgh will receive right-hander Nolan Hoffman, with infielder Jack Brannigan heading back to Kansas City. Both teams have confirmed the transaction. More to come&#8230;",
    "link": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-nolan-hoffman-from-royals-for-jack-brannigan.html",
@@ -3184,71 +3249,7 @@
    "teams": [
     "PHI"
    ]
-  },
-  {
-   "title": "Athletics signed free agent CF Brayan Buelvas to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATH"
-   ]
-  },
-  {
-   "title": "Chicago Cubs signed free agent RHP Bruno López to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T06:27:26Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CHC"
-   ]
-  },
-  {
-   "title": "Padres Re-Sign Garrett Hawkins To Minor League Deal",
-   "blurb": "The Padres re-signed reliever Garrett Hawkins on a minor league contract, according to the MiLB.com transaction tracker. San Diego dropped him from the 40-man roster on Friday when they declined to tender him a contract. Hawkins is still seeking to make his big league debut as he enters his age-27 s",
-   "link": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-garrett-hawkins-to-minor-league-deal.html",
-   "time": "2026-11-25T05:44:22Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "SDP"
-   ]
-  },
-  {
-   "title": "D-Backs Have Gotten Calls On Eduardo Rodriguez, Merrill Kelly",
-   "blurb": "The Diamondbacks have received trade calls on starters Eduardo Rodriguez and Merrill Kelly, report Ken Rosenthal and Will Sammon of The Athletic. It&#8217;s unclear how willing the Snakes are to part with one of their veteran pitchers. Arizona would presumably be more inclined to listen on Kelly, wh",
-   "link": "https://www.mlbtraderumors.com/2026/11/d-backs-have-gotten-calls-on-eduardo-rodriguez-merrill-kelly.html",
-   "time": "2026-11-25T04:30:59Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Sources: Reds catcher Tyler Stephenson staying on $30 million, 3-year deal",
-   "blurb": "The Reds are retaining catcher Tyler Stephenson on a three-year agreement worth $30 million, sources told ESPN.",
-   "link": "https://www.espn.com/mlb/story/_/id/50589047/reds-c-tyler-stephenson-staying-30-million-3-year-deal",
-   "time": "2026-11-25T03:15:29Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "CIN"
-   ]
-  },
-  {
-   "title": "Mariners, Carlos Santana Agree To Minor League Deal",
-   "blurb": "The Mariners are in agreement with veteran first baseman Carlos Santana on a minor league contract, reports Will Sammon of The Athletic. The Octagon client will presumably get an invite to MLB Spring Training. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/mariners-carlos-santana-agree-to-minor-league-deal.html",
-   "time": "2026-11-25T03:15:23Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "SEA"
-   ]
   }
  ],
- "updated": "2026-12-01T21:14:02Z"
+ "updated": "2026-12-01T21:24:05Z"
 }
