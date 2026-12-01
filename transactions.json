@@ -4862,7 +4862,7 @@
    }
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Padres re-sign RHP Michael King: 4 years, $108M including an $8M signing bonus, with an opt-out after the second year (Passan, ESPN); $60M (bonus included) is front-loaded into 2027-28 (Ari Alexander, 7News); he can block trades to 10 clubs (Sherman, NY Post). No deferrals reported.",
@@ -4881,7 +4881,8 @@
      "2030": 27000000,
      "2031": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951498
   },
   {
    "status": "reported",
@@ -5921,6 +5922,7 @@
   951467,
   951468,
   951470,
-  951492
+  951492,
+  951498
  ]
 }
