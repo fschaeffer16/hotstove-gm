@@ -5385,6 +5385,26 @@
    "src": "MLB Stats API",
    "sid": 951459,
    "status": "official"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "sign",
+   "status": "reported",
+   "name": "Riley Thompson",
+   "team": "NYM",
+   "pos": "SP",
+   "forty": true,
+   "summary": "Mets sign RHP Riley Thompson out of the KBO: 2 years, $7M (source to Anthony DiComo, MLB.com). The club has not confirmed it. He had a 2.69 ERA in 22 starts for the NC Dinos in 2026 and led the KBO in strikeouts over 2025-26.",
+   "contract": {
+    "aav": 3500000,
+    "desc": "2 yr, $7M (2027-28); year-by-year salaries not reported, spread evenly",
+    "yrs": {
+     "2027": 3500000,
+     "2028": 3500000,
+     "2029": "FREE AGENT"
+    }
+   },
+   "src": "MLB.com https://www.mlb.com/news/riley-thompson-mets-free-agent-deal"
   }
  ],
  "live": "2026-11-30T23:58:59Z",
