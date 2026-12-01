@@ -2890,7 +2890,7 @@
    "src": "MLB.com press release; MLB Trade Rumors (Murray, FanSided; Passan, ESPN)"
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 951430,
    "date": "2026-11-20",
    "type": "sign_minor",
@@ -3189,14 +3189,14 @@
    "forty": true,
    "contract": {
     "aav": 20000000,
-    "desc": "6 yr, $120M (2027-32); yearly salaries not reported, spread evenly. Posting fee to Hanshin (about $19.9M) does not count toward the CBT.",
+    "desc": "6 yr, $120M (2027-32): $8M (2027), $18M (2028), $23M (2029-30), $24M (2031-32) (Jay Cohen, AP, via MLBTR, 11/30). Full no-trade clause for 2027-28, then an eight-team no-trade list. CBT AAV $20M. Posting fee to Hanshin (about $19.9M) does not count toward the CBT.",
     "yrs": {
-     "2027": 20000000,
-     "2028": 20000000,
-     "2029": 20000000,
-     "2030": 20000000,
-     "2031": 20000000,
-     "2032": 20000000,
+     "2027": 8000000,
+     "2028": 18000000,
+     "2029": 23000000,
+     "2030": 23000000,
+     "2031": 24000000,
+     "2032": 24000000,
      "2033": "FREE AGENT"
     }
    },
@@ -3291,11 +3291,11 @@
    "sid": 951269
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 951434,
    "date": "2026-11-24",
    "type": "sign",
-   "summary": "White Sox sign OF Tyrone Taylor: 2 yrs, $17M (Heyman, NY Post; Feinsand, MLB.com)",
+   "summary": "White Sox sign OF Tyrone Taylor: 2 yrs, $17M (Heyman, NY Post; Feinsand, MLB.com) Official Nov. 30 (MLB transaction log).",
    "name": "Tyrone Taylor",
    "team": "CHW",
    "pos": "CF/LF/RF",
@@ -4405,11 +4405,11 @@
    "src": "Jeff Passan, ESPN https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract ; MLBTR https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 951452,
    "date": "2026-11-28",
    "type": "sign",
-   "summary": "Mets sign LHP Alex Vesia: 3 yrs, $39M (Will Sammon, The Athletic, via MLBTR); left-handed reliever from the Dodgers. A straight three-year deal with no options or deferrals (per Passan, ESPN, and DiComo, MLB.com, via MLB Data Warehouse, 11/29).",
+   "summary": "Mets sign LHP Alex Vesia: 3 yrs, $39M (Will Sammon, The Athletic, via MLBTR); left-handed reliever from the Dodgers. A straight three-year deal with no options or deferrals (per Passan, ESPN, and DiComo, MLB.com, via MLB Data Warehouse, 11/29). Official Nov. 30 (MLB transaction log).",
    "name": "Alex Vesia",
    "team": "NYM",
    "pos": "RP",
@@ -4522,11 +4522,11 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 951439,
    "date": "2026-11-29",
    "type": "sign",
-   "summary": "Twins sign UT Edmundo Sosa: 2 yrs, $17.5M with an opt-out after 2027, plus up to $3.5M in incentives (Jeff Passan, ESPN; salaries per Jon Heyman, NY Post, via MLBTR). A second-base candidate after Royce Lewis was traded; hit .247/.283/.429 for the Phillies in 2026.",
+   "summary": "Twins sign UT Edmundo Sosa: 2 yrs, $17.5M with an opt-out after 2027, plus up to $3.5M in incentives (Jeff Passan, ESPN; salaries per Jon Heyman, NY Post, via MLBTR). A second-base candidate after Royce Lewis was traded; hit .247/.283/.429 for the Phillies in 2026. Official Nov. 30 (MLB transaction log).",
    "name": "Edmundo Sosa",
    "team": "MIN",
    "pos": "2B",
@@ -4837,11 +4837,11 @@
    }
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 951454,
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly.",
+   "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly. Official Nov. 30 (MLB transaction log).",
    "name": "Bryan Abreu",
    "team": "SDP",
    "pos": "RP",
@@ -5266,10 +5266,10 @@
    "src": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html"
   },
   {
+   "status": "official",
    "date": "2026-11-30",
    "type": "claim",
-   "status": "reported",
-   "summary": "Braves claimed INF José Tena off waivers from the Guardians (Francys Romero, BeisbolFR, via MLBTR). Not yet announced; Atlanta's 40-man is full, so a corresponding move is coming.",
+   "summary": "Braves claimed INF José Tena off waivers from the Guardians (Francys Romero, BeisbolFR, via MLBTR). Not yet announced; Atlanta's 40-man is full, so a corresponding move is coming. Official Nov. 30 (MLB transaction log).",
    "players": [
     {
      "name": "José Tena",
@@ -5282,7 +5282,7 @@
    "src": "https://www.mlbtraderumors.com/2026/11/braves-to-claim-jose-tena.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 951461,
    "date": "2026-11-30",
    "type": "sign",
@@ -5290,7 +5290,7 @@
    "team": "PIT",
    "pos": "C",
    "forty": true,
-   "summary": "Pirates sign C Connor Wong: 1 yr, $1.225M major league deal plus $150K in incentives (Colin Beazley, Post-Gazette, the agreement; Alex Stumpf, the terms; via MLBTR). Boston non-tendered him Nov. 20.",
+   "summary": "Pirates sign C Connor Wong: 1 yr, $1.225M major league deal plus $150K in incentives (Colin Beazley, Post-Gazette, the agreement; Alex Stumpf, the terms; via MLBTR). Boston non-tendered him Nov. 20. Official Nov. 30 (MLB transaction log).",
    "contract": {
     "aav": 1225000,
     "desc": "1 yr, $1.225M (2027) + up to $150K incentives; remains arbitration-eligible for 2028",
@@ -5354,57 +5354,79 @@
    "forty": true
   },
   {
+   "sid": 951457,
+   "status": "official",
    "type": "outright",
    "name": "Shawn Ross",
    "team": "TOR",
    "pos": "C",
    "date": "2026-11-30",
-   "summary": "Toronto Blue Jays sent C Shawn Ross outright to Buffalo Bisons.",
-   "src": "MLB Stats API",
-   "sid": 951457,
-   "status": "official"
+   "summary": "Blue Jays outrighted C Shawn Ross to Triple-A Buffalo after he cleared waivers (club announcement; Mitch Bannon, The Athletic, via MLBTR).",
+   "src": "MLB Stats API ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html"
   },
   {
+   "sid": 951458,
+   "status": "official",
    "type": "release",
    "name": "Tyler Locklear",
    "team": "ARI",
    "pos": "1B",
    "date": "2026-11-30",
-   "summary": "Arizona Diamondbacks released 1B Tyler Locklear.",
-   "src": "MLB Stats API",
-   "sid": 951458,
-   "status": "official"
+   "summary": "Diamondbacks released 1B Tyler Locklear (MLB transaction log).",
+   "src": "MLB Stats API"
   },
   {
+   "sid": 951459,
+   "status": "official",
    "type": "dfa",
    "name": "Rolddy Muñoz",
    "team": "ATL",
    "pos": "RHP",
    "date": "2026-11-30",
-   "summary": "Atlanta Braves designated RHP Rolddy Muñoz for assignment.",
-   "src": "MLB Stats API",
-   "sid": 951459,
-   "status": "official"
+   "summary": "Braves designated RHP Rolddy Muñoz for assignment (MLB transaction log), likely the corresponding move for the José Tena waiver claim, now official.",
+   "src": "MLB Stats API"
   },
   {
+   "status": "reported",
    "date": "2026-11-30",
    "type": "sign",
-   "status": "reported",
+   "summary": "Mets sign RHP Riley Thompson: 2 yrs, $7M, pending a physical (Will Sammon, The Athletic, via MLBTR). He's 30 and has never pitched in the majors; 3.12 ERA in 52 starts over two KBO seasons with the NC Dinos (30.5% K rate). Likely a long man/swingman; the Mets must clear a 40-man spot.",
    "name": "Riley Thompson",
    "team": "NYM",
-   "pos": "SP",
+   "pos": "RHP",
    "forty": true,
-   "summary": "Mets sign RHP Riley Thompson out of the KBO: 2 years, $7M (source to Anthony DiComo, MLB.com). The club has not confirmed it. He had a 2.69 ERA in 22 starts for the NC Dinos in 2026 and led the KBO in strikeouts over 2025-26.",
    "contract": {
     "aav": 3500000,
-    "desc": "2 yr, $7M (2027-28); year-by-year salaries not reported, spread evenly",
+    "desc": "2 yr, $7M (2027-28); yearly split, options, bonus and deferrals not reported, spread evenly.",
     "yrs": {
      "2027": 3500000,
      "2028": 3500000,
      "2029": "FREE AGENT"
     }
    },
-   "src": "MLB.com https://www.mlb.com/news/riley-thompson-mets-free-agent-deal"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "extend",
+   "status": "reported",
+   "name": "Taj Bradley",
+   "team": "MIN",
+   "pos": "SP",
+   "summary": "Twins extend RHP Taj Bradley: 5 yrs, $72M guaranteed, a straight five-year deal with no options (Bobby Nightengale, Minnesota Star Tribune, the money; Jon Heyman, NY Post; Dan Hayes and Will Sammon, The Athletic; via MLBTR). Buys out his three arbitration years (MLBTR projected $4.5M for 2027) and two free agent years. He had a 3.73 ERA and 205 K in 178 1/3 IP in 2026.",
+   "contract": {
+    "aav": 14400000,
+    "desc": "5 yr, $72M extension (assumed 2027-31; MLBTR says three arb years plus two free agent years, an MLB.com story said through 2030). No options. Yearly salaries, bonus and deferrals not reported, so spread evenly.",
+    "yrs": {
+     "2027": 14400000,
+     "2028": 14400000,
+     "2029": 14400000,
+     "2030": 14400000,
+     "2031": 14400000,
+     "2032": "FREE AGENT"
+    }
+   },
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html"
   }
  ],
  "live": "2026-11-30T23:58:59Z",
