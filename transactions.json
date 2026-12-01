@@ -4362,7 +4362,7 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-28",
    "type": "sign",
    "summary": "Cardinals sign RHP Griffin Canning: 1 yr, $3.25M (Jeff Passan, ESPN; salary per Mark Feinsand, MLB.com). He made 11 starts and 19 relief outings for San Diego in 2026 (5.68 ERA, 88 2/3 IP). St. Louis plans to use him in the bullpen, his first full-time relief role (Derrick Goold, Post-Dispatch, via MLBTR, 11/29).",
@@ -4378,7 +4378,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html",
+   "sid": 951463
   },
   {
    "status": "official",
@@ -5746,6 +5747,7 @@
   951458,
   951459,
   951460,
-  951461
+  951461,
+  951463
  ]
 }
