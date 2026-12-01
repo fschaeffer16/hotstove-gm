@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Yankees Sign Luis Arraez",
+   "blurb": "The Yankees have made their first major lineup addition of the winter, officially announcing a three-year contract with second baseman Luis Arraez. The three-time batting champ, who is represented by EVOLV Sports Management, reportedly receives a $45MM guarantee. Arraez will earn an even $15MM in ea",
+   "link": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-luis-arraez.html",
+   "time": "2026-12-01T23:50:11Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
    "title": "Braves, Taylor Trammell Agree To Minor League Deal",
    "blurb": "The Braves have an agreement with outfielder Taylor Trammell on a minor league contract, as first reported by Robert Murray of FanSided. The CAA client gets a non-roster invite to Spring Training and will be paid a $1.35MM base salary if he cracks the big league roster, reports Jon Heyman of The New",
    "link": "https://www.mlbtraderumors.com/2026/12/braves-taylor-trammell-agree-to-minor-league-deal.html",
@@ -3241,18 +3252,7 @@
    "teams": [
     "SEA"
    ]
-  },
-  {
-   "title": "Milwaukee Brewers designated DH Tyler Black for assignment.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-25T19:41:36Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "MIL"
-   ]
   }
  ],
- "updated": "2026-12-01T23:44:48Z"
+ "updated": "2026-12-01T23:54:51Z"
 }
