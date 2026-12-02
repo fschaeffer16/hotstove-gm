@@ -5760,7 +5760,7 @@
    "team": "MIL",
    "pos": "SP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/brewers-to-sign-michael-soroka.html",
-   "status": "reported",
+   "status": "official",
    "forty": true,
    "contract": {
     "aav": 16500000,
@@ -5769,7 +5769,8 @@
      "2027": 16500000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951604
   },
   {
    "type": "dfa",
@@ -6185,6 +6186,7 @@
   951567,
   951568,
   951569,
-  951570
+  951570,
+  951604
  ]
 }
