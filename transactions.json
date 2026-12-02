@@ -4816,12 +4816,13 @@
   {
    "date": "2026-11-29",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Vinny Capra",
    "team": "SDP",
    "pos": "IF",
    "summary": "Padres signed IF Vinny Capra to a minor league deal, presumably with an invite to big league camp (Robert Murray, FanSided, via MLBTR).",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-sign-vinny-capra-to-minors-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-sign-vinny-capra-to-minors-deal.html",
+   "sid": 951795
   },
   {
    "sid": 950344,
@@ -5597,7 +5598,9 @@
    "name": "Nick Robertson",
    "team": "PIT",
    "pos": "RHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/pirates-sign-nick-robertson-to-minors-contract.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/pirates-sign-nick-robertson-to-minors-contract.html",
+   "status": "official",
+   "sid": 951793
   },
   {
    "date": "2026-11-30",
@@ -6044,14 +6047,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/pirates-to-sign-yohel-pozo-patrick-monteverde.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "summary": "Pirates sign LHP Patrick Monteverde to a minor league deal (Ari Alexander, 7News, via MLBTR).",
    "name": "Patrick Monteverde",
    "team": "PIT",
    "pos": "LHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/pirates-to-sign-yohel-pozo-patrick-monteverde.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/pirates-to-sign-yohel-pozo-patrick-monteverde.html",
+   "sid": 951787
   },
   {
    "status": "reported",
@@ -6593,9 +6597,31 @@
    "src": "MLB Stats API",
    "sid": 951763,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "TJ Friedl",
+   "team": "SDP",
+   "pos": "CF",
+   "date": "2026-12-01",
+   "summary": "San Diego Padres signed free agent CF TJ Friedl to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951797,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Luis Rengifo",
+   "team": "SDP",
+   "pos": "LF",
+   "date": "2026-12-01",
+   "summary": "San Diego Padres signed free agent LF Luis Rengifo to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951802,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T19:20:42Z",
+ "live": "2026-12-02T19:40:51Z",
  "seen_sids": [
   950119,
   950220,
@@ -7017,6 +7043,11 @@
   951773,
   951775,
   951777,
-  951781
+  951781,
+  951787,
+  951793,
+  951795,
+  951797,
+  951802
  ]
 }
