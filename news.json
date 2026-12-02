@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "title": "Sources: Red Sox to trade Jarren Duran to Padres for trio of prospects",
+   "blurb": "The Padres are acquiring outfielder Jarren Duran in a trade with the Red Sox, with three players going to Boston in return, sources said.",
+   "link": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
+   "time": "2026-12-02T01:11:56Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "BOS",
+    "SDP"
+   ]
+  },
+  {
+   "title": "Sources: Brewers agree to 1-year, $16.5M deal with RHP Michael Soroka",
+   "blurb": "The Milwaukee Brewers and right-hander Michael Soroka are in agreement on a one-year, $16.5 million contract, sources told ESPN's Jeff Passan on Tuesday.",
+   "link": "https://www.espn.com/mlb/story/_/id/50658353/sources-brewers-agree-1-year-165m-deal-soroka",
+   "time": "2026-12-02T01:11:15Z",
+   "source": "ESPN",
+   "kind": "report",
+   "teams": [
+    "MIL"
+   ]
+  },
+  {
+   "title": "Tigers Sign Davis Schneider To Minors Deal",
+   "blurb": "The Tigers have signed Davis Schneider to a minor league contract, ESPN&#8217;s Jeff Passan reports. Schneider will get $1.6MM if he makes Detroit&#8217;s active roster, with another $250K available in incentives. More to come..",
+   "link": "https://www.mlbtraderumors.com/2026/12/tigers-sign-davis-schneider-to-minors-deal.html",
+   "time": "2026-12-02T01:06:58Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "DET"
+   ]
+  },
+  {
    "title": "Blue Jays To Acquire Carson Seymour From Giants",
    "blurb": "The Blue Jays and Giants are in agreement on a trade that&#8217;ll send right-hander Carson Seymour from San Francisco to Toronto, reports Jeff Passan of ESPN. The Giants are receiving a different pitcher in return, per Alex Pavlovic of NBC Sports Bay Area. It&#8217;ll be lefty Brendan Cellucci goin",
    "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
@@ -3221,38 +3255,7 @@
    "teams": [
     "COL"
    ]
-  },
-  {
-   "title": "Ben Casparius Undergoes UCL Surgery",
-   "blurb": "The Dodgers announced that right-hander Ben Casparius underwent a UCL reconstruction (Tommy John surgery). He&#8217;ll miss all of next season. It&#8217;s essentially a second consecutive lost season. Casparius only pitched in five big league games this year, allowing five runs across 4 2/3 innings.",
-   "link": "https://www.mlbtraderumors.com/2026/11/ben-casparius-undergoes-ucl-surgery.html",
-   "time": "2026-11-26T01:15:29Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Mets owners 'thrilled' to add 'impressive' Tarik Skubal to rotation",
-   "blurb": "Tarik Skubal, a two-time Cy Young Award winner, has finalized a record $450 million, nine-year contract with the New York Mets.",
-   "link": "https://www.espn.com/mlb/story/_/id/50599216/mets-owners-steve-alex-cohen-thrilled-impressive-skubal-rotation",
-   "time": "2026-11-26T00:44:56Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "NYM"
-   ]
-  },
-  {
-   "title": "Sources: Orioles to bring Luis Robert Jr. back on 1-year, $12M deal",
-   "blurb": "The Baltimore Orioles are in agreement with OF Luis Robert Jr. on a one-year, $12 million deal, sources told ESPN.",
-   "link": "https://www.espn.com/mlb/story/_/id/50599469/sources-orioles-luis-robert-jr-agree-1-year-12m-deal",
-   "time": "2026-11-26T00:39:44Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "BAL"
-   ]
   }
  ],
- "updated": "2026-12-02T00:55:21Z"
+ "updated": "2026-12-02T01:15:26Z"
 }
