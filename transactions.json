@@ -4455,7 +4455,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
+   "sid": 951617
   },
   {
    "sid": 951387,
@@ -4593,7 +4594,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html",
+   "sid": 951618
   },
   {
    "status": "official",
@@ -4662,7 +4664,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html",
+   "sid": 951619
   },
   {
    "status": "official",
@@ -5280,7 +5283,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-cole-sulser-to-major-league-contract.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-cole-sulser-to-major-league-contract.html",
+   "sid": 951620
   },
   {
    "status": "official",
@@ -6043,14 +6047,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-to-sign-jyun-yue-tseng-to-minor-league-deal.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "summary": "Reds sign RHP Zach Brzykcy to a minor league deal (Spencer Nusbaum, The Athletic, via MLBTR).",
    "name": "Zach Brzykcy",
    "team": "CIN",
    "pos": "RHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html",
+   "sid": 951621
   },
   {
    "date": "2026-12-01",
@@ -6679,6 +6684,11 @@
   951613,
   951614,
   951615,
-  951616
+  951616,
+  951617,
+  951618,
+  951619,
+  951620,
+  951621
  ]
 }
