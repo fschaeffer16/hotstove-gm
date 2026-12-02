@@ -6176,7 +6176,8 @@
    "date": "2026-12-01",
    "summary": "Brewers designated RHP Garrett Stallings for assignment to open a 40-man spot for Michael Soroka, whose 1 yr, $16.5M deal is now official (club announcement, via MLBTR). He's 29 and threw 14 scoreless innings in six big league games in 2026; with the lockout freeze, his DFA likely won't be resolved for months.",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/brewers-designate-garrett-stallings-for-assignment.html",
-   "status": "official"
+   "status": "official",
+   "sid": 951605
   },
   {
    "date": "2026-12-01",
@@ -6664,6 +6665,8 @@
   951568,
   951569,
   951570,
-  951604
+  951604,
+  951605,
+  951607
  ]
 }
