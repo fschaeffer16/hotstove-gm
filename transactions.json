@@ -4138,8 +4138,9 @@
    "name": "Max Rajcic",
    "team": "STL",
    "pos": "RHP",
-   "status": "reported",
-   "src": "https://www.mlbtraderumors.com/2026/11/cardinals-re-sign-max-rajcic.html"
+   "status": "official",
+   "src": "https://www.mlbtraderumors.com/2026/11/cardinals-re-sign-max-rajcic.html",
+   "sid": 951835
   },
   {
    "status": "reported",
@@ -5396,14 +5397,15 @@
    }
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign_minor",
    "name": "Zack Littell",
    "team": "TBR",
    "pos": "SP",
    "summary": "Rays re-sign RHP Zack Littell to a minor league deal (Will Sammon, The Athletic); he'd make $2.5M in the majors plus up to $1.5M in bonuses (Jon Heyman, NY Post; via MLBTR).",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
+   "sid": 951839
   },
   {
    "status": "official",
@@ -6059,14 +6061,15 @@
    "sid": 951787
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "summary": "Rays sign LHP Jake Eder to a minor league deal with a non-roster invite to big league camp (Marc Topkin, Tampa Bay Times, via MLBTR). He's 28, a former Marlins prospect.",
    "name": "Jake Eder",
    "team": "TBR",
    "pos": "LHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rays-sign-jake-eder-pitcher.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rays-sign-jake-eder-pitcher.html",
+   "sid": 951837
   },
   {
    "status": "reported",
@@ -6675,9 +6678,75 @@
    "src": "MLB Stats API",
    "sid": 951820,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Javy Guerra",
+   "team": "SFG",
+   "pos": "RHP",
+   "date": "2026-11-28",
+   "summary": "San Francisco Giants signed free agent RHP Javy Guerra to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951824,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Chad Stevens",
+   "team": "SFG",
+   "pos": "2B",
+   "date": "2026-11-28",
+   "summary": "San Francisco Giants signed free agent 2B Chad Stevens to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951831,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Rowan Wick",
+   "team": "SFG",
+   "pos": "RHP",
+   "date": "2026-11-29",
+   "summary": "San Francisco Giants signed free agent RHP Rowan Wick to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951833,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Nick Mears",
+   "team": "SFG",
+   "pos": "RHP",
+   "date": "2026-11-30",
+   "summary": "San Francisco Giants signed free agent RHP Nick Mears to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951828,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Anthony Gose",
+   "team": "SFG",
+   "pos": "LHP",
+   "date": "2026-12-01",
+   "summary": "San Francisco Giants signed free agent LHP Anthony Gose to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951822,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Leo Jiménez",
+   "team": "SFG",
+   "pos": "SS",
+   "date": "2026-12-01",
+   "summary": "San Francisco Giants signed free agent SS Leo Jiménez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951826,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T19:50:56Z",
+ "live": "2026-12-02T20:01:00Z",
  "seen_sids": [
   950119,
   950220,
@@ -7110,6 +7179,15 @@
   951811,
   951814,
   951818,
-  951820
+  951820,
+  951822,
+  951824,
+  951826,
+  951828,
+  951831,
+  951833,
+  951835,
+  951837,
+  951839
  ]
 }
