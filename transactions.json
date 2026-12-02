@@ -6178,7 +6178,8 @@
    "date": "2026-12-01",
    "summary": "Padres designated IF Gage Workman for assignment to open a 40-man spot for Jarren Duran, whose trade from Boston is now official (club announcement, via MLBTR).",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-   "status": "official"
+   "status": "official",
+   "sid": 951639
   },
   {
    "type": "dfa",
@@ -6264,7 +6265,8 @@
    "team": "STL",
    "pos": "IF",
    "summary": "Cardinals designated IF César Prieto for assignment to open a 40-man spot for Pete Fairbanks, whose 1 yr, $4M deal is now official (club announcement, via MLBTR). He's 27 with a .293/.345/.454 line in 1,700+ Triple-A PA but 4 hits in 45 big league PA; one option left.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cardinals-designate-cesar-prieto-for-assignment.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cardinals-designate-cesar-prieto-for-assignment.html",
+   "sid": 951640
   },
   {
    "date": "2026-12-01",
@@ -6728,6 +6730,8 @@
   951628,
   951634,
   951636,
-  951638
+  951638,
+  951639,
+  951640
  ]
 }
