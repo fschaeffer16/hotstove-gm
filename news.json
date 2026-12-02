@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Washington Nationals signed free agent LHP Ken Waldichuk to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T20:21:09Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "WSN"
+   ]
+  },
+  {
+   "title": "Arizona Diamondbacks signed free agent LHP Heilin Flores to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T20:21:09Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ARI"
+   ]
+  },
+  {
+   "title": "Toronto Blue Jays signed free agent RHP Jackson Miller to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T20:21:09Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "TOR"
+   ]
+  },
+  {
    "title": "Toronto Blue Jays signed free agent LHP Thomas Pannone to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3218,38 +3251,7 @@
    "teams": [
     "COL"
    ]
-  },
-  {
-   "title": "2026-27 MLB free agency, trade grades: Offseason analysis",
-   "blurb": "We've got you covered with grades and analysis on every winter signing and big offseason trade.",
-   "link": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades",
-   "time": "2026-11-27T22:49:42Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Detroit Tigers designated RHP Beau Brieske for assignment.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-27T22:12:47Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "DET"
-   ]
-  },
-  {
-   "title": "Detroit Tigers designated SS Tsung-Che Cheng for assignment.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-27T22:12:47Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "DET"
-   ]
   }
  ],
- "updated": "2026-12-02T20:11:04Z"
+ "updated": "2026-12-02T20:21:09Z"
 }

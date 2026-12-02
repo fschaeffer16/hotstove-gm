@@ -6758,9 +6758,42 @@
    "src": "MLB Stats API",
    "sid": 951849,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ken Waldichuk",
+   "team": "WSN",
+   "pos": "LHP",
+   "date": "2026-12-01",
+   "summary": "Washington Nationals signed free agent LHP Ken Waldichuk to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951855,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Heilin Flores",
+   "team": "ARI",
+   "pos": "LHP",
+   "date": "2026-12-02",
+   "summary": "Arizona Diamondbacks signed free agent LHP Heilin Flores to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951858,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jackson Miller",
+   "team": "TOR",
+   "pos": "RHP",
+   "date": "2026-12-02",
+   "summary": "Toronto Blue Jays signed free agent RHP Jackson Miller to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951857,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T20:11:04Z",
+ "live": "2026-12-02T20:21:09Z",
  "seen_sids": [
   950119,
   950220,
@@ -7206,6 +7239,9 @@
   951841,
   951847,
   951849,
-  951851
+  951851,
+  951855,
+  951857,
+  951858
  ]
 }
