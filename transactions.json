@@ -5879,7 +5879,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cardinals-to-sign-pete-fairbanks.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cardinals-to-sign-pete-fairbanks.html",
+   "sid": 951654
   },
   {
    "sid": 951546,
@@ -6732,6 +6733,7 @@
   951636,
   951638,
   951639,
-  951640
+  951640,
+  951654
  ]
 }
