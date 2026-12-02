@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -6326,9 +6326,33 @@
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
    "status": "reported"
+  },
+  {
+   "type": "trade",
+   "players": [
+    {
+     "name": "Garrett Stallings",
+     "from": "MIL",
+     "to": "HOU",
+     "forty": true,
+     "pos": "RHP"
+    },
+    {
+     "name": "Luis De Leon",
+     "from": "HOU",
+     "to": "MIL",
+     "forty": false,
+     "pos": "C"
+    }
+   ],
+   "date": "2026-12-01",
+   "summary": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros for C Luis De Leon.",
+   "src": "MLB Stats API",
+   "sid": 951634,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T04:26:24Z",
+ "live": "2026-12-02T06:37:11Z",
  "seen_sids": [
   950119,
   950220,
@@ -6699,6 +6723,7 @@
   951625,
   951626,
   951627,
-  951628
+  951628,
+  951634
  ]
 }

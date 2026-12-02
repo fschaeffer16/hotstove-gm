@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros for C Luis De Leon.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T06:37:11Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "MIL",
+    "HOU"
+   ]
+  },
+  {
    "title": "Brewers Trade Garrett Stallings To Astros",
    "blurb": "The Brewers are trading right-hander Garrett Stallings to the Astros for minor league catcher Luis De Leon, relays Curt Hogg of The Milwaukee Journal-Sentinel. Milwaukee designated Stallings for assignment a few hours ago to finalize the Michael Soroka signing; Houston already had an opening on the ",
    "link": "https://www.mlbtraderumors.com/2026/12/brewers-trade-garrett-stallings-to-astros.html",
@@ -3240,18 +3252,7 @@
    "teams": [
     "TOR"
    ]
-  },
-  {
-   "title": "Philadelphia Phillies signed free agent RHP Andrew Hoffmann to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:34:41Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PHI"
-   ]
   }
  ],
- "updated": "2026-12-02T05:06:31Z"
+ "updated": "2026-12-02T06:37:11Z"
 }
