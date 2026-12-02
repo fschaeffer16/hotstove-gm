@@ -3046,7 +3046,8 @@
    "team": "LAD",
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-sign-robert-stephenson-reliever.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 951753
   },
   {
    "type": "sign_minor",
@@ -4716,12 +4717,13 @@
   {
    "date": "2026-11-29",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Zack Kelly",
    "team": "LAD",
    "pos": "RHP",
    "summary": "Dodgers signed RHP Zack Kelly to a minor league deal with an invite to big league camp; he'd make $1.25M in the majors plus up to $500K in incentives (Chris Cotillo, MassLive, via MLBTR).",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-zack-kelly-agree-to-minor-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-zack-kelly-agree-to-minor-league-deal.html",
+   "sid": 951751
   },
   {
    "status": "official",
@@ -5255,12 +5257,13 @@
   {
    "date": "2026-11-30",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Jake Cousins",
    "team": "LAD",
    "pos": "RHP",
    "summary": "Dodgers re-signed RHP Jake Cousins to a minor league deal with an invite to big league camp; LA designated him Nov. 17 and non-tendered him Nov. 20 (Rotoworld/NBC Sports).",
-   "src": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/dodgers-bring-back-jake-cousins-on-minors-deal"
+   "src": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/dodgers-bring-back-jake-cousins-on-minors-deal",
+   "sid": 951749
   },
   {
    "date": "2026-11-30",
@@ -5620,7 +5623,9 @@
    "name": "Will Benson",
    "team": "LAA",
    "pos": "OF",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/angels-sign-will-benson-bailey-falter-zack-short.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/angels-sign-will-benson-bailey-falter-zack-short.html",
+   "status": "official",
+   "sid": 951755
   },
   {
    "date": "2026-11-30",
@@ -5629,7 +5634,9 @@
    "name": "Bailey Falter",
    "team": "LAA",
    "pos": "LHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/angels-sign-will-benson-bailey-falter-zack-short.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/angels-sign-will-benson-bailey-falter-zack-short.html",
+   "status": "official",
+   "sid": 951757
   },
   {
    "date": "2026-11-30",
@@ -6957,6 +6964,11 @@
   951741,
   951743,
   951745,
-  951747
+  951747,
+  951749,
+  951751,
+  951753,
+  951755,
+  951757
  ]
 }
