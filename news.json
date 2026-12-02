@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Yankees Designate Bradley Hanner For Assignment",
+   "blurb": "The Yankees will designate right-hander Bradley Hanner for assignment in order to clear a roster spot for newly re-signed righty Paul Blackburn, reports Joel Sherman of the New York Post. That&#8217;ll get New York&#8217;s 40-man roster down to 40 players ahead of the lockout. More to come.",
+   "link": "https://www.mlbtraderumors.com/2026/12/yankees-dfa-bradley-hanner.html",
+   "time": "2026-12-02T02:55:17Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
+   "title": "Free agent Nick Pivetta signs with Nationals",
+   "blurb": "Nick Pivetta and the Nationals have agreed to a a one-year, $10 million contract, sources told ESPN's Jeff Passan on Tuesday night.",
+   "link": "https://www.espn.com/mlb/story/_/id/50659382/free-agent-nick-pivetta-signs-nationals",
+   "time": "2026-12-02T02:49:00Z",
+   "source": "ESPN",
+   "kind": "report",
+   "teams": [
+    "WSN"
+   ]
+  },
+  {
    "title": "Cubs Designate Justin Dean For Assignment",
    "blurb": "The Cubs announced they&#8217;ve designated outfielder Justin Dean for assignment. They needed to open a spot on the 40-man roster to finalize their free agent deals with Hiromi Itoh and Ryan Yarbrough before the lockout. More to come.",
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-designate-justin-dean-for-assignment.html",
@@ -3233,29 +3255,7 @@
    "teams": [
     "LAD"
    ]
-  },
-  {
-   "title": "New York Mets signed free agent C Hayden Senger to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "NYM"
-   ]
-  },
-  {
-   "title": "Los Angeles Dodgers signed free agent 1B Eric Wagaman to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "LAD"
-   ]
   }
  ],
- "updated": "2026-12-02T02:45:55Z"
+ "updated": "2026-12-02T02:55:59Z"
 }
