@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Kansas City Royals signed free agent RHP Steven Wilson to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T19:00:31Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "KCR"
+   ]
+  },
+  {
+   "title": "Houston Astros signed free agent RHP Austin Roberts to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T19:00:31Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "HOU"
+   ]
+  },
+  {
+   "title": "Houston Astros signed free agent SS Tristan Gray to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T19:00:31Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "HOU"
+   ]
+  },
+  {
    "title": "Chicago White Sox signed free agent 3B Oliver Dunn to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3210,38 +3243,7 @@
    "teams": [
     "SFG"
    ]
-  },
-  {
-   "title": "Cardinals Re-Sign Max Rajcic",
-   "blurb": "The Cardinals signed right-hander Max Rajcic to a minor league contract, as initially reported by Jon Heyman of the New York Post. The deal contains an invitation to the Cards&#8217; big league Spring Training camp. Rajcic is back in the organization a week after being designated for assignment, and",
-   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-re-sign-max-rajcic.html",
-   "time": "2026-11-27T04:17:30Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "STL"
-   ]
-  },
-  {
-   "title": "Rays Sign Alexander Cornielle To Minors Contract",
-   "blurb": "The Rays signed Alexander Cornielle to a minor league deal, as per the right-hander&#8217;s MLB.com profile page. Cornielle was designated for assignment before the playoffs to accommodate Giancarlo Stanton&#8217;s activation from the 60-day injured list, and the Yankees then outrighted Cornielle of",
-   "link": "https://www.mlbtraderumors.com/2026/11/rays-sign-alexander-cornielle-to-minors-contract.html",
-   "time": "2026-11-27T03:39:33Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "TBR"
-   ]
-  },
-  {
-   "title": "MLBTR Live Chat",
-   "blurb": "Click here to submit questions and follow along with tonight&#8217;s live baseball chat",
-   "link": "https://www.mlbtraderumors.com/2026/11/mlbtr-live-chat-928.html",
-   "time": "2026-11-27T00:48:39Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-02T18:50:27Z"
+ "updated": "2026-12-02T19:00:31Z"
 }

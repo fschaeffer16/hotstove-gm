@@ -4105,7 +4105,8 @@
    "pos": "INF",
    "summary": "Astros agreed to a minor league deal with INF Jonah Bride, with an invite to big league camp (Jon Heyman, NY Post, via MLBTR).",
    "src": "https://www.mlbtraderumors.com/2026/11/astros-agree-to-minor-league-deals-with-jonah-bride-matt-sauer.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 951739
   },
   {
    "status": "reported",
@@ -4757,12 +4758,13 @@
   {
    "date": "2026-11-29",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Nolan Jones",
    "team": "HOU",
    "pos": "OF",
    "summary": "HOU signed OF Nolan Jones to a minor league contract for 2027.",
-   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)",
+   "sid": 951743
   },
   {
    "date": "2026-11-29",
@@ -6512,9 +6514,42 @@
    "src": "MLB Stats API",
    "sid": 951731,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Steven Wilson",
+   "team": "KCR",
+   "pos": "RHP",
+   "date": "2026-11-30",
+   "summary": "Kansas City Royals signed free agent RHP Steven Wilson to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951747,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Austin Roberts",
+   "team": "HOU",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Houston Astros signed free agent RHP Austin Roberts to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951745,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Tristan Gray",
+   "team": "HOU",
+   "pos": "SS",
+   "date": "2026-12-01",
+   "summary": "Houston Astros signed free agent SS Tristan Gray to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951741,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T18:50:27Z",
+ "live": "2026-12-02T19:00:31Z",
  "seen_sids": [
   950119,
   950220,
@@ -6917,6 +6952,11 @@
   951731,
   951733,
   951735,
-  951737
+  951737,
+  951739,
+  951741,
+  951743,
+  951745,
+  951747
  ]
 }
