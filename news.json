@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Is there a path forward for MLB, players after beginning of lockout?",
+   "blurb": "Is there a path forward for MLB, players after beginning of lockout?",
+   "link": "https://www.espn.com/video/clip/_/id/50664426/is-there-path-forward-mlb-players-beginning-lockout",
+   "time": "2026-12-02T15:13:55Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "How fantasy baseball leagues should handle the MLB lockout",
    "blurb": "With a labor stoppage now in place for MLB, what steps should fantasy managers take today in response?",
    "link": "https://www.espn.com/fantasy/baseball/story/_/id/49973103/fantasy-baseball-prepare-mlb-lockout-2027-league-manager",
@@ -3239,18 +3248,7 @@
    "teams": [
     "SFG"
    ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent LF Victor Bericoto to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:34:41Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
   }
  ],
- "updated": "2026-12-02T12:18:16Z"
+ "updated": "2026-12-02T15:18:58Z"
 }
