@@ -5996,7 +5996,8 @@
    "pos": "RHP",
    "date": "2026-12-01",
    "summary": "Tigers designated RHP Brenan Hanifee for assignment (team announcement, via MLBTR) to clear a 40-man spot for Kevin Gausman. He's 28 with one option left; the lockout freeze could leave him in DFA limbo for months unless he's traded today.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tigers-designate-brenan-hanifee-for-assignment.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tigers-designate-brenan-hanifee-for-assignment.html",
+   "sid": 951636
   },
   {
    "status": "reported",
@@ -6236,12 +6237,13 @@
   {
    "date": "2026-12-01",
    "type": "dfa",
-   "status": "reported",
+   "status": "official",
    "name": "Bradley Hanner",
    "team": "NYY",
    "pos": "RHP",
    "summary": "Yankees will designate RHP Bradley Hanner for assignment to open a 40-man spot for Paul Blackburn (Joel Sherman, NY Post, via MLBTR). He's 27, debuted in 2026 (7 1/3 IP, 7 R) after a 2.35 ERA at Triple-A; six years of control and two options left. With the lockout freeze he'll likely sit in DFA limbo.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/yankees-dfa-bradley-hanner.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/yankees-dfa-bradley-hanner.html",
+   "sid": 951638
   },
   {
    "date": "2026-12-01",
@@ -6724,6 +6726,8 @@
   951626,
   951627,
   951628,
-  951634
+  951634,
+  951636,
+  951638
  ]
 }
