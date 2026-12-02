@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Arizona Diamondbacks signed free agent RHP Wyatt Mills to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:20:13Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ARI"
+   ]
+  },
+  {
+   "title": "Arizona Diamondbacks signed free agent 3B Miles Mastrobuoni to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:20:13Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ARI"
+   ]
+  },
+  {
+   "title": "Athletics signed free agent OF George Valera to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:20:13Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATH"
+   ]
+  },
+  {
    "title": "KBO’s SSG Landers Sign Rece Hinds",
    "blurb": "The SSG Landers of the Korea Baseball Organization have signed former MLB outfielder Rece Hinds for the 2027 season (h/t Dan Kurtz of MyKBO.net). Hinds is guaranteed $1MM on the deal. The Orioles granted him his release to pursue a KBO opportunity earlier in the offseason. Hinds burst onto the scene",
    "link": "https://www.mlbtraderumors.com/2026/12/kbos-ssg-landers-sign-rece-hinds.html",
@@ -3209,40 +3242,7 @@
    "teams": [
     "TEX"
    ]
-  },
-  {
-   "title": "Braves Agree To Minor League Deals With Michael Helman, Charlie Barnes",
-   "blurb": "According to Jon Heyman of the New York Post, the Braves have agreed to a minor league contract with left-hander Charlie Barnes. The agreement includes an invitation to spring training. Atlanta has also signed outfielder Michael Helman to a minor league deal, per his transaction log on MLB.com. Barn",
-   "link": "https://www.mlbtraderumors.com/2026/11/braves-agree-to-minor-league-deals-with-michael-helman-charlie-barnes.html",
-   "time": "2026-11-26T18:16:52Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "ATL"
-   ]
-  },
-  {
-   "title": "Orioles Reportedly Willing To Trade Infielders For Starting Pitchers",
-   "blurb": "The Orioles have been busy but still have more to do. Ken Rosenthal and Will Sammon of The Athletic report that the club could trade from its infield surplus to make further additions to the rotation. Joel Sherman of The New York Post has a similar report, specifying that the O&#8217;s have told tea",
-   "link": "https://www.mlbtraderumors.com/2026/11/orioles-reportedly-willing-to-trade-infielders-for-starting-pitchers.html",
-   "time": "2026-11-26T18:06:58Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "BAL"
-   ]
-  },
-  {
-   "title": "Dodgers Sign Eric Wagaman To Minor League Contract",
-   "blurb": "On Wednesday, Eric Wagaman and the Dodgers came to terms on a minor league contract for 2027. The deal includes an invitation to spring training (per Francys Romero). Wagaman, now 29, was selected by the Yankees in the 2017 draft. After six years in New York&#8217;s system, he joined the Angels in t",
-   "link": "https://www.mlbtraderumors.com/2026/11/dodgers-sign-eric-wagaman-to-minor-league-contract.html",
-   "time": "2026-11-26T17:31:55Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "LAD"
-   ]
   }
  ],
- "updated": "2026-12-02T18:10:09Z"
+ "updated": "2026-12-02T18:20:13Z"
 }
