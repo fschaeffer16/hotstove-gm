@@ -4739,12 +4739,13 @@
   {
    "date": "2026-11-29",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Joel Payamps",
    "team": "NYM",
    "pos": "RHP",
    "summary": "Mets signed RHP Joel Payamps to a minor league deal; he would make $2.5M in the majors plus incentives (Jon Heyman, via MLB.com).",
-   "src": "MLB.com https://www.mlb.com/news/joel-payamps-mets-minor-league-contract"
+   "src": "MLB.com https://www.mlb.com/news/joel-payamps-mets-minor-league-contract",
+   "sid": 951773
   },
   {
    "status": "official",
@@ -4771,12 +4772,13 @@
   {
    "date": "2026-11-29",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Blake Walston",
    "team": "MIN",
    "pos": "LHP",
    "summary": "MIN signed LHP Blake Walston to a minor league contract for 2027.",
-   "src": "Roster Resource offseason tracker (owner upload, 11/30)"
+   "src": "Roster Resource offseason tracker (owner upload, 11/30)",
+   "sid": 951767
   },
   {
    "status": "reported",
@@ -6218,12 +6220,13 @@
   {
    "date": "2026-12-01",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Drew Waters",
    "team": "MIN",
    "pos": "OF",
    "summary": "Twins sign OF Drew Waters to a minor league deal with an invite to big league camp (Jon Heyman, NY Post, via MLBTR). He's 28 in December, a switch-hitter who spent parts of four seasons with Kansas City (.234/.300/.369) and didn't reach the majors in 2026.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/twins-sign-drew-waters-outfielder.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/twins-sign-drew-waters-outfielder.html",
+   "sid": 951769
   },
   {
    "date": "2026-12-01",
@@ -6554,9 +6557,42 @@
    "src": "MLB Stats API",
    "sid": 951741,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Dietrich Enns",
+   "team": "NYM",
+   "pos": "LHP",
+   "date": "2026-11-28",
+   "summary": "New York Mets signed free agent LHP Dietrich Enns to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951771,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ricky Vanasco",
+   "team": "MIN",
+   "pos": "RHP",
+   "date": "2026-11-29",
+   "summary": "Minnesota Twins signed free agent RHP Ricky Vanasco to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951765,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Andrick Nava",
+   "team": "MIL",
+   "pos": "C",
+   "date": "2026-12-01",
+   "summary": "Milwaukee Brewers signed free agent C Andrick Nava to a minor league contract and invited him to spring training.",
+   "src": "MLB Stats API",
+   "sid": 951763,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T19:00:31Z",
+ "live": "2026-12-02T19:20:42Z",
  "seen_sids": [
   950119,
   950220,
@@ -6969,6 +7005,12 @@
   951751,
   951753,
   951755,
-  951757
+  951757,
+  951763,
+  951765,
+  951767,
+  951769,
+  951771,
+  951773
  ]
 }

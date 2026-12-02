@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "New York Mets signed free agent LHP Dietrich Enns to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T19:20:42Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "Minnesota Twins signed free agent RHP Ricky Vanasco to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T19:20:42Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "MIN"
+   ]
+  },
+  {
+   "title": "Milwaukee Brewers signed free agent C Andrick Nava to a minor league contract and invited him to spring training.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T19:20:42Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "MIL"
+   ]
+  },
+  {
    "title": "Kansas City Royals signed free agent RHP Steven Wilson to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3214,36 +3247,7 @@
    "teams": [
     "NYY"
    ]
-  },
-  {
-   "title": "The Opener: Trade Market, Free Agency, Posting Windows",
-   "blurb": "After a busy couple of days, offseason action took a break for Thanksgiving. Will things pick up again as the tryptophan drowsiness wears off? 1. It&#8217;s time for some trades We&#8217;ve seen a couple of big trades lately, but by and large, the offseason has moved much faster on the free agent fr",
-   "link": "https://www.mlbtraderumors.com/2026/11/the-opener-trade-market-free-agency-posting-windows.html",
-   "time": "2026-11-27T14:10:37Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Seiya Suzuki Reportedly Asking For More Than $120MM",
-   "blurb": "Pitcher signings have dominated the free agent market to date, though a big bat came off the board when Teruaki Sato agreed to a six-year, $120MM deal with the Cubs on Tuesday. The signing naturally had a ripple effect on the rest of the outfield market, and the New York Post&#8217;s Jon Heyman writ",
-   "link": "https://www.mlbtraderumors.com/2026/11/seiya-suzuki-reportedly-asking-for-more-than-120mm.html",
-   "time": "2026-11-27T05:25:11Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Giants Sign Kenedy Corona To Minors Contract",
-   "blurb": "The Giants signed outfielder Kenedy Corona to a minor league deal, as reflected on Corona&#8217;s MLB.com profile page. Reporter Francys Romero adds that the contract contains an invitation to San Francisco&#8217;s big league Spring Training camp. Corona (who turns 27 in March) has three career MLB ",
-   "link": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenedy-corona-to-minors-contract.html",
-   "time": "2026-11-27T04:52:08Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "SFG"
-   ]
   }
  ],
- "updated": "2026-12-02T19:00:31Z"
+ "updated": "2026-12-02T19:20:42Z"
 }
