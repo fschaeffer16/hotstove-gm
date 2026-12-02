@@ -4655,7 +4655,7 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-29",
    "type": "sign",
    "summary": "Yankees sign 2B Luis Arraez: 3 yrs, $45M (2027-29) (Jeff Passan, ESPN; Mark Feinsand, MLB.com, via MLBTR). No options, opt-outs or deferrals reported; NYY had an open 40-man spot. Fills 2B after Jazz Chisholm Jr. left for Toronto.",
@@ -4673,7 +4673,8 @@
      "2030": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html; ESPN https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html; ESPN https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal",
+   "sid": 951563
   },
   {
    "status": "official",
@@ -5747,9 +5748,28 @@
    "src": "MLB Stats API",
    "sid": 951546,
    "status": "official"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign",
+   "summary": "Brewers To Sign Michael Soroka",
+   "name": "Michael Soroka",
+   "team": "MIL",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/brewers-to-sign-michael-soroka.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 16500000,
+    "desc": "1 yr, $16.5M (2027-27)",
+    "yrs": {
+     "2027": 16500000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-12-01T23:14:40Z",
+ "live": "2026-12-02T00:04:55Z",
  "seen_sids": [
   950119,
   950220,
@@ -6093,6 +6113,7 @@
   951546,
   951547,
   951561,
-  951562
+  951562,
+  951563
  ]
 }
