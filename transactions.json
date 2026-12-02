@@ -4931,7 +4931,7 @@
    "sid": 951492
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Marlins sign UT Ildemaro Vargas: 1 yr, $3M (Jeff Passan, ESPN, via MLB Trade Rumors). No options, bonus or deferrals reported. He's 35 next season, hit .254/.298/.377 in 486 PA for Arizona in 2026, and can play 1B, 2B, 3B and the corner outfield.",
@@ -4947,7 +4947,8 @@
      "2027": 3000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951566
   },
   {
    "status": "reported",
@@ -6116,6 +6117,7 @@
   951561,
   951562,
   951563,
-  951564
+  951564,
+  951566
  ]
 }
