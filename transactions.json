@@ -5803,9 +5803,28 @@
    "src": "MLB Stats API",
    "sid": 951567,
    "status": "official"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "sign",
+   "summary": "Nationals To Sign Nick Pivetta",
+   "name": "Nick Pivetta",
+   "team": "WSN",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
+   "status": "reported",
+   "forty": true,
+   "contract": {
+    "aav": 10000000,
+    "desc": "1 yr, $10M (2027-27)",
+    "yrs": {
+     "2027": 10000000,
+     "2028": "FREE AGENT"
+    }
+   }
   }
  ],
- "live": "2026-12-02T00:35:05Z",
+ "live": "2026-12-02T02:25:47Z",
  "seen_sids": [
   950119,
   950220,
