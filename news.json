@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "title": "Commissioner Rob Manfred seeks salary cap in new MLB CBA proposals",
+   "blurb": "Commissioner Rob Manfred seeks salary cap in new MLB CBA proposals",
+   "link": "https://www.espn.com/video/clip/_/id/50659496/commissioner-rob-manfred-seeks-salary-cap-new-mlb-cba-proposals",
+   "time": "2026-12-02T03:05:33Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
+   "title": "Rockies Trade Jeff Criswell To Astros",
+   "blurb": "The Rockies announced they&#8217;ve traded righty Jeff Criswell to the Astros for minor league pitcher Charlie Weber. Colorado designated Criswell for assignment over the weekend when they finalized the Patrick Sandoval signing. Houston has a couple openings on their 40-man roster, so no additional ",
+   "link": "https://www.mlbtraderumors.com/2026/12/rockies-trade-jeff-criswell-to-astros.html",
+   "time": "2026-12-02T03:04:18Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "COL",
+    "HOU"
+   ]
+  },
+  {
    "title": "Yankees Designate Bradley Hanner For Assignment",
    "blurb": "The Yankees will designate right-hander Bradley Hanner for assignment in order to clear a roster spot for newly re-signed righty Paul Blackburn, reports Joel Sherman of the New York Post. That&#8217;ll get New York&#8217;s 40-man roster down to 40 players ahead of the lockout. More to come.",
    "link": "https://www.mlbtraderumors.com/2026/12/yankees-dfa-bradley-hanner.html",
@@ -3233,29 +3254,7 @@
    "teams": [
     "DET"
    ]
-  },
-  {
-   "title": "Houston Astros signed free agent RHP Matt Sauer to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "HOU"
-   ]
-  },
-  {
-   "title": "Los Angeles Dodgers signed free agent RHP Tink Hence to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "LAD"
-   ]
   }
  ],
- "updated": "2026-12-02T02:55:59Z"
+ "updated": "2026-12-02T03:06:03Z"
 }
