@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Boston Red Sox signed free agent OF Duke Ellis to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:30:18Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "BOS"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent LHP Juan Sanchez to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:30:18Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent LHP Luis Peralta to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:30:18Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "Arizona Diamondbacks signed free agent RHP Wyatt Mills to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3209,40 +3242,7 @@
     "TOR",
     "MIA"
    ]
-  },
-  {
-   "title": "Nationals To Sign Tom Cosgrove To Minor League Deal",
-   "blurb": "The Nationals will sign left-hander Tom Cosgrove to a minor league deal with an invite to big league camp in spring training, reports Jon Heyman of The New York Post. The CAA Sports client&#8217;s salary if called up to the big leagues will either be $950K or $150K over the league minimum salary. Th",
-   "link": "https://www.mlbtraderumors.com/2026/11/nationals-to-sign-tom-cosgrove-to-minor-league-deal.html",
-   "time": "2026-11-26T20:15:38Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "WSN"
-   ]
-  },
-  {
-   "title": "Mets Rumors: Rotation, Manaea, Senga, Outfield",
-   "blurb": "The Mets just made a massive addition to their rotation, signing Tarik Skubal to a $450MM deal, but they may not be done on the rotation front. Reporting from Will Sammon of The Athletic suggests that the club could still add another starter but may now be more opportunistic with Skubal on the roste",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-rumors-rotation-manaea-senga-outfield.html",
-   "time": "2026-11-26T19:38:22Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "NYM"
-   ]
-  },
-  {
-   "title": "Rangers Sign Bryce Johnson To Minor League Deal",
-   "blurb": "The Rangers have signed outfielder Bryce Johnson to a minor league deal, according to his transactions tracker at MLB.com. The Alliance Sports Management client has been assigned to Triple-A Round Rock but could get an invite to big league camp in spring training. Johnson, 31, has generally been a g",
-   "link": "https://www.mlbtraderumors.com/2026/11/rangers-sign-bryce-johnson-to-minor-league-deal.html",
-   "time": "2026-11-26T18:43:46Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "TEX"
-   ]
   }
  ],
- "updated": "2026-12-02T18:20:13Z"
+ "updated": "2026-12-02T18:30:18Z"
 }

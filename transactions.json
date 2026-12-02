@@ -6006,14 +6006,15 @@
    "sid": 951636
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "summary": "Braves sign RHP Peter Strzelecki to a minor league deal with a non-roster invite to big league camp (Bob Nightengale, USA Today; MLBTR confirmed the terms).",
    "name": "Peter Strzelecki",
    "team": "ATL",
    "pos": "RHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/braves-sign-peter-strzelecki-reliever.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/braves-sign-peter-strzelecki-reliever.html",
+   "sid": 951699
   },
   {
    "status": "reported",
@@ -6089,12 +6090,13 @@
   {
    "date": "2026-12-01",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Taylor Trammell",
    "team": "ATL",
    "pos": "OF",
    "summary": "Braves sign OF Taylor Trammell to a minor league deal with a non-roster invite to big league camp (Robert Murray, FanSided); $1.35M base salary if he makes the majors (Jon Heyman, NY Post; via MLBTR). Houston non-tendered him Nov. 20.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/braves-taylor-trammell-agree-to-minor-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/braves-taylor-trammell-agree-to-minor-league-deal.html",
+   "sid": 951701
   },
   {
    "date": "2026-12-01",
@@ -6416,9 +6418,42 @@
    "src": "MLB Stats API",
    "sid": 951689,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Duke Ellis",
+   "team": "BOS",
+   "pos": "OF",
+   "date": "2026-11-28",
+   "summary": "Boston Red Sox signed free agent OF Duke Ellis to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951705,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Juan Sanchez",
+   "team": "ATL",
+   "pos": "LHP",
+   "date": "2026-11-28",
+   "summary": "Atlanta Braves signed free agent LHP Juan Sanchez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951697,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Luis Peralta",
+   "team": "ATL",
+   "pos": "LHP",
+   "date": "2026-11-30",
+   "summary": "Atlanta Braves signed free agent LHP Luis Peralta to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951695,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T18:20:13Z",
+ "live": "2026-12-02T18:30:18Z",
  "seen_sids": [
   950119,
   950220,
@@ -6806,6 +6841,11 @@
   951685,
   951687,
   951689,
-  951691
+  951691,
+  951695,
+  951697,
+  951699,
+  951701,
+  951705
  ]
 }
