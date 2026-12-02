@@ -4527,14 +4527,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-carson-benge-agree-to-extension.html; https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-29",
    "type": "sign_minor",
    "summary": "Mets signed OF Leody Taveras to a minor league deal with an invite to big league camp (Mike Rodriguez, Rompiendo Sports, first; Joel Sherman, NY Post, via MLBTR).",
    "name": "Leody Taveras",
    "team": "NYM",
    "pos": "CF/RF/LF",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html",
+   "sid": 951777
   },
   {
    "status": "official",
@@ -5862,14 +5863,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rockies-to-acquire-rikuu-nishida.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "name": "Victor Robles",
    "team": "NYY",
    "pos": "OF",
    "summary": "Yankees sign OF Victor Robles to a minor league deal with a non-roster invite to big league camp (Will Sammon, The Athletic); $2M if he makes the majors plus up to $2M in plate-appearance bonuses (Joel Sherman, NY Post; via MLBTR). Seattle declined his $9M option; he played 98 of 324 possible games over 2025-26.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
+   "sid": 951781
   },
   {
    "sid": 951538,
@@ -6231,12 +6233,13 @@
   {
    "date": "2026-12-01",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Ethan Roberts",
    "team": "NYM",
    "pos": "RHP",
    "summary": "Mets sign RHP Ethan Roberts to a minor league deal with an invite to big league camp: a $100K signing bonus, a $2.35M salary if he makes the majors, and up to $500K in incentives (Robert Murray, FanSided, via MLBTR). The Cubs non-tendered him Nov. 20; he's out of options and had a 4.21 ERA in 25 2/3 innings in 2026.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-ethan-roberts-agree-to-minor-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-ethan-roberts-agree-to-minor-league-deal.html",
+   "sid": 951775
   },
   {
    "date": "2026-12-01",
@@ -7011,6 +7014,9 @@
   951767,
   951769,
   951771,
-  951773
+  951773,
+  951775,
+  951777,
+  951781
  ]
 }
