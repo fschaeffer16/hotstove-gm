@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Veterans of '94 MLB strike impart wisdom to current players",
+   "blurb": "Bobby Bonilla, Cecil Fielder and Tom Glavine talked to a group of 40 current MLB players, recounting their experiences from the strike-shortened 1994 season.",
+   "link": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players",
+   "time": "2026-12-02T20:50:47Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Washington Nationals signed free agent LHP Ken Waldichuk to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3238,18 +3247,7 @@
    "teams": [
     "MIN"
    ]
-  },
-  {
-   "title": "Colorado Rockies designated LHP Hayden Harris for assignment.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-28T00:23:06Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "COL"
-   ]
   }
  ],
- "updated": "2026-12-02T20:31:15Z"
+ "updated": "2026-12-02T20:51:21Z"
 }
