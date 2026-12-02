@@ -5033,7 +5033,7 @@
    "team": "LAD",
    "pos": "SP",
    "src": "MLB.com https://www.mlb.com/news/clay-holmes-dodgers-contract ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
-   "status": "reported",
+   "status": "official",
    "forty": true,
    "contract": {
     "aav": 17000000,
@@ -5043,7 +5043,8 @@
      "2028": 17000000,
      "2029": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951564
   },
   {
    "sid": 951436,
@@ -6114,6 +6115,7 @@
   951547,
   951561,
   951562,
-  951563
+  951563,
+  951564
  ]
 }
