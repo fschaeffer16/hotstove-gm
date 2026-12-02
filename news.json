@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Manfred hopeful for full season but notes players' lack of 'engagement' on cap proposal",
+   "blurb": "MLB commissioner Rob Manfred expressed hope that a full season would be played in 2027 but noted that there's not been much engagement from the union on the topic of the salary cap.",
+   "link": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap",
+   "time": "2026-12-02T04:11:28Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Nationals Designate Matt Waldron For Assignment",
    "blurb": "The Nationals announced that right-hander Matt Waldron has been designated for assignment. That&#8217;s the corresponding move to open a 40-man spot for left-hander Taylor Hearn, whose signing is now official. More to come.",
    "link": "https://www.mlbtraderumors.com/2026/12/nationals-designate-matt-waldron-for-assignment.html",
@@ -3243,18 +3252,7 @@
    "teams": [
     "SEA"
    ]
-  },
-  {
-   "title": "Detroit Tigers signed free agent LHP Jake Miller to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "DET"
-   ]
   }
  ],
- "updated": "2026-12-02T04:06:16Z"
+ "updated": "2026-12-02T04:16:20Z"
 }
