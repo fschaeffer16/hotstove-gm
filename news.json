@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Nationals Designate Matt Waldron For Assignment",
+   "blurb": "The Nationals announced that right-hander Matt Waldron has been designated for assignment. That&#8217;s the corresponding move to open a 40-man spot for left-hander Taylor Hearn, whose signing is now official. More to come.",
+   "link": "https://www.mlbtraderumors.com/2026/12/nationals-designate-matt-waldron-for-assignment.html",
+   "time": "2026-12-02T04:00:04Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "WSN"
+   ]
+  },
+  {
+   "title": "Reds Designate Paxton Schultz, Chase Solesky For Assignment",
+   "blurb": "The Reds announced they&#8217;ve designated relievers Paxton Schultz and Chase Solesky for assignment. Cincinnati needed to clear two roster spots to finalize their four previously reported one-year free agent additions: Frankie Montas, Jimmy Herget, Cole Sulser, and Enyel De Los Santos. In addition",
+   "link": "https://www.mlbtraderumors.com/2026/12/reds-designate-paxton-schultz-chase-solesky-for-assignment.html",
+   "time": "2026-12-02T03:56:47Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
    "title": "White Sox, Chris Murphy Avoid Arbitration",
    "blurb": "The White Sox announced today that they have avoided arbitration with left-hander Chris Murphy. The specific salary hasn&#8217;t been pinned down but James Fegan of the Chicago Sun-Times reports it will be $45K greater than whatever next year&#8217;s minimum salary turns out to be. Murphy, 29 in Jun",
    "link": "https://www.mlbtraderumors.com/2026/12/white-sox-chris-murphy-avoid-arbitration.html",
@@ -3232,29 +3254,7 @@
    "teams": [
     "DET"
    ]
-  },
-  {
-   "title": "Minnesota Twins signed free agent RHP Ryan Harvey to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "MIN"
-   ]
-  },
-  {
-   "title": "Philadelphia Phillies signed free agent RHP Moisés Chace to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PHI"
-   ]
   }
  ],
- "updated": "2026-12-02T03:16:07Z"
+ "updated": "2026-12-02T04:06:16Z"
 }
