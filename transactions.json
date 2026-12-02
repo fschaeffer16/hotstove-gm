@@ -5107,7 +5107,7 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Yankees re-sign RHP Paul Blackburn: 2 yrs, $12M (Jorge Castillo, ESPN, via MLBTR). Yearly split, options and bonus not reported, so spread evenly. New York has one open 40-man spot and needs one more move to finalize both Blackburn and Luis Arraez. New York will designate RHP Bradley Hanner to open his 40-man spot (Joel Sherman, NY Post, 12/1).",
@@ -5124,7 +5124,8 @@
      "2028": 6000000,
      "2029": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951612
   },
   {
    "type": "sign_minor",
@@ -6668,6 +6669,8 @@
   951604,
   951605,
   951607,
-  951608
+  951608,
+  951611,
+  951612
  ]
 }
