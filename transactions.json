@@ -3571,7 +3571,8 @@
    "team": "SEA",
    "pos": "1B",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mariners-carlos-santana-agree-to-minor-league-deal.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 951814
   },
   {
    "status": "official",
@@ -6619,9 +6620,64 @@
    "src": "MLB Stats API",
    "sid": 951802,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jason Delay",
+   "team": "SFG",
+   "pos": "C",
+   "date": "2026-11-28",
+   "summary": "San Francisco Giants signed free agent C Jason Delay to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951818,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Stephen Nogosek",
+   "team": "SEA",
+   "pos": "RHP",
+   "date": "2026-11-29",
+   "summary": "Seattle Mariners signed free agent RHP Stephen Nogosek to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951811,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Eiberson Castellano",
+   "team": "SEA",
+   "pos": "RHP",
+   "date": "2026-11-29",
+   "summary": "Seattle Mariners signed free agent RHP Eiberson Castellano to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951807,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Korey Lee",
+   "team": "SEA",
+   "pos": "C",
+   "date": "2026-12-01",
+   "summary": "Seattle Mariners signed free agent C Korey Lee to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951809,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Carlos Estévez",
+   "team": "SFG",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "San Francisco Giants signed free agent RHP Carlos Estévez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951820,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T19:40:51Z",
+ "live": "2026-12-02T19:50:56Z",
  "seen_sids": [
   950119,
   950220,
@@ -7048,6 +7104,12 @@
   951793,
   951795,
   951797,
-  951802
+  951802,
+  951807,
+  951809,
+  951811,
+  951814,
+  951818,
+  951820
  ]
 }
