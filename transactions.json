@@ -5200,7 +5200,8 @@
      "2027": 2500000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951627
   },
   {
    "status": "official",
@@ -5730,14 +5731,15 @@
    }
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "summary": "Reds bring back UT Gavin Lux on a minor league deal (Charlie Goldsmith, FOX 19, via MLBTR). He played for Cincinnati in 2025 before a three-team trade sent him to Tampa Bay.",
    "name": "Gavin Lux",
    "team": "CIN",
    "pos": "2B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html",
+   "sid": 951623
   },
   {
    "status": "official",
@@ -6280,7 +6282,8 @@
    "team": "WSN",
    "pos": "RHP",
    "summary": "Nationals designated RHP Matt Waldron for assignment to open a 40-man spot for LHP Taylor Hearn, whose 1 yr, $2.5M deal is now official (club announcement, via MLBTR). With the lockout freeze, he may sit in DFA limbo until it ends.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/nationals-designate-matt-waldron-for-assignment.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/nationals-designate-matt-waldron-for-assignment.html",
+   "sid": 951628
   },
   {
    "date": "2026-12-01",
@@ -6290,7 +6293,8 @@
    "team": "CIN",
    "pos": "RHP",
    "summary": "Reds designated RHP Paxton Schultz for assignment to help clear 40-man room for Frankie Montas, Jimmy Herget, Cole Sulser and Enyel De Los Santos, whose deals are now official (club announcement, via MLBTR). He's 28, claimed from Washington early this offseason; 6.40 ERA in 32 1/3 innings for the Nationals in 2026.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-designate-paxton-schultz-chase-solesky-for-assignment.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-designate-paxton-schultz-chase-solesky-for-assignment.html",
+   "sid": 951625
   },
   {
    "date": "2026-12-01",
@@ -6300,7 +6304,8 @@
    "team": "CIN",
    "pos": "RHP",
    "summary": "Reds designated RHP Chase Solesky for assignment to help clear 40-man room for their four one-year free agent pitchers, now official (club announcement, via MLBTR). He has one big league game (3 IP for Tampa Bay, May 18); Cincinnati claimed him after the deadline and kept him at Triple-A.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-designate-paxton-schultz-chase-solesky-for-assignment.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/reds-designate-paxton-schultz-chase-solesky-for-assignment.html",
+   "sid": 951626
   },
   {
    "date": "2026-12-01",
@@ -6689,6 +6694,11 @@
   951618,
   951619,
   951620,
-  951621
+  951621,
+  951623,
+  951625,
+  951626,
+  951627,
+  951628
  ]
 }
