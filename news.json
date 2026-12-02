@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "title": "Athletics designated RF Carlos Cortes for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T00:35:05Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATH"
+   ]
+  },
+  {
+   "title": "Los Angeles Dodgers designated LHP Ronan Kopp for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T00:35:05Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "LAD"
+   ]
+  },
+  {
+   "title": "Miami Marlins designated RHP Brandan Bidois for assignment.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T00:35:05Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "MIA"
+   ]
+  },
+  {
+   "title": "Athletics Designate Carlos Cortes",
+   "blurb": "The A&#8217;s annnounced that outfielder Carlos Cortes has been designated for assignment. Isiah Kiner-Falefa&#8217;s one-year, $6MM guarantee is now official, and the Athletics had to create room on their 40-man roster. More to come&#8230;.",
+   "link": "https://www.mlbtraderumors.com/2026/12/athletics-designate-carlos-cortes.html",
+   "time": "2026-12-02T00:25:57Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "ATH"
+   ]
+  },
+  {
    "title": "Marlins Designate Brandan Bidois For Assignment",
    "blurb": "The Marlins announced that right-hander Brandan Bidois has been designated for assignment. The move opens a spot on Miami&#8217;s 40-man roster for Ildemaro Vargas, whose one-year, $3MM deal with the Fish is now official. More to come&#8230;",
    "link": "https://www.mlbtraderumors.com/2026/12/marlins-designate-brandan-bidois-for-assignment.html",
@@ -40,6 +84,17 @@
     "ATL",
     "DET",
     "NYM"
+   ]
+  },
+  {
+   "title": "Marlins To Sign Ildemaro Vargas",
+   "blurb": "December 1: The Marlins have officially announced the Vargas signing. Right-hander Brandan Bidois has been designated for assignment as the corresponding move. November 30: The Marlins and veteran infielder Ildemaro Vargas are in agreement on a one-year, $3MM contract, ESPN&#8217;s Jeff Passan repor",
+   "link": "https://www.mlbtraderumors.com/2026/12/marlins-sign-ildemaro-vargas.html",
+   "time": "2026-12-02T00:05:47Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "MIA"
    ]
   },
   {
@@ -3196,62 +3251,7 @@
    "teams": [
     "COL"
    ]
-  },
-  {
-   "title": "Sources: Free agent Kevin Gausman, Tigers reach 1-year, $25M deal",
-   "blurb": "RHP Kevin Gausman and the Tigers have agreed to a one-year, $25M contract, pending a physical, sources told ESPN's Jeff Passan on Wednesday.",
-   "link": "https://www.espn.com/mlb/story/_/id/50599090/sources-free-agent-kevin-gausman-tigers-reach-deal",
-   "time": "2026-11-25T23:55:18Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "DET"
-   ]
-  },
-  {
-   "title": "Source: Marlins agree to 1-year deal with catcher Gary Sanchez",
-   "blurb": "The Miami Marlins are in agreement on a one-year, $6.5 million contract with catcher Gary Sanchez, a source told ESPN.",
-   "link": "https://www.espn.com/mlb/story/_/id/50598771/source-marlins-agree-one-year-deal-gary-sanchez",
-   "time": "2026-11-25T23:50:22Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "MIA"
-   ]
-  },
-  {
-   "title": "Cubs' Crow-Armstrong to get record $3.5M from pre-arbitration bonus pool",
-   "blurb": "Cubs center fielder Pete Crow-Armstrong will receive a record $3.5 million from Major League Baseball's pre-arbitration bonus pool.",
-   "link": "https://www.espn.com/mlb/story/_/id/50598513/cubs-crow-armstrong-record-pre-arbitration-bonus-pool",
-   "time": "2026-11-25T23:33:49Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "CHC"
-   ]
-  },
-  {
-   "title": "Tigers To Sign Kevin Gausman",
-   "blurb": "The Tigers and right-hander Kevin Gausman have agreed to a one-year, $25MM contract, reports Jeff Passan of ESPN. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-to-sign-kevin-gausman.html",
-   "time": "2026-11-25T23:30:50Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "DET"
-   ]
-  },
-  {
-   "title": "Guardians To Sign Foster Griffin",
-   "blurb": "The Guardians and left-hander Foster Griffin have agreed to a three-year, $48MM deal, reports Robert Murray of FanSided. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/guardians-to-sign-foster-griffin.html",
-   "time": "2026-11-25T23:29:14Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "CLE"
-   ]
   }
  ],
- "updated": "2026-12-02T00:14:58Z"
+ "updated": "2026-12-02T00:35:05Z"
 }

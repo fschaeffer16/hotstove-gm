@@ -4951,7 +4951,7 @@
    "sid": 951566
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign",
    "summary": "Athletics sign UT Isiah Kiner-Falefa to a one-year major league deal (Jeff Passan, ESPN, the agreement; Martin Gallegos, MLB.com, the major league deal; via MLB Trade Rumors). Salary not reported yet. He hit .242/.322/.311 (80 wRC+) in 66 games for Boston in 2026; first free agent add under new baseball ops president Taylor Smith.",
@@ -4959,7 +4959,8 @@
    "team": "ATH",
    "pos": "SS/3B/2B",
    "forty": true,
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/athletics-sign-isiah-kiner-falefa.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/athletics-sign-isiah-kiner-falefa.html",
+   "sid": 951570
   },
   {
    "sid": 951428,
@@ -5769,9 +5770,42 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "type": "dfa",
+   "name": "Carlos Cortes",
+   "team": "ATH",
+   "pos": "RF",
+   "date": "2026-12-01",
+   "summary": "Athletics designated RF Carlos Cortes for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951569,
+   "status": "official"
+  },
+  {
+   "type": "dfa",
+   "name": "Ronan Kopp",
+   "team": "LAD",
+   "pos": "LHP",
+   "date": "2026-12-01",
+   "summary": "Los Angeles Dodgers designated LHP Ronan Kopp for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951568,
+   "status": "official"
+  },
+  {
+   "type": "dfa",
+   "name": "Brandan Bidois",
+   "team": "MIA",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Miami Marlins designated RHP Brandan Bidois for assignment.",
+   "src": "MLB Stats API",
+   "sid": 951567,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T00:04:55Z",
+ "live": "2026-12-02T00:35:05Z",
  "seen_sids": [
   950119,
   950220,
@@ -6118,6 +6152,10 @@
   951562,
   951563,
   951564,
-  951566
+  951566,
+  951567,
+  951568,
+  951569,
+  951570
  ]
 }
