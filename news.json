@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Toronto Blue Jays signed free agent LHP Thomas Pannone to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T20:11:04Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "TOR"
+   ]
+  },
+  {
+   "title": "Astros, Tristan Gray Agree To Minor League Deal",
+   "blurb": "The Astros and infielder Tristan Gray agreed to a minor league contract yesterday, per the team&#8217;s transaction log at MiLB.com. The BJB Group client will presumably be in major league camp with Houston whenever the lockout lifts. Gray, 30, spent the 2026 season in the Twins organization. He bro",
+   "link": "https://www.mlbtraderumors.com/2026/12/astros-sign-tristan-gray.html",
+   "time": "2026-12-02T20:04:50Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "HOU"
+   ]
+  },
+  {
    "title": "San Francisco Giants signed free agent RHP Javy Guerra to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3227,29 +3249,7 @@
    "teams": [
     "DET"
    ]
-  },
-  {
-   "title": "Tigers Designate Beau Brieske, Tsung-Che Cheng For Assignment",
-   "blurb": "The Tigers officially announced their deals with right-hander Luis Gil and infielder Ha-Seong Kim this afternoon. To make room for those two on the 40-man roster, right-hander Beau Brieske and Tsung-Che Cheng have been designated for assignment. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-designate-beau-brieske-tsung-che-cheng-for-assignment.html",
-   "time": "2026-11-27T21:59:42Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "DET"
-   ]
-  },
-  {
-   "title": "Sources: Blue Jays, Jazz Chisholm Jr. reach agreement on 1-year deal",
-   "blurb": "The Blue Jays and second baseman Jazz Chisholm Jr. are in agreement on a one-year contract with an option for a second year that guarantees him $34.5 million, sources told ESPN's Jeff Passan on Friday.",
-   "link": "https://www.espn.com/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal",
-   "time": "2026-11-27T21:46:58Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "TOR"
-   ]
   }
  ],
- "updated": "2026-12-02T20:01:00Z"
+ "updated": "2026-12-02T20:11:04Z"
 }

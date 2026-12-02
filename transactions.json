@@ -4128,8 +4128,9 @@
    "name": "Tom Cosgrove",
    "team": "WSN",
    "pos": "LHP",
-   "status": "reported",
-   "src": "https://www.mlbtraderumors.com/2026/11/nationals-to-sign-tom-cosgrove-to-minor-league-deal.html"
+   "status": "official",
+   "src": "https://www.mlbtraderumors.com/2026/11/nationals-to-sign-tom-cosgrove-to-minor-league-deal.html",
+   "sid": 951851
   },
   {
    "date": "2026-11-26",
@@ -4494,14 +4495,15 @@
    "status": "official"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-28",
    "type": "sign_minor",
    "summary": "Blue Jays signed C Omar Martinez to a minor league deal with an invite to big league camp (Jon Heyman, NY Post, via MLBTR). He debuted with the Angels in May 2026 and was outrighted in June.",
    "name": "Omar Martinez",
    "team": "TOR",
    "pos": "C",
-   "src": "https://www.mlbtraderumors.com/2026/11/blue-jays-sign-omar-martinez-to-minors-contract.html"
+   "src": "https://www.mlbtraderumors.com/2026/11/blue-jays-sign-omar-martinez-to-minors-contract.html",
+   "sid": 951847
   },
   {
    "status": "official",
@@ -6308,12 +6310,13 @@
   {
    "date": "2026-12-01",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Albert Suarez",
    "team": "TBR",
    "pos": "RHP",
    "summary": "Rays sign RHP Albert Suarez to a minor league deal with a spring training invite (Marc Topkin, Tampa Bay Times); a prorated $1.6M salary in the majors (Andy Kostka, Baltimore Banner; via MLBTR). He's 37 and had a 3.86 ERA in 63 innings as Baltimore's out-of-options swingman in 2026.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rays-sign-albert-suarez-pitcher-orioles.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rays-sign-albert-suarez-pitcher-orioles.html",
+   "sid": 951841
   },
   {
    "date": "2026-12-01",
@@ -6744,9 +6747,20 @@
    "src": "MLB Stats API",
    "sid": 951826,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Thomas Pannone",
+   "team": "TOR",
+   "pos": "LHP",
+   "date": "2026-11-30",
+   "summary": "Toronto Blue Jays signed free agent LHP Thomas Pannone to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951849,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T20:01:00Z",
+ "live": "2026-12-02T20:11:04Z",
  "seen_sids": [
   950119,
   950220,
@@ -7188,6 +7202,10 @@
   951833,
   951835,
   951837,
-  951839
+  951839,
+  951841,
+  951847,
+  951849,
+  951851
  ]
 }
