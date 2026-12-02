@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Cincinnati Reds signed free agent C P.J. Higgins to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:40:22Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
+   "title": "Chicago Cubs signed free agent 3B Buddy Kennedy to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:40:22Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
+   "title": "Chicago Cubs signed free agent 2B Owen Miller to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T18:40:22Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
    "title": "Boston Red Sox signed free agent OF Duke Ellis to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3208,41 +3241,7 @@
    "teams": [
     "SEA"
    ]
-  },
-  {
-   "title": "Mets Re-Sign Hayden Senger To Minor League Deal",
-   "blurb": "The Mets have brought back catcher Hayden Senger via a minor league deal, according to his transactions tracker at MLB.com. It&#8217;s likely that the backstop will be invited to big league camp in spring training. Senger, 30 in April, was just non-tendered last week. He hadn&#8217;t qualified for a",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-re-sign-hayden-senger-to-minor-league-deal.html",
-   "time": "2026-11-26T21:50:37Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "NYM"
-   ]
-  },
-  {
-   "title": "Tigers Re-Sign Trey Sweeney, Jake Miller To Minor League Deals",
-   "blurb": "The Tigers have signed infielder Trey Sweeney and left-hander Jake Miller to minor league deals, according to the club&#8217;s transactions tracker at MLB.com. It&#8217;s possible that the two players will get invites to big league camp in spring training though that hasn&#8217;t been specified. Bot",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-re-sign-trey-sweeney-jake-miller-to-minor-league-deals.html",
-   "time": "2026-11-26T21:23:18Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "DET"
-   ]
-  },
-  {
-   "title": "Marlins, Blue Jays Reportedly Showed Interest In Luis Robert Jr.",
-   "blurb": "Outfielder Luis Robert Jr. appears to be off the board, having reportedly agreed to rejoin the Orioles on a new deal. He had some other suitors. According to the Fish on First Podcast, the Marlins made Robert an offer. Francys Romero of BeisbolFR reports that the Blue Jays were also involved in Robe",
-   "link": "https://www.mlbtraderumors.com/2026/11/marlins-blue-jays-reportedly-showed-interest-in-luis-robert-jr.html",
-   "time": "2026-11-26T20:45:05Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "TOR",
-    "MIA"
-   ]
   }
  ],
- "updated": "2026-12-02T18:30:18Z"
+ "updated": "2026-12-02T18:40:22Z"
 }

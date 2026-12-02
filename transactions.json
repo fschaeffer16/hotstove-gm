@@ -5813,14 +5813,15 @@
    "src": "MLB Stats API (sid 951528) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/royals-dfa-spencer-bivens-steven-zobac.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "name": "Yoán Moncada",
    "team": "CHC",
    "pos": "3B",
    "summary": "Cubs sign 3B Yoán Moncada to a minor league deal that can reach $3.2M if he makes the club and earns all incentives (Francys Romero, BeisbolFR, via MLBTR). He's 32 and hit .189/.308/.297 in 130 PA for the Angels in 2026; infield depth if Chicago trades Matt Shaw or Pedro Ramírez.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+   "sid": 951719
   },
   {
    "sid": 951537,
@@ -6101,12 +6102,13 @@
   {
    "date": "2026-12-01",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Bruce Zimmermann",
    "team": "COL",
    "pos": "SP",
    "summary": "Rockies sign LHP Bruce Zimmermann to a minor league deal, likely with a big league camp invite (Thomas Harding, MLB.com, via MLBTR). 40 career MLB games, 169 1/3 innings.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rockies-sign-bruce-zimmermann-to-minors-contract.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rockies-sign-bruce-zimmermann-to-minors-contract.html",
+   "sid": 951725
   },
   {
    "date": "2026-12-01",
@@ -6451,9 +6453,42 @@
    "src": "MLB Stats API",
    "sid": 951695,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "P.J. Higgins",
+   "team": "CIN",
+   "pos": "C",
+   "date": "2026-12-01",
+   "summary": "Cincinnati Reds signed free agent C P.J. Higgins to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951721,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Buddy Kennedy",
+   "team": "CHC",
+   "pos": "3B",
+   "date": "2026-12-01",
+   "summary": "Chicago Cubs signed free agent 3B Buddy Kennedy to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951709,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Owen Miller",
+   "team": "CHC",
+   "pos": "2B",
+   "date": "2026-12-01",
+   "summary": "Chicago Cubs signed free agent 2B Owen Miller to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951715,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T18:30:18Z",
+ "live": "2026-12-02T18:40:22Z",
  "seen_sids": [
   950119,
   950220,
@@ -6846,6 +6881,11 @@
   951697,
   951699,
   951701,
-  951705
+  951705,
+  951709,
+  951715,
+  951719,
+  951721,
+  951725
  ]
 }
