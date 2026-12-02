@@ -5822,9 +5822,19 @@
      "2028": "FREE AGENT"
     }
    }
+  },
+  {
+   "date": "2026-12-02",
+   "type": "sign_minor",
+   "summary": "Diamondbacks Sign Anthony Banda To Minor League Deal",
+   "name": "Anthony Banda",
+   "team": "ARI",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
+   "status": "reported"
   }
  ],
- "live": "2026-12-02T02:25:47Z",
+ "live": "2026-12-02T04:26:24Z",
  "seen_sids": [
   950119,
   950220,

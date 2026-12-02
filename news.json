@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "title": "Latest On Ketel Marte",
+   "blurb": "There are 35 minutes to go until the 12:01 am Eastern lockout. The deadline has spurred one major swap with Jarren Duran off to San Diego, but it has otherwise been fairly quiet on the trade front in the waning hours. Ketel Marte is the biggest name to watch, considering he reportedly informed the D",
+   "link": "https://www.mlbtraderumors.com/2026/12/latest-on-ketel-marte-2.html",
+   "time": "2026-12-02T04:25:44Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
+   "title": "GM Brian Cashman says Yankees looking at all options to fill needs",
+   "blurb": "Yankees GM Brian Cashman reiterated Tuesday night that adding a third baseman and a right-handed-hitting catcher remain priorities.",
+   "link": "https://www.espn.com/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs",
+   "time": "2026-12-02T04:25:12Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
+   "title": "Diamondbacks Sign Anthony Banda To Minor League Deal",
+   "blurb": "The Diamondbacks have signed left-hander Anthony Banda to a minors contract, The Athletic&#8217;s Fabian Ardaya reports. Banda will earn $2.25MM if he makes Arizona&#8217;s active roster, and another $500K in performance bonuses are also available for the veteran left-hander. It&#8217;s a bit of a f",
+   "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
+   "time": "2026-12-02T04:23:01Z",
+   "source": "MLB Trade Rumors",
+   "kind": "report",
+   "teams": [
+    "ARI"
+   ]
+  },
+  {
    "title": "Manfred hopeful for full season but notes players' lack of 'engagement' on cap proposal",
    "blurb": "MLB commissioner Rob Manfred expressed hope that a full season would be played in 2027 but noted that there's not been much engagement from the union on the topic of the salary cap.",
    "link": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap",
@@ -3219,40 +3250,7 @@
    "teams": [
     "TOR"
    ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent CF Kenedy Corona to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:34:41Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
-  },
-  {
-   "title": "San Diego Padres signed free agent C Nelson Quiroz to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SDP"
-   ]
-  },
-  {
-   "title": "Seattle Mariners signed free agent SS Liover Peguero to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SEA"
-   ]
   }
  ],
- "updated": "2026-12-02T04:16:20Z"
+ "updated": "2026-12-02T04:26:24Z"
 }
