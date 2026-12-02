@@ -4625,7 +4625,8 @@
    "team": "DET",
    "pos": "RHP",
    "src": "https://www.mlbtraderumors.com/2026/11/tigers-sign-gregory-santos-to-minor-league-deal.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 951735
   },
   {
    "status": "official",
@@ -5597,7 +5598,9 @@
    "name": "Dylan Ross",
    "team": "DET",
    "pos": "RHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/tigers-sign-dylan-ross-to-minor-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/tigers-sign-dylan-ross-to-minor-league-deal.html",
+   "status": "official",
+   "sid": 951733
   },
   {
    "date": "2026-11-30",
@@ -6173,12 +6176,13 @@
   {
    "date": "2026-12-01",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "name": "Davis Schneider",
    "team": "DET",
    "pos": "UT",
    "summary": "Tigers sign UT Davis Schneider to a minor league deal: $1.6M if he makes the active roster plus up to $250K in incentives (Jeff Passan, ESPN, via MLBTR). Toronto non-tendered him Nov. 20.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tigers-sign-davis-schneider-to-minors-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tigers-sign-davis-schneider-to-minors-deal.html",
+   "sid": 951737
   },
   {
    "type": "dfa",
@@ -6486,9 +6490,31 @@
    "src": "MLB Stats API",
    "sid": 951715,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Oliver Dunn",
+   "team": "CHW",
+   "pos": "3B",
+   "date": "2026-11-30",
+   "summary": "Chicago White Sox signed free agent 3B Oliver Dunn to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951729,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Julian Fernández",
+   "team": "DET",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Detroit Tigers signed free agent RHP Julian Fernández to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951731,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T18:40:22Z",
+ "live": "2026-12-02T18:50:27Z",
  "seen_sids": [
   950119,
   950220,
@@ -6886,6 +6912,11 @@
   951715,
   951719,
   951721,
-  951725
+  951725,
+  951729,
+  951731,
+  951733,
+  951735,
+  951737
  ]
 }
