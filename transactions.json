@@ -4285,7 +4285,8 @@
      "2027": 8000000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951613
   },
   {
    "status": "official",
@@ -4304,7 +4305,8 @@
      "2027": 2500000,
      "2028": "FREE AGENT"
     }
-   }
+   },
+   "sid": 951615
   },
   {
    "status": "official",
@@ -5954,7 +5956,8 @@
      "2028": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html ; ESPN https://www.espn.com/mlb/story/_/id/50659382/free-agent-nick-pivetta-signs-nationals"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html ; ESPN https://www.espn.com/mlb/story/_/id/50659382/free-agent-nick-pivetta-signs-nationals",
+   "sid": 951614
   },
   {
    "date": "2026-12-01",
@@ -6241,7 +6244,8 @@
    "team": "CHC",
    "pos": "OF",
    "summary": "Cubs designated OF Justin Dean for assignment to open a 40-man spot for Hiromi Itoh and Ryan Yarbrough, both now official (club announcement, via MLBTR). Claimed from the Giants in January; 17 big league games in 2026, mostly as a pinch-runner or defensive sub.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cubs-designate-justin-dean-for-assignment.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/cubs-designate-justin-dean-for-assignment.html",
+   "sid": 951616
   },
   {
    "date": "2026-12-01",
@@ -6671,6 +6675,10 @@
   951607,
   951608,
   951611,
-  951612
+  951612,
+  951613,
+  951614,
+  951615,
+  951616
  ]
 }
