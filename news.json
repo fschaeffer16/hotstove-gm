@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "White Sox, Chris Murphy Avoid Arbitration",
+   "blurb": "The White Sox announced today that they have avoided arbitration with left-hander Chris Murphy. The specific salary hasn&#8217;t been pinned down but James Fegan of the Chicago Sun-Times reports it will be $45K greater than whatever next year&#8217;s minimum salary turns out to be. Murphy, 29 in Jun",
+   "link": "https://www.mlbtraderumors.com/2026/12/white-sox-chris-murphy-avoid-arbitration.html",
+   "time": "2026-12-02T03:10:37Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "CHW"
+   ]
+  },
+  {
    "title": "Commissioner Rob Manfred seeks salary cap in new MLB CBA proposals",
    "blurb": "Commissioner Rob Manfred seeks salary cap in new MLB CBA proposals",
    "link": "https://www.espn.com/video/clip/_/id/50659496/commissioner-rob-manfred-seeks-salary-cap-new-mlb-cba-proposals",
@@ -3243,18 +3254,7 @@
    "teams": [
     "PHI"
    ]
-  },
-  {
-   "title": "Detroit Tigers signed free agent SS Trey Sweeney to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-26T05:24:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "DET"
-   ]
   }
  ],
- "updated": "2026-12-02T03:06:03Z"
+ "updated": "2026-12-02T03:16:07Z"
 }
