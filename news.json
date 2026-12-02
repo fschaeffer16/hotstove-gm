@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Los Angeles Dodgers signed free agent RHP Darwin Rivas to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T17:50:03Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "LAD"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent RHP Noel Belen to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-02T17:50:03Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
    "title": "Nationals To Re-Sign Ken Waldichuk On Minor League Deal",
    "blurb": "The Nationals have agreed to a minor league contract with Ken Waldichuk, reports Spencer Nusbaum of The Athletic. The left-hander was designated for assignment and elected free agency in November. Waldichuk, 29 in January, spent the 2026 season with Washington. However, he only made it into five gam",
    "link": "https://www.mlbtraderumors.com/2026/12/nationals-to-re-sign-ken-waldichuk-on-minor-league-deal.html",
@@ -3222,29 +3244,7 @@
    "teams": [
     "HOU"
    ]
-  },
-  {
-   "title": "Marlins Receiving Trade Interest In Kyle Stowers",
-   "blurb": "The Marlins finished 80-82 in 2026, and most reports suggest they&#8217;re planning to focus on the present this winter to improve their chances of contending in 2027. They have only agreed to a deal with one major league free agent so far – a one-year, $6.5MM pact with Gary Sánchez – but they have ",
-   "link": "https://www.mlbtraderumors.com/2026/11/marlins-receiving-trade-interest-in-kyle-stowers.html",
-   "time": "2026-11-26T17:02:04Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "MIA"
-   ]
-  },
-  {
-   "title": "Yankees Have Shown Interest In Alex Vesia",
-   "blurb": "The Yankees are looking for upgrades in multiple areas. Brendan Kuty and Will Sammon of The Athletic report that they have shown interest in left-hander Alex Vesia as part of their search for bullpen upgrades. They are also looking for a catcher who swings from the right side. Joel Sherman of The Ne",
-   "link": "https://www.mlbtraderumors.com/2026/11/yankees-have-shown-interest-in-alex-vesia.html",
-   "time": "2026-11-26T16:35:14Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "NYY"
-   ]
   }
  ],
- "updated": "2026-12-02T17:39:58Z"
+ "updated": "2026-12-02T17:50:03Z"
 }

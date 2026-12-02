@@ -6355,9 +6355,31 @@
    "src": "MLB Stats API",
    "sid": 951634,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Darwin Rivas",
+   "team": "LAD",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Los Angeles Dodgers signed free agent RHP Darwin Rivas to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951669,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Noel Belen",
+   "team": "CIN",
+   "pos": "RHP",
+   "date": "2026-12-01",
+   "summary": "Cincinnati Reds signed free agent RHP Noel Belen to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951666,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T06:37:11Z",
+ "live": "2026-12-02T17:50:03Z",
  "seen_sids": [
   950119,
   950220,
@@ -6734,6 +6756,8 @@
   951638,
   951639,
   951640,
-  951654
+  951654,
+  951666,
+  951669
  ]
 }
