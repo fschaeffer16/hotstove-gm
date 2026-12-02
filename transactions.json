@@ -4742,14 +4742,15 @@
    "src": "MLB.com https://www.mlb.com/news/joel-payamps-mets-minor-league-contract"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-29",
    "type": "sign_minor",
    "name": "Ian Hamilton",
    "team": "ARI",
    "pos": "RHP",
    "summary": "Diamondbacks signed RHP Ian Hamilton, presumably to a minor league deal; he'd make $2M in the majors plus incentives (Jon Heyman, NY Post, via MLBTR).",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/diamondbacks-sign-ian-hamilton-reliever.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/diamondbacks-sign-ian-hamilton-reliever.html",
+   "sid": 951675
   },
   {
    "date": "2026-11-29",
@@ -6330,7 +6331,8 @@
    "team": "ARI",
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 951672
   },
   {
    "type": "trade",
@@ -6758,6 +6760,8 @@
   951640,
   951654,
   951666,
-  951669
+  951669,
+  951672,
+  951675
  ]
 }
