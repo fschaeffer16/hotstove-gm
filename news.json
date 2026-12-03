@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "MLBTR Podcast: The Pre-Lockout Scramble",
+   "blurb": "The latest episode of the MLB Trade Rumors Podcast is now live on Spotify, Apple Podcasts, and wherever you get your podcasts! Make sure you subscribe as well! You can also use the player at this link to listen, if you don’t use Spotify or Apple for podcasts. This week, host Darragh McDonald is join",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-podcast-the-pre-lockout-scramble.html",
+   "time": "2026-12-03T16:42:35Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Giants Sign Carlos Estévez, Nick Mears, Six Others To Minor League Deals",
    "blurb": "The Giants agreed to minor league deals with a host of veterans, most notably including relievers Carlos Estévez and Nick Mears. Also joining the Giants on minor league pacts are left-hander Anthony Gose, righties Rowan Wick and Javy Guerra, infielders Leo Jiménez and Chad Stevens, and catcher Jason",
    "link": "https://www.mlbtraderumors.com/2026/12/giants-sign-carlos-estevez-nick-mears-several-others-minor-league-deals.html",
@@ -3223,18 +3232,7 @@
     "TOR",
     "NYY"
    ]
-  },
-  {
-   "title": "Braves bring back Tyler Mahle with 2-year, $40M deal after strong 9-game audition",
-   "blurb": "The Braves bolstered their rotation on Saturday by signing free-agent right-hander Tyler Mahle to a two-year, $40 million contract.",
-   "link": "https://www.espn.com/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal",
-   "time": "2026-11-28T18:03:03Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "ATL"
-   ]
   }
  ],
- "updated": "2026-12-03T16:05:23Z"
+ "updated": "2026-12-03T16:45:30Z"
 }
