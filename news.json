@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Yankees, Greg Jones Agree To Minor League Deal",
+   "blurb": "The Yankees have added veteran outfielder Greg Jones on a minor league deal, per his MLB.com transaction tracker. Jones split the past year between the Brewers and Cubs. He elected minor league free agency at the end of the campaign. Jones has had brief big-league stints in each of the past three se",
+   "link": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
+   "time": "2026-12-03T01:21:19Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "NYY"
+   ]
+  },
+  {
    "title": "Athletics Sign George Valera To Minor League Deal",
    "blurb": "The Athletics have signed outfielder George Valera to a minor league deal, according to his transactions tracker at MLB.com. The Republik Sports client has been assigned to Triple-A Las Vegas but would presumably be invited to big league camp in spring training. Valera, now 26, was once a notable pr",
    "link": "https://www.mlbtraderumors.com/2026/12/athletics-sign-george-valera-to-minor-league-deal.html",
@@ -3232,18 +3243,7 @@
    "teams": [
     "TOR"
    ]
-  },
-  {
-   "title": "Source: Cubs agree to terms with Japanese pitcher Hiromi Itoh",
-   "blurb": "The Cubs continued a busy month by agreeing to terms with Japanese right-hander Hiromi Itoh on Friday night, a source told ESPN on Friday, confirming a report by FanSided.",
-   "link": "https://www.espn.com/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh",
-   "time": "2026-11-28T03:43:29Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "CHC"
-   ]
   }
  ],
- "updated": "2026-12-02T23:52:21Z"
+ "updated": "2026-12-03T01:22:35Z"
 }
