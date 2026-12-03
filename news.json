@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "What is the longest lockout in MLB history?",
+   "blurb": "MLB has had a long history with work stoppages, spanning from a few days to hundreds.",
+   "link": "https://www.espn.com/mlb/story/_/id/50665834/longest-lockout-mlb-history",
+   "time": "2026-12-03T14:19:04Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "What the MLB lockout means for the free agents left on the market",
    "blurb": "Didn't sign by Dec. 1? Here's what could be in store whenever baseball returns.",
    "link": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market",
@@ -3227,18 +3236,7 @@
    "teams": [
     "DET"
    ]
-  },
-  {
-   "title": "Cardinals Open To Trading Victor Scott II, Looking For Short-Term Pitching Adds",
-   "blurb": "Victor Scott II could be an odd man out of the St. Louis outfield, as The Athletic&#8217;s Ken Rosenthal, Katie Woo, and Will Sammon write that the Cardinals are &#8220;listening on&#8221; clubs interested in acquiring the former Gold Glove finalist. The depth of trade interest in Scott isn&#8217;t ",
-   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-open-to-trading-victor-scott-ii-looking-for-short-term-pitching-adds.html",
-   "time": "2026-11-28T15:17:48Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "STL"
-   ]
   }
  ],
- "updated": "2026-12-03T12:34:41Z"
+ "updated": "2026-12-03T14:24:56Z"
 }
