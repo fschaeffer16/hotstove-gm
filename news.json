@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Winners, losers & takeaways from MLB's free agent frenzy",
+   "blurb": "Who had the best -- and worst -- start to free agency before baseball shut down? Here's what stood out.",
+   "link": "https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy",
+   "time": "2026-12-04T12:05:38Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Sources: MLBPA to start stipend payments amid lockout",
    "blurb": "The MLBPA will pay players $225,000 if they opt in to its stipend program and told them there are funds to last through the end of the '28 season, sources said.",
    "link": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
@@ -3210,18 +3219,7 @@
    "teams": [
     "NYM"
    ]
-  },
-  {
-   "title": "Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-28T22:57:15Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CIN"
-   ]
   }
  ],
- "updated": "2026-12-04T07:18:52Z"
+ "updated": "2026-12-04T12:09:45Z"
 }
