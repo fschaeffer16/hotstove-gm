@@ -2996,26 +2996,26 @@
   {
    "date": "2026-11-23",
    "type": "extend",
-   "summary": "Mets extend CF A.J. Ewing: 8 yrs, $95M (2027-34), buying out his arbitration years and his first two years of free agency",
+   "summary": "Mets extend CF A.J. Ewing: 8 yrs, $95M (2027-34), $25M club option for 2035; $10M deferred to 2041-50 (AP)",
    "name": "A.J. Ewing",
    "team": "NYM",
    "pos": "CF",
    "contract": {
-    "aav": 11875000,
-    "desc": "8 yr, $95M extension (2027-34); year-by-year salaries not reported, shown evenly",
+    "aav": 11286714,
+    "desc": "8 yr, $95M extension (2027-34): $2M signing bonus, salaries $2M (2027), $4M (2028), $7M (2029), $10M (2030), $13M (2031), $15M (2032), $19M (2033), $22M (2034), plus a $25M 2035 club option with a $1M buyout (the option doesn't count unless exercised). $2M of each salary in 2029-33 ($10M) is deferred without interest and paid $1M every July 1 from 2041 to 2050; at present value (4.5%) that is worth about $5.3M, so the CBT AAV is $11.29M. Award escalators (MVP finishes, Silver Sluggers, All-Star selections in 2027-34) can raise later salaries. The 2027 figure includes the signing bonus and the 2034 figure the buyout.",
     "yrs": {
-     "2027": 11875000,
-     "2028": 11875000,
-     "2029": 11875000,
-     "2030": 11875000,
-     "2031": 11875000,
-     "2032": 11875000,
-     "2033": 11875000,
-     "2034": 11875000,
+     "2027": 4000000,
+     "2028": 4000000,
+     "2029": 7000000,
+     "2030": 10000000,
+     "2031": 13000000,
+     "2032": 15000000,
+     "2033": 19000000,
+     "2034": 23000000,
      "2035": "FREE AGENT"
     }
    },
-   "src": "owner note (11/23/2026)",
+   "src": "owner note (11/23/2026); Associated Press (contract terms), via ESPN https://www.espn.com/mlb/story/_/id/50678462/carson-benge-aj-ewing-get-mets-deferred-money-2050",
    "owner": true
   },
   {
@@ -4509,26 +4509,26 @@
    "status": "official",
    "date": "2026-11-28",
    "type": "extend",
-   "summary": "Mets extend RF Carson Benge: 8 yrs, $130M (2027-34) with a $26M club option for 2035 and no opt-outs (Jon Heyman, NY Post; confirmed by Jeff Passan, ESPN, and Anthony DiComo, MLB.com). About $10M is deferred (Heyman); payout years not reported. The Mets officially announced it Dec. 1 (MLBTR).",
+   "summary": "Mets extend RF Carson Benge: 8 yrs, $130M (2027-34), $26M club option for 2035; $10M deferred to 2041-50 (AP)",
    "name": "Carson Benge",
    "team": "NYM",
    "pos": "RF",
    "contract": {
-    "aav": 16250000,
-    "desc": "8 yr, $130M extension (2027-34) plus a $26M 2035 club option (buyout not reported; the option doesn't count toward the CBT unless exercised). Year-by-year salaries not reported, shown evenly. About $10M deferred, payout terms not reported, so the CBT AAV is shown at face value until the present value is known.",
+    "aav": 15661714,
+    "desc": "8 yr, $130M extension (2027-34): $2.5M signing bonus, salaries $2M (2027), $6M (2028), $12M (2029), $16M (2030), $20M (2031), $22M (2032), $24M (2033), $24.5M (2034), plus a $26M 2035 club option with a $1M buyout (the option doesn't count unless exercised). $2M of each salary in 2029-33 ($10M) is deferred without interest and paid $1M every July 1 from 2041 to 2050; at present value (4.5%) that is worth about $5.3M, so the CBT AAV is $15.66M. Salaries for 2032-35 can rise on award finishes in 2027-31 ($750K for a top-five MVP finish, among others). The 2027 figure includes the signing bonus and the 2034 figure the buyout.",
     "yrs": {
-     "2027": 16250000,
-     "2028": 16250000,
-     "2029": 16250000,
-     "2030": 16250000,
-     "2031": 16250000,
-     "2032": 16250000,
-     "2033": 16250000,
-     "2034": 16250000,
+     "2027": 4500000,
+     "2028": 6000000,
+     "2029": 12000000,
+     "2030": 16000000,
+     "2031": 20000000,
+     "2032": 22000000,
+     "2033": 24000000,
+     "2034": 25500000,
      "2035": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-carson-benge-agree-to-extension.html; https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-carson-benge-agree-to-extension.html; https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html; Associated Press (contract terms), via ESPN https://www.espn.com/mlb/story/_/id/50678462/carson-benge-aj-ewing-get-mets-deferred-money-2050"
   },
   {
    "status": "official",
