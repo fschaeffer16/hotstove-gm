@@ -3002,7 +3002,7 @@
    "pos": "CF",
    "contract": {
     "aav": 11300000,
-    "desc": "8 yr, $95M extension (2027-34): $2M signing bonus (in 2027 here); salaries $2M (2027), $4M, $7M, $10M, $13M, $15M, $19M, $22M (2034); $25M club option for 2035 with a $1M buyout (the buyout is in the $95M guarantee; the option counts only if exercised). $2M of each 2029-33 salary ($10M) is deferred without interest and paid $1M on or before each July 1, 2041-50 (AP, via ESPN, 12/3). CBT AAV is an estimate of about $11.3M: the deferred money discounted to present value (about $4.6M less than face), over 8 years, the same way as Benge's; MLB's official figure hasn't been reported. Award escalators (MVP finishes, Silver Sluggers, All-Star selections) count only when earned.",
+    "desc": "8 yr, $95M extension (2027-34): $2M signing bonus (in 2027 here); salaries $2M (2027), $4M, $7M, $10M, $13M, $15M, $19M, $22M (2034); $25M club option for 2035 with a $1M buyout (the buyout is in the $95M guarantee; the option counts only if exercised). $2M of each 2029-33 salary ($10M) is deferred without interest and paid $1M on or before each July 1, 2041-50 (AP, via ESPN, 12/3). CBT AAV is an estimate of about $11.3M: the deferred money discounted to present value (about $4.6M less than face), over 8 years, the same way as Benge's; MLB's official figure hasn't been reported. Escalators: for 2027-31 results, salaries in each year from 2032 to 2035 rise $750K for a top-five MVP finish, $250K for sixth through 10th, $150K for a Silver Slugger and $125K for an All-Star selection; for 2032-34 results, the next season's salary rises $750K (top-five MVP) or $250K (sixth through 10th). They count only when earned (AP, 12/3).",
     "yrs": {
      "2027": 4000000,
      "2028": 4000000,
@@ -4515,7 +4515,7 @@
    "pos": "RF",
    "contract": {
     "aav": 15675000,
-    "desc": "8 yr, $130M extension (2027-34): $2.5M signing bonus (in 2027 here); salaries $2M (2027), $6M, $12M, $16M, $20M, $22M, $24M, $24.5M (2034); $26M club option for 2035 with a $1M buyout (the buyout is in the $130M guarantee; the option counts only if exercised). $2M of each 2029-33 salary ($10M) is deferred without interest and paid $1M on or before each July 1, 2041-50 (AP, via ESPN, 12/3). CBT AAV is an estimate of about $15.68M: the deferred money discounted to present value at an assumed ~4.4% rate (about $4.6M less than face), over 8 years; MLB's official figure hasn't been reported. Escalators (2027-31 MVP, Silver Slugger, All-Star results raise 2032-35 salaries) count only when earned (Heyman, NY Post, via MLBTR, 12/2; AP, 12/3).",
+    "desc": "8 yr, $130M extension (2027-34): $2.5M signing bonus (in 2027 here); salaries $2M (2027), $6M, $12M, $16M, $20M, $22M, $24M, $24.5M (2034); $26M club option for 2035 with a $1M buyout (the buyout is in the $130M guarantee; the option counts only if exercised). $2M of each 2029-33 salary ($10M) is deferred without interest and paid $1M on or before each July 1, 2041-50 (AP, via ESPN, 12/3). CBT AAV is an estimate of about $15.68M: the deferred money discounted to present value at an assumed ~4.4% rate (about $4.6M less than face), over 8 years; MLB's official figure hasn't been reported. Escalators (2027-31 MVP, Silver Slugger, All-Star results raise 2032-35 salaries) count only when earned (Heyman, NY Post, via MLBTR, 12/2; AP, 12/3). Escalators: for 2027-31 results, salaries in each year from 2032 to 2035 rise $750K for a top-five MVP finish, $250K for sixth through 10th, $150K for a Silver Slugger and $125K for an All-Star selection; for 2032-34 results, the next season's salary rises $750K (top-five MVP) or $250K (sixth through 10th). They count only when earned (AP, 12/3).",
     "yrs": {
      "2027": 4500000,
      "2028": 6000000,
@@ -5595,7 +5595,7 @@
    "forty": true,
    "contract": {
     "aav": 3500000,
-    "desc": "2 yr, $7M (2027-28): $500K signing bonus (in 2027 here), $3.5M salary in 2027 and $3M in 2028, plus up to $500K a year in start-based bonuses that also escalate the 2028 salary (count only when earned) (AP, via ESPN, 12/3). CBT AAV $3.5M.",
+    "desc": "2 yr, $7M (2027-28): $500K signing bonus (in 2027 here), $3.5M salary in 2027 and $3M in 2028. Up to $500K a year in bonuses for games started ($100K each for 10, 12, 16, 18 and 20); each one earned also raises his 2028 salary by the same amount. Bonuses count only when earned (AP, 12/3).",
     "yrs": {
      "2027": 4000000,
      "2028": 3000000,
