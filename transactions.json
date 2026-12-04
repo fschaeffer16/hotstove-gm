@@ -6844,9 +6844,31 @@
    "src": "MLB Stats API",
    "sid": 951984,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jose Salas",
+   "team": "CLE",
+   "pos": "2B",
+   "date": "2026-12-01",
+   "summary": "Cleveland Guardians signed free agent 2B Jose Salas to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951986,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Brady Cerkownyk",
+   "team": "WSN",
+   "pos": "C",
+   "date": "2026-12-01",
+   "summary": "Washington Nationals signed free agent C Brady Cerkownyk to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951988,
+   "status": "official"
   }
  ],
- "live": "2026-12-04T17:20:46Z",
+ "live": "2026-12-04T17:30:51Z",
  "seen_sids": [
   950119,
   950220,
@@ -7299,6 +7321,8 @@
   951978,
   951980,
   951982,
-  951984
+  951984,
+  951986,
+  951988
  ]
 }

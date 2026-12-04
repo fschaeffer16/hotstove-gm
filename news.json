@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "title": "Cleveland Guardians signed free agent 2B Jose Salas to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-04T17:30:51Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CLE"
+   ]
+  },
+  {
+   "title": "Washington Nationals signed free agent C Brady Cerkownyk to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-04T17:30:51Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "WSN"
+   ]
+  },
+  {
+   "title": "Are You A Current Or Former MLB Player?",
+   "blurb": "During the last lockout five years ago, we connected with former Royals infielder and MLBTR fan Christian Colón to hold a live chat with our readers. Since then, roughly 40 players and executives have participated in these chats. We&#8217;ve had current players, free agents, retired players, All-Sta",
+   "link": "https://www.mlbtraderumors.com/2026/12/are-you-a-current-or-former-mlb-player-2.html",
+   "time": "2026-12-04T17:21:41Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Baltimore Orioles signed free agent LHP Angel Perdomo to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3186,38 +3217,7 @@
    "teams": [
     "SFG"
    ]
-  },
-  {
-   "title": "Twins To Sign Edmundo Sosa",
-   "blurb": "The Twins are adding veteran utilityman Edmundo Sosa on a two-year deal, per Jeff Passan of ESPN. The contract is worth $17.5MM. Sosa can earn another $3.5MM in incentives. He can also opt out after the first season. More to come&#8230;",
-   "link": "https://www.mlbtraderumors.com/2026/11/twins-to-sign-edmundo-sosa.html",
-   "time": "2026-11-29T04:25:37Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "MIN"
-   ]
-  },
-  {
-   "title": "The Latest On Seiya Suzuki’s Market",
-   "blurb": "Free agent outfielder Seiya Suzuki remains one of the top hitters available. Several teams have been linked to the former Cub, but a leader may be emerging. Ben Nicholson-Smith of Sportsnet reports that the Padres &#8220;appeared to be frontrunners&#8221; on Friday. San Diego has been connected to s",
-   "link": "https://www.mlbtraderumors.com/2026/11/the-latest-on-seiya-suzukis-market.html",
-   "time": "2026-11-29T03:36:10Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Mets To Sign Leody Taveras To Minor League Deal",
-   "blurb": "Veteran outfielder Leody Taveras is joining the Mets on a minor league deal, as first reported by Mike Rodriguez of Rompiendo Sports. The pact includes an invitation to MLB Spring Training. Taveras spent the 2026 campaign as a near-regular with the Orioles. He played all three outfield spots and als",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html",
-   "time": "2026-11-29T02:34:05Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "NYM"
-   ]
   }
  ],
- "updated": "2026-12-04T17:20:46Z"
+ "updated": "2026-12-04T17:30:51Z"
 }
