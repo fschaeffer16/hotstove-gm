@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Baltimore Orioles signed free agent LHP Angel Perdomo to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-04T17:20:46Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "BAL"
+   ]
+  },
+  {
+   "title": "Boston Red Sox signed free agent RHP Nash Walters to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-04T17:20:46Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "BOS"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-04T17:20:46Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
    "title": "Yankees Add Joe Espada To Player Development Department",
    "blurb": "The Yankees have hired former Astros skipper Joe Espada as their new senior director of player development, reports Joel Sherman of the New York Post. It&#8217;ll be his second stint in the organization. Espada was also the Yankees&#8217; infield and third base coach from 2015-17 before being hired ",
    "link": "https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html",
@@ -3184,40 +3217,7 @@
    "teams": [
     "NYM"
    ]
-  },
-  {
-   "title": "Cleveland Guardians designated DH José Tena for assignment.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-28T23:47:28Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CLE"
-   ]
-  },
-  {
-   "title": "Guardians Designate José Tena For Assignment",
-   "blurb": "The Guardians announced that they have designated infielder José Tena for assignment. That&#8217;s the corresponding move to open a 40-man spot for left-hander Foster Griffin, whose signing is now official. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/guardians-designate-jose-tena-for-assignment.html",
-   "time": "2026-11-28T23:34:48Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "CLE"
-   ]
-  },
-  {
-   "title": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal",
-   "blurb": "The Mets and OF Carson Benge are in agreement on an eight-year, $130 million extension, the largest deal the club has ever given to a pre-arbitration player.",
-   "link": "https://www.espn.com/mlb/story/_/id/50626450/sources-mets-extend-carson-benge-8-year-130m-deal",
-   "time": "2026-11-28T23:32:59Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "NYM"
-   ]
   }
  ],
- "updated": "2026-12-04T16:30:37Z"
+ "updated": "2026-12-04T17:20:46Z"
 }

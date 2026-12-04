@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -6811,9 +6811,42 @@
    "summary": "Padres sign RHP Sauryn Lao to a minor league deal, per his MLB.com transaction tracker (first reported by Edwin Hernández Jr.; via MLBTR). He's 27, threw 11 big league innings for Seattle and Washington in 2025 (4.91 ERA), then pitched for NPB's Nippon-Ham in 2026; non-roster depth with options left if added.",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
    "status": "reported"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Angel Perdomo",
+   "team": "BAL",
+   "pos": "LHP",
+   "date": "2026-12-02",
+   "summary": "Baltimore Orioles signed free agent LHP Angel Perdomo to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951980,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Nash Walters",
+   "team": "BOS",
+   "pos": "RHP",
+   "date": "2026-12-03",
+   "summary": "Boston Red Sox signed free agent RHP Nash Walters to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951982,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Orlando Arcia",
+   "team": "CIN",
+   "pos": "SS",
+   "date": "2026-12-03",
+   "summary": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951984,
+   "status": "official"
   }
  ],
- "live": "2026-12-02T20:21:09Z",
+ "live": "2026-12-04T17:20:46Z",
  "seen_sids": [
   950119,
   950220,
@@ -7262,6 +7295,10 @@
   951851,
   951855,
   951857,
-  951858
+  951858,
+  951978,
+  951980,
+  951982,
+  951984
  ]
 }
