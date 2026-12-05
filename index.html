@@ -3756,7 +3756,7 @@ function sePickSP(code,R,day,po){const rot=R.rot;if(!rot.length)return R.pen.len
   const i=SE.ri[code]||0;for(let n=0;n<rot.length;n++){const id=rot[(i+n)%rot.length];if(rested(id)){SE.ri[code]=(i+n+1)%rot.length;return id}}
   return rot.slice().sort((a,b)=>last(a)-last(b))[0]}
 function seMkPit(id,sp){const pj=P[id].proj,cap=SE.cap&&SE.cap[id];
-  const lim=!sp?30:Math.min(cap?78:102,Math.max(60,pj&&pj.gs>=5?Math.round(pj.ip/pj.gs*15.8):pj&&pj.gs>=1?78:62));
+  const lim=!sp?30:Math.min(cap?85:102,Math.max(60,pj&&pj.gs>=5?Math.round(pj.ip/pj.gs*15.8):pj&&pj.gs>=1?78:62));
   return {id,r:pRate(id),dv:seDevF(id),hand:P[id].hand||'R',sp,lim,pc:0,bf:0,o:0,h:0,r_:0,er:0,bb:0,k:0,hr:0,ri:0,go:0,fo:0,lead:null,dec:''}}
 /* one plate appearance: 0 walk, 1 strikeout, 2 home run, 3 single, 4 double, 5 triple, 6 out in play */
 /* league line in each of the four matchups (pitcher hand x batter side), from every big-league pitcher's projected splits weighted by innings */
@@ -3895,11 +3895,18 @@ function seInjAlert(){const all=seNewInj();if(!all.length)return false;const big
 function seNews(code,k,txt,day){SE.news.push({d:day??SE.day,t:code,k,x:txt});if(SE.news.length>260)SE.news.splice(0,SE.news.length-260)}
 /* ---- save / load ---- */
 function seSave(){try{localStorage.setItem(SEKEY(),JSON.stringify(SE))}catch(e){toast('This device is out of room for the season save. Finish or end another club\'s season to free space.')}}
-function seLoad(){SE=null;SX={box:{}};try{const s=JSON.parse(localStorage.getItem(SEKEY())||'null');if(s&&s.v===1&&s.team===ME)SE=s}catch(e){}try{seScrub(!!MX)}catch(e){}}
+function seLoad(){SE=null;SX={box:{}};try{const s=JSON.parse(localStorage.getItem(SEKEY())||'null');if(s&&s.v===1&&s.team===ME)SE=s}catch(e){}try{seScrub(!!MX)}catch(e){}try{if(seUncap())seSave()}catch(e){}}
 /* A season in progress can name a player who is no longer in the data (owner, 12/5: the Season card stopped opening, "undefined is not an object
    (evaluating 'P[id].team')": the list of added minor leaguers had been rebuilt and one of them was on a club's injured list in his save). His
    injury and farm line are dropped; his big-league stat line stays under the name "Former player" so team totals still add up. Added minor
    leaguers ("mx" ids) arrive a moment after the page opens, so they are only judged missing once that file is in (all = true). */
+/* No pitcher is shut down at an innings limit (owner, 12/5: "You can't shut guys down on random innings limits after TJS. Especially when it's their
+   second year back. You shut down Christian Scott and Jared Jones after they both pitched all of 2026 and had surgery in 2025"). The limits in
+   season.json (110-120 innings for anyone with elbow surgery on his record, bone-spur and loose-body clean-ups included) are no longer read as
+   limits. All that is left: a starter who is coming back DURING 2027 from elbow surgery (he is on the Opening Day report, misses time, and was operated on in September 2025 or later) is held
+   to about 85 pitches a start; a man who was back and pitching in 2026 has nothing on him. seUncap puts back anyone an older build shut down. */
+function seCaps(){const o={};if(!SN||!SN.inj)return o;for(const id in SN.inj){const od=SN.od&&SN.od[id];const m=od&&/(\d+)\/(\d+)\/(\d\d)\)/.exec(od.what||''),recent=m&&(+m[3]*100+ +m[1])>=2509;/* operated on since Sept. 2025: this is his first year back */if(SN.inj[id].cap&&od&&od.ret>0&&recent&&/tommy john|internal brace|ucl/i.test(od.what||''))o[id]=1}return o}
+function seUncap(){if(!SE)return 0;let n=0;SE.cap=seCaps();for(const id of Object.keys(SE.il||{})){const x=SE.il[id];if(x&&/^shut down \(innings limit/.test(x.what||'')){delete SE.il[id];n++;if(P[id])try{seNews(x.t||owner(id),'ret',`${P[id].n} is cleared to pitch again: no innings limit`)}catch(e){}}}return n}
 function seScrub(all){if(!SE||!P)return 0;const miss=id=>!P[id]&&(all||!/^mx/.test(id));let n=0;
   for(const k of ['il','mn','mlv','mlock'])for(const id of Object.keys(SE[k]||{}))if(miss(id)){delete SE[k][id];n++}
   for(const k of ['bs','ps','pbs','pps'])for(const id of Object.keys(SE[k]||{}))if(miss(id)){P[id]={n:'Former player',pos:k==='ps'||k==='pps'?'RP':'?',team:'DUP',p:k==='ps'||k==='pps',age:0,gone:1};n++}
@@ -4005,7 +4012,7 @@ function seOpenIL(){const tj=s=>{const m=/TJ\s+(\d+)\/(\d+)\/(\d+)/.exec(s);if(!
     const pj=p.proj;let ret;const sh=pj?(pj.t==='p'?(isSPp(id)?pj.ip/165:pj.ip/58):pj.pa/450):.5,byPT=sh>=.8?0:sh<.03?999:Math.min(165,Math.round((1-sh)*SE_DAYS*.85));
     if(/questionable/i.test(nt))ret=/TJ/.test(nt)?26:12;else if(nt&&tj(nt)!=null)ret=Math.max(tj(nt),p.lvl==='IL'?byPT:0);else ret=byPT;
     if(ret>SE.d0)SE.il[id]={ret,what:nt?nt.replace(/,? ?questionable for OD/i,'').trim()||'recovering':'recovering (on the IL since 2026)',t:p.team,d0:SE.d0,od:1}}
-  SE.cap={};for(const id in SN.inj)if(SN.inj[id].cap)SE.cap[id]=SN.inj[id].cap}
+  SE.cap=seCaps()}
 /* ---- start ---- */
 function seStart(len){const d0=len===120?47:len===81?90:0;
   SE={v:1,team:ME,phase:'reg',d0,day:d0,end:SN.days.length,len,rs_:(Date.now()^hashN(ME)*7919)|0,w:{},l:{},rs:{},ra:{},l10:{},ha:{},x1:{},xi:{},bs:{},ps:{},il:{},pu:{},ri:{},sc:{},box:{},news:[],s0:JSON.stringify(S)};
@@ -4025,7 +4032,7 @@ function seSimDay(){const d=SE.day,T=SN.teams,sc=[],boxes=[];
     sc.push([g[0],g[1],bx.R[1],bx.R[0]]);boxes.push(bx);if(h===ME||a===ME)SE.box[SE.box[d]?d+'b':d]=bx}
   SE.sc[d]=sc;SX.box[d]=boxes;delete SX.box[d-12];SX.last=d;SE.day++;
   for(const id in SE.il){const x=SE.il[id];if(!P[id])continue;if(x.ret===SE.day){seNews(owner(id),'ret',owner(id)===ME&&S.status[id]==='IL60'?`${P[id].n} is healthy: activate him from the 60-day IL (his card) to use him; he needs a 40-man spot`:`${P[id].n} is back from the IL`);delete SE.il[id]}}
-  for(const id in SE.cap)if(!SE.il[id]&&SE.ps[id]&&SE.ps[id][2]/3>=SE.cap[id]){SE.il[id]={ret:999,what:'shut down (innings limit after surgery)',t:owner(id),d0:d};seNews(owner(id),'inj',`${P[id].n} shut down for the year at his innings limit`)}
+  /* no innings-limit shutdowns (owner, 12/5): see seCaps */
   if((SE.day-SE.d0)%7===0)for(const c in SE.ai)seManage(c);
   try{seMnCatch()}catch(e){}
   if(SE.day>=SE.end)seEndReg()}
@@ -4366,7 +4373,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261205180709';
+const BUILD='20261205231950';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
@@ -4759,6 +4766,7 @@ fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status
   try{const r=await fetch('defense.json',{cache:'no-cache'});if(r.ok){DEF=await r.json();_vw={}}}catch(e){DEF=null}
   try{const r=await fetch('draft.json',{cache:'no-cache'});if(r.ok)drInit(await r.json())}catch(e){DR=null}
   try{const r=await fetch('season.json',{cache:'no-cache'});if(r.ok)SN=await r.json()}catch(e){SN=null}
+  try{if(seUncap())seSave()}catch(e){}
   const imported=await importFromHash();
   let last='NYM';try{last=localStorage.getItem('gm-last-team')||'NYM'}catch(e){}
   const codes=Object.keys(d.teams).sort((a,b)=>d.teams[a].name.localeCompare(d.teams[b].name));
