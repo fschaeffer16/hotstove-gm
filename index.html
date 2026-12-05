@@ -3854,26 +3854,37 @@ function seHurt(id,day,code){const p=P[id],T=p.p?INJP:INJH,h=SN.inj[id],w=T.map(
   const t=T[i],d=t[1]>=999?999:Math.max(p.p?15:10,Math.round(t[1]+seRnd()*(t[2]-t[1])));
   SE.il[id]={ret:d>=999?999:day+1+d,what:t[0],t:code,d0:day};
   seNews(code,'inj',`${p.n} to the IL: ${t[0]}${d>=999?', out for the season':', about '+(d>=42?Math.round(d/7)+' weeks':d+' days')}`,day);return [id,t[0],d]}
+/* Injury rates were cut by about 45% on 12/5 (owner: "still too many injuries"): about 9 IL stints a club a season, down from 16-17. */
 function seInjRoll(T,day){const out=[];for(const s of T){
-    for(const x of s.lu)if(seRnd()<.0037*seRisk(x.id))out.push(seHurt(x.id,day,s.code));
-    for(const p of s.pit)if(seRnd()<(p.sp?.03:.011)*seRisk(p.id))out.push(seHurt(p.id,day,s.code))}
+    for(const x of s.lu)if(seRnd()<.0021*seRisk(x.id))out.push(seHurt(x.id,day,s.code));
+    for(const p of s.pit)if(seRnd()<(p.sp?.016:.006)*seRisk(p.id))out.push(seHurt(p.id,day,s.code))}
   return out}
 /* Injury alert (owner, 11/27: "in season mode you need a pop up alert if someone gets injured"). Every new IL stint for one of the user's players is
    shown in a pop-up when the sim hands control back, with how long he is out, when he is due back, and a one-tap move to the 60-day IL when he
    will miss long enough for it to make sense. By default the sim also stops on the day it happens (SE.stopInj; the user can switch that off in the
    alert), so a "sim a month" does not run three weeks with a hole in the lineup. */
 function seNewInj(){if(!SE||!SE.il||window.NO_INJ_ALERT)return [];/* NO_INJ_ALERT: set by the automated tests, which click through a season without reading alerts */return Object.keys(SE.il).filter(id=>{const x=SE.il[id];return x&&x.t===ME&&!x.seen&&x.d0!=null&&x.d0>=SE.d0&&P[id]&&owner(id)===ME})}
-function seInjAlert(){const ids=seNewInj();if(!ids.length)return false;
+/* Which injuries stop the sim and open the pop-up (owner, 12/5: "Gotta stop interrupting the season mode for every injury"): SE.injMode =
+   'long' (default: only a player who will miss about six weeks or more, 45+ days), 'all' (every IL stint, the old behaviour) or 'none'.
+   Anything else is a short notice at the bottom of the screen and a line in the news; the next man on the depth chart fills in either way. */
+const INJ_MODES=[['long','Only injuries of 6+ weeks'],['all','Every injury'],['none','Never']];
+function seInjMode(){return SE&&INJ_MODES.some(m=>m[0]===SE.injMode)?SE.injMode:'long'}
+function seInjBig(){const m=seInjMode();if(m==='none')return [];return seNewInj().filter(id=>{const x=SE.il[id];return m==='all'||x.ret>=999||x.ret-(x.d0??SE.day)>=45})}
+function seInjAlert(){const all=seNewInj();if(!all.length)return false;const big=seInjBig();
+  if(!big.length){/* nothing long: no pop-up, one short notice */
+    const t=all.map(id=>{const x=SE.il[id],d=x.ret-SE.day;return `${P[id].n} (${x.what}, ${d>=42?Math.round(d/7)+' weeks':Math.max(1,d)+' days'})`});
+    for(const id of all)SE.il[id].seen=1;seSave();toast('To the IL: '+t.slice(0,3).join('; ')+(t.length>3?` and ${t.length-3} more`:''));return false}
+  const ids=big.concat(all.filter(id=>!big.includes(id)));
   const row=id=>{const x=SE.il[id],p=P[id],days=x.ret>=999?999:x.ret-SE.day,s=p.p?SE.ps[id]:SE.bs[id],line=!s?'':p.p?`${s[2]?(s[5]*27/s[2]).toFixed(2):'-'} ERA in ${ipf(s[2])} innings`:`${f3(s[3]/(s[2]||1))}, ${s[6]} HR in ${s[1]} PA`,long=x.ret>=999||x.ret-(x.d0??SE.day)>=45;
     return `<div class="card" style="margin:8px 0;padding:10px 12px"><div><b><span class="nmb" data-open="${id}" style="cursor:pointer">${esc(p.n)}</span></b> <span class="hint">${esc(p.pos||'')}${line?' · '+line:''}</span></div>
       <div style="margin:4px 0"><span class="tag inj">IL</span> ${esc(x.what)} · ${x.ret>=999?'<b>out for the season</b>':`out about <b>${days>=42?Math.round(days/7)+' weeks':days+' days'}</b>, back around ${seDate(x.ret)}`}</div>
       ${canIL60(id)&&long?`<div class="dact" style="margin-top:6px"><button class="btn sm" type="button" data-act="se-il60" data-id="${id}">Move to 60-day IL (opens a 40-man spot)</button></div>`:canIL60(id)&&days>=20?'<p class="hint" style="margin:2px 0 0">The 60-day IL would open a 40-man spot, but he would have to stay out 60 days. You can do it from his card.</p>':''}</div>`};
   $('#modal').innerHTML=`<h2>${ids.length===1?'Injury':'Injuries'}: ${esc(MEN())}</h2><p class="hint" style="margin:4px 0 0">${seDate(SE.day)}. Until you change your roster, the next man on your depth chart fills in.</p>
     ${ids.map(row).join('')}
-    <label class="hint" style="display:flex;gap:8px;align-items:center;margin:10px 0 0"><input type="checkbox" id="seStopInj"${SE.stopInj===0?'':' checked'}> Stop the sim on the day one of my players is hurt</label>
+    <label class="hint" style="display:flex;gap:8px;align-items:center;margin:10px 0 0;flex-wrap:wrap">Stop the sim and show this: <select id="seInjMode">${INJ_MODES.map(m=>`<option value="${m[0]}"${m[0]===seInjMode()?' selected':''}>${m[1]}</option>`).join('')}</select></label>
     <div class="dact" style="justify-content:flex-end;margin-top:12px"><button class="btn" type="button" data-act="se-injroster">Fix my roster</button><button class="btn primary" type="button" data-act="closemodal">OK</button></div>`;
   for(const id of ids)SE.il[id].seen=1;seSave();openModal();
-  const cb=$('#seStopInj');if(cb)cb.onchange=()=>{SE.stopInj=cb.checked?1:0;seSave()};return true}
+  const cb=$('#seInjMode');if(cb)cb.onchange=()=>{SE.injMode=cb.value;seSave()};return true}
 function seNews(code,k,txt,day){SE.news.push({d:day??SE.day,t:code,k,x:txt});if(SE.news.length>260)SE.news.splice(0,SE.news.length-260)}
 /* ---- save / load ---- */
 function seSave(){try{localStorage.setItem(SEKEY(),JSON.stringify(SE))}catch(e){toast('This device is out of room for the season save. Finish or end another club\'s season to free space.')}}
@@ -4008,7 +4019,7 @@ function seSim(mode){if(!SE||SE.phase==='done')return;
   if(SE.phase==='dl'){toast('Close the trade deadline first.');return}
   if(SE.phase==='post'){if(sePoNeedSet()){UI.seView='post';toast('Set your playoff roster first.');return}sePost(mode)}
   else{let n=0;while(SE.phase==='reg'){if(SE.day===SE.dl&&!SE.dlDone){seDeadline();break}
-      const g=seMineG(SE.day);seSimDay();n++;if(SE.stopInj!==0&&seNewInj().length)break;
+      const g=seMineG(SE.day);seSimDay();n++;if(seInjBig().length)break;
       if(mode==='game'?!!g:mode==='series'?g&&g[2]===g[3]:mode==='2w'?n>=14:mode==='month'?n>=30:false)break}
     if(SE.phase!=='post')seOdds()}
   seSave();save()}
@@ -4148,6 +4159,7 @@ function seAct(a,id){switch(a){
   case 'se-sim':seSim(id);if(SE.phase==='done')UI.seView='report';else if(sePoNeedSet())UI.seView='post';render();if(sePoNeedSet())window.scrollTo(0,0);try{seInjAlert()}catch(e){}return;
   case 'se-il60':if(canIL60(id)){doIL(id);closeModal();seRender();if(seNewInj().length)seInjAlert()}return;
   case 'se-injroster':closeModal();goFront('roster');return;
+  case 'se-injmode':{const i=INJ_MODES.findIndex(m=>m[0]===seInjMode());SE.injMode=INJ_MODES[(i+1)%INJ_MODES.length][0];seSave();seRender();return}
   case 'se-poedit':UI.poEdit=!UI.poEdit;render();return;
   case 'se-poset':if(SE.po){const m=sePoMy();if(m&&m.ros.length>PO_MAX){toast(`Your playoff roster has ${m.ros.length}. Take ${m.ros.length-PO_MAX} off first.`);return}if(m&&m.ros.filter(y=>P[y].p).length>PO_PIT){toast(`MLB allows ${PO_PIT} pitchers on a playoff roster. You have ${m.ros.filter(y=>P[y].p).length}.`);return}SE.po.ok=SE.po.rd;SE.po.gs={};UI.poEdit=false;UI.poRos=false;seSave();render();toast('Roster set. Play ball.')}return;
   case 'se-porosed':UI.poRos=!UI.poRos;render();return;
@@ -4188,7 +4200,8 @@ function seSimBar(){const b=(m,l,p)=>`<button class="btn${p?' primary':''}" type
   if(SE.phase==='dl')return '<button class="btn primary" type="button" data-act="se-closedl">Close the deadline and play on</button>';
   if(SE.phase==='post'&&sePoNeedSet())return '<button class="btn primary" type="button" data-act="se-view" data-id="post">Set your playoff roster</button>';
   if(SE.phase==='post')return b('game','Next game',1)+b('series','Finish this round')+b('end','Sim to the end');
-  return b('game','1 game',1)+b('series','1 series')+b('2w','2 weeks')+b('month','1 month')+(SE.dlDone?'':b('dl','To the deadline'))+b('end',SE.dlDone?'To the end of the season':'To the end')}
+  return b('game','1 game',1)+b('series','1 series')+b('2w','2 weeks')+b('month','1 month')+(SE.dlDone?'':b('dl','To the deadline'))+b('end',SE.dlDone?'To the end of the season':'To the end')+
+    `<button class="btn sm" type="button" data-act="se-injmode" title="Tap to change" style="opacity:.85">Stop for injuries: ${INJ_MODES.find(m=>m[0]===seInjMode())[1].toLowerCase()}</button>`}
 function seHomeHTML(){const c=ME,dk=seLg(c),L=dk.slice(0,2),st=seStand(dk),pl=st.indexOf(c),od=SE.od[c]||[0,0,0],wc=seWild(L),wi=wc.indexOf(c),ord=['1st','2nd','3rd','4th','5th'];
   const gbt=x=>x===0?'tied':x%1?x.toFixed(1):String(x);
   let line=`${ord[pl]} in the ${L} ${{E:'East',C:'Central',W:'West'}[dk[2]]}${pl?(seGB(st[0],c)===0?', tied for the lead':', '+gbt(seGB(st[0],c))+' GB'):st[1]&&seGB(c,st[1])>0?', up '+gbt(seGB(c,st[1])):''}`;
@@ -4338,7 +4351,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261201022649';
+const BUILD='20261205163849';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
