@@ -778,7 +778,14 @@ function insertProspect(id){
 }
 
 /* ---------- render ---------- */
-function render(){
+/* If a screen fails to draw, say so on the screen (owner, 12/5: "You click season and it goes to lineup", which could not be reproduced here): a red
+   bar with the message, where it happened and the build, so he can read it back. It stays until tapped. */
+function showErr(e,where){try{let b=document.getElementById('errbar');if(!b){b=document.createElement('div');b.id='errbar';b.style.cssText='position:fixed;left:8px;right:8px;top:8px;z-index:99999;background:#b3261e;color:#fff;padding:10px 12px;border-radius:8px;font:13px/1.35 system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.35)';b.onclick=()=>b.remove();document.body.appendChild(b)}
+  const st=String(e&&e.stack||'').split('\n').slice(0,4).map(x=>x.replace(/https?:\/\/[^\s)]*\//g,'').trim()).join(' · ');
+  b.textContent=`Something broke${where?' ('+where+')':''}: ${e&&e.message||e}. ${st} [build ${typeof BUILD==='undefined'?'?':BUILD}, screen ${UI&&UI.tab}${UI&&UI.tab==='season'?'/'+(UI.seView||'home')+'/'+(SE?SE.phase+' day '+SE.day:'no season'):''}] Tap to close, and send this text to Claude.`}catch(x){}}
+window.addEventListener('error',ev=>{if(ev&&ev.error)showErr(ev.error,'script')});
+function render(){try{render0()}catch(e){showErr(e,'drawing the screen');throw e}}
+function render0(){
   renderTiles();
   const c=cbt();
   if(UI.tab==='log'){UI.tab='trade';UI.tView='log'}
@@ -4351,7 +4358,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261205163849';
+const BUILD='20261205171826';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
