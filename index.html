@@ -621,14 +621,14 @@ function commit(){R5AUTO={};userFA();if(S&&S.rot)tidyDepth();save();render()}
 
 /* ---------- player helpers ---------- */
 const fvn=f=>{if(!f)return 0;const n=parseFloat(f);return n+(String(f).includes('+')?.5:0)};
-const owner=id=>S.team[id]??P[id].team;
+const owner=id=>S.team[id]??(P[id]?P[id].team:null);/* a saved season can name a player the data no longer has: never crash on him */
 /* a minor-league deal (S.contract[id].minor) costs nothing against the tax until he is on the 40-man or the active roster; then it is the salary he was promised */
 const aav=id=>{const c=S.contract[id];if(c)return c.minor&&!(S.status[id]==='40'||S.status[id]==='IL60'||on26(id))?0:c.aav;return P[id].aav||0};
 const kind=id=>S.contract[id]?'guar':P[id].kind;
 const forty=new Set();
 function status(id){if(S.status[id])return S.status[id];return forty.has(id)?'40':IL60.has(id)?'IL60':'MiLB'}
 function isMets(id){return owner(id)===ME}
-function metsIds(){const s=new Set(BASE_METS);for(const k in S.team)s.add(k);return [...s].filter(isMets)}
+function metsIds(){const s=new Set(BASE_METS);for(const k in S.team)s.add(k);return [...s].filter(id=>P[id]&&isMets(id))}
 let BASE_METS=[];
 function cbtOf(id){
   const k=kind(id),st=status(id);
@@ -2764,7 +2764,7 @@ function agentTalkHTML(id,mode,ok){const st=UI.neg[ME+'|'+mode+'|'+id],T=st&&st.
     ${ok?'':left>0?`<div class="subh" style="margin-top:6px">Make your case</div><textarea id="agSay" rows="2" maxlength="300" placeholder="Make a point, or ask: what does he want? would he take 5 years?"></textarea>
     <div style="display:flex;gap:8px;align-items:center;margin-top:6px"><span class="hint" style="flex:1">He checks what you say against the numbers. A true point brings him down a little; questions are free. ${left} argument${left===1?'':'s'} left.</span><button class="btn primary" type="button" id="agSend">Send</button></div>`:'<p class="hint" style="margin:6px 0 0">He has heard enough. Change the offer.</p>'}</div>`}
 /* ---------- trade ---------- */
-function teamIds(code){const s=new Set(D.teams[code].players);for(const k in S.team)if(S.team[k]===code)s.add(k);return [...s].filter(id=>owner(id)===code)}
+function teamIds(code){const s=new Set(D.teams[code].players);for(const k in S.team)if(S.team[k]===code)s.add(k);return [...s].filter(id=>P[id]&&owner(id)===code)}
 function teamCBTbase(code){
   if(code===ME)return BASE_T||cbt().total;
   const t=D.teams[code];if(!t)return 0;
@@ -3213,7 +3213,7 @@ function whiffHTML(id){const p=P[id];if(!p||p.p||!MX||!MX.wm)return '';const mid
     return rows?`<p class="hint" style="margin:8px 0 2px"><b>${Y}</b></p><div class="scroll"><table class="list"><thead><tr><th>When he misses</th><th class="r" title="How far the bat was from the ball">Missed by</th><th class="r">Early</th><th class="r">On time</th><th class="r">Late</th><th class="r" title="Swung over the top of the ball">Over it</th><th class="r">Lined up</th><th class="r" title="Swung under the ball">Under it</th></tr></thead><tbody>${rows}</tbody></table></div>`:''};
   const out=Ys.slice(0,3).map(tbl).join('');if(!out)return '';
   return out+`<p class="hint" style="margin:6px 0 0">From Statcast bat tracking: his swings and misses only (50 or more a season against that kind of pitch). The small number under each is the average hitter's that season. Red = he does it clearly more than most: early on soft stuff means he is fooled by speed changes, late on fastballs means the velocity beats him, over the ball means he chases down.</p>`}
-function loadExtra(){if(MX){const a=injectExtra(),b=applyTJ();ownReset();if(a||b)render();return}fetch('milb_extra.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.players){MX=d;_ownIx=null;injectExtra();applyTJ();ownReset();render()}}).catch(()=>{})}
+function loadExtra(){const scrub=()=>{try{seScrub(true)}catch(e){}};if(MX){const a=injectExtra(),b=applyTJ();ownReset();scrub();if(a||b)render();return}fetch('milb_extra.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.players){MX=d;_ownIx=null;injectExtra();applyTJ();ownReset();scrub();render()}else scrub()}).catch(scrub)}
 /* the minor-league record on a player's card, year by year and level by level (owner, 11/27), from milb.json (loaded when a card first asks for it).
    Hitters: the slash line, strikeout and walk rates, and contact rate where it is tracked (Triple-A). Pitchers: strikeouts, walks, fastball velocity and
    breaking-ball spin where a tracked park measured them. A fastball's top speed is not in the minor-league data. */
@@ -3895,7 +3895,15 @@ function seInjAlert(){const all=seNewInj();if(!all.length)return false;const big
 function seNews(code,k,txt,day){SE.news.push({d:day??SE.day,t:code,k,x:txt});if(SE.news.length>260)SE.news.splice(0,SE.news.length-260)}
 /* ---- save / load ---- */
 function seSave(){try{localStorage.setItem(SEKEY(),JSON.stringify(SE))}catch(e){toast('This device is out of room for the season save. Finish or end another club\'s season to free space.')}}
-function seLoad(){SE=null;SX={box:{}};try{const s=JSON.parse(localStorage.getItem(SEKEY())||'null');if(s&&s.v===1&&s.team===ME)SE=s}catch(e){}}
+function seLoad(){SE=null;SX={box:{}};try{const s=JSON.parse(localStorage.getItem(SEKEY())||'null');if(s&&s.v===1&&s.team===ME)SE=s}catch(e){}try{seScrub(!!MX)}catch(e){}}
+/* A season in progress can name a player who is no longer in the data (owner, 12/5: the Season card stopped opening, "undefined is not an object
+   (evaluating 'P[id].team')": the list of added minor leaguers had been rebuilt and one of them was on a club's injured list in his save). His
+   injury and farm line are dropped; his big-league stat line stays under the name "Former player" so team totals still add up. Added minor
+   leaguers ("mx" ids) arrive a moment after the page opens, so they are only judged missing once that file is in (all = true). */
+function seScrub(all){if(!SE||!P)return 0;const miss=id=>!P[id]&&(all||!/^mx/.test(id));let n=0;
+  for(const k of ['il','mn','mlv','mlock'])for(const id of Object.keys(SE[k]||{}))if(miss(id)){delete SE[k][id];n++}
+  for(const k of ['bs','ps','pbs','pps'])for(const id of Object.keys(SE[k]||{}))if(miss(id)){P[id]={n:'Former player',pos:k==='ps'||k==='pps'?'RP':'?',team:'DUP',p:k==='ps'||k==='pps',age:0,gone:1};n++}
+  return n}
 function seDrop(restore){if(SE&&restore&&SE.s0){try{S=JSON.parse(SE.s0)}catch(e){}}SE=null;SX={box:{}};try{localStorage.removeItem(SEKEY())}catch(e){}HIST=[]}
 /* ---- AI rosters ---- */
 function seAiInit(){SE.ai={};for(const c of Object.keys(D.teams)){if(c===ME)continue;const b=c==='NYM'?{lineup:D.lineup,bench:D.bench,rot:D.rot,pen:D.pen}:D.base[c];
@@ -4016,7 +4024,7 @@ function seSimDay(){const d=SE.day,T=SN.teams,sc=[],boxes=[];
       H[h][hw?0:1]++;H[a][hw?3:2]++;if(Math.abs(bx.R[1]-bx.R[0])===1){X1[win][0]++;X1[los][1]++}if(bx.ls[0].length>9){XI[win][0]++;XI[los][1]++}}
     sc.push([g[0],g[1],bx.R[1],bx.R[0]]);boxes.push(bx);if(h===ME||a===ME)SE.box[SE.box[d]?d+'b':d]=bx}
   SE.sc[d]=sc;SX.box[d]=boxes;delete SX.box[d-12];SX.last=d;SE.day++;
-  for(const id in SE.il){const x=SE.il[id];if(x.ret===SE.day){seNews(owner(id),'ret',owner(id)===ME&&S.status[id]==='IL60'?`${P[id].n} is healthy: activate him from the 60-day IL (his card) to use him; he needs a 40-man spot`:`${P[id].n} is back from the IL`);delete SE.il[id]}}
+  for(const id in SE.il){const x=SE.il[id];if(!P[id])continue;if(x.ret===SE.day){seNews(owner(id),'ret',owner(id)===ME&&S.status[id]==='IL60'?`${P[id].n} is healthy: activate him from the 60-day IL (his card) to use him; he needs a 40-man spot`:`${P[id].n} is back from the IL`);delete SE.il[id]}}
   for(const id in SE.cap)if(!SE.il[id]&&SE.ps[id]&&SE.ps[id][2]/3>=SE.cap[id]){SE.il[id]={ret:999,what:'shut down (innings limit after surgery)',t:owner(id),d0:d};seNews(owner(id),'inj',`${P[id].n} shut down for the year at his innings limit`)}
   if((SE.day-SE.d0)%7===0)for(const c in SE.ai)seManage(c);
   try{seMnCatch()}catch(e){}
@@ -4358,7 +4366,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261205171826';
+const BUILD='20261205180709';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
