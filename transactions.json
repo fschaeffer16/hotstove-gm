@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -152,6 +152,17 @@
    "src": "MLB Trade Rumors",
    "status": "official",
    "sid": 950594
+  },
+  {
+   "date": "2026-11-15",
+   "type": "sign_minor",
+   "summary": "Colorado Rockies signed free agent RHP Eliud Yndriago to a minor league contract.",
+   "name": "Eliud Yndriago",
+   "team": "COL",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 950755,
+   "status": "official"
   },
   {
    "date": "2026-11-16",
@@ -314,6 +325,17 @@
    "summary": "Colorado Rockies signed free agent OF Enexis Antunez to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 950768,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "sign_minor",
+   "summary": "New York Mets signed free agent RHP Joel Kuhnel to a minor league contract.",
+   "name": "Joel Kuhnel",
+   "team": "NYM",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 950866,
    "status": "official"
   },
   {
@@ -1795,6 +1817,28 @@
    "status": "official"
   },
   {
+   "date": "2026-11-17",
+   "type": "sign_minor",
+   "summary": "Milwaukee Brewers signed free agent LHP Luis Moncion to a minor league contract.",
+   "name": "Luis Moncion",
+   "team": "MIL",
+   "pos": "LHP",
+   "src": "MLB Stats API",
+   "sid": 951118,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-17",
+   "type": "sign_minor",
+   "summary": "Colorado Rockies signed free agent RHP Jesus Rios to a minor league contract.",
+   "name": "Jesus Rios",
+   "team": "COL",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 950987,
+   "status": "official"
+  },
+  {
    "type": "sign_minor",
    "name": "Junior Perez",
    "team": "BAL",
@@ -2018,6 +2062,17 @@
    "src": "Roster Resource offseason tracker (owner upload, 11/30)"
   },
   {
+   "date": "2026-11-18",
+   "type": "sign_minor",
+   "summary": "Texas Rangers signed free agent LHP Kelvin De La Rosa to a minor league contract.",
+   "name": "Kelvin De La Rosa",
+   "team": "TEX",
+   "pos": "LHP",
+   "src": "MLB Stats API",
+   "sid": 951660,
+   "status": "official"
+  },
+  {
    "type": "claim",
    "players": [
     {
@@ -2208,6 +2263,28 @@
    "date": "2026-11-19",
    "summary": "New York Mets agreed to a three-year contract (2027-29) with LHP Darwinzon Hernández.",
    "src": "Roster Resource offseason tracker",
+   "status": "official"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "sign_minor",
+   "summary": "St. Louis Cardinals signed free agent OF Raider Sanchez to a minor league contract.",
+   "name": "Raider Sanchez",
+   "team": "STL",
+   "pos": "OF",
+   "src": "MLB Stats API",
+   "sid": 950997,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "sign_minor",
+   "summary": "Atlanta Braves signed free agent LHP Parker Mushinski to a minor league contract.",
+   "name": "Parker Mushinski",
+   "team": "ATL",
+   "pos": "LHP",
+   "src": "MLB Stats API",
+   "sid": 951255,
    "status": "official"
   },
   {
@@ -2901,6 +2978,17 @@
    "src": "Jorge Castillo, ESPN (Nov. 20, 2026), as logged in the artifact tracker"
   },
   {
+   "date": "2026-11-20",
+   "type": "sign_minor",
+   "summary": "Cincinnati Reds signed free agent RHP Kleiwer Rodriguez to a minor league contract.",
+   "name": "Kleiwer Rodriguez",
+   "team": "CIN",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951116,
+   "status": "official"
+  },
+  {
    "date": "2026-11-21",
    "type": "extend",
    "summary": "Tigers extend RHP Troy Melton: 6 yrs, $46.5M (2027-32) with a 2033 club option; up to $80M with the option and bonuses",
@@ -2931,6 +3019,39 @@
    "summary": "San Diego Padres signed free agent RHP Garrett Hawkins to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 950967,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-21",
+   "type": "sign_minor",
+   "summary": "Texas Rangers signed free agent RHP Edenis Cruz to a minor league contract.",
+   "name": "Edenis Cruz",
+   "team": "TEX",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951667,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-21",
+   "type": "sign_minor",
+   "summary": "Texas Rangers signed free agent RHP Jenluis Bracho to a minor league contract.",
+   "name": "Jenluis Bracho",
+   "team": "TEX",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951663,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-21",
+   "type": "sign_minor",
+   "summary": "Texas Rangers signed free agent RHP Gregory Escalona to a minor league contract.",
+   "name": "Gregory Escalona",
+   "team": "TEX",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951670,
    "status": "official"
   },
   {
@@ -3176,6 +3297,50 @@
    "summary": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 951120,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "sign_minor",
+   "summary": "Texas Rangers signed free agent 2B Frainyer Chavez to a minor league contract.",
+   "name": "Frainyer Chavez",
+   "team": "TEX",
+   "pos": "2B",
+   "src": "MLB Stats API",
+   "sid": 951367,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "sign_minor",
+   "summary": "Chicago Cubs signed free agent RHP Justin Lawrence to a minor league contract.",
+   "name": "Justin Lawrence",
+   "team": "CHC",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951711,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "sign_minor",
+   "summary": "Atlanta Braves signed free agent RHP José Leclerc to a minor league contract.",
+   "name": "José Leclerc",
+   "team": "ATL",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951693,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "sign_minor",
+   "summary": "Houston Astros signed free agent LHP CD Pelham to a minor league contract.",
+   "name": "CD Pelham",
+   "team": "HOU",
+   "pos": "LHP",
+   "src": "MLB Stats API",
+   "sid": 951359,
    "status": "official"
   },
   {
@@ -3539,6 +3704,17 @@
    "summary": "New York Mets signed free agent RHP Matt Canterino to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 951361,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-24",
+   "type": "sign_minor",
+   "summary": "Chicago Cubs signed free agent RHP Michael Kelly to a minor league contract.",
+   "name": "Michael Kelly",
+   "team": "CHC",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951707,
    "status": "official"
   },
   {
@@ -4059,6 +4235,94 @@
    "status": "official"
   },
   {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "Toronto Blue Jays signed free agent SS Jacob Amaya to a minor league contract.",
+   "name": "Jacob Amaya",
+   "team": "TOR",
+   "pos": "SS",
+   "src": "MLB Stats API",
+   "sid": 951845,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "Seattle Mariners signed free agent 2B Taylor Young to a minor league contract.",
+   "name": "Taylor Young",
+   "team": "SEA",
+   "pos": "2B",
+   "src": "MLB Stats API",
+   "sid": 951816,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "New York Yankees signed free agent LHP Luis Pineda to a minor league contract.",
+   "name": "Luis Pineda",
+   "team": "NYY",
+   "pos": "LHP",
+   "src": "MLB Stats API",
+   "sid": 951665,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "San Diego Padres signed free agent RHP Jose Aguilera to a minor league contract.",
+   "name": "Jose Aguilera",
+   "team": "SDP",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951664,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "Tampa Bay Rays signed free agent LHP Ranses Vasquez to a minor league contract.",
+   "name": "Ranses Vasquez",
+   "team": "TBR",
+   "pos": "LHP",
+   "src": "MLB Stats API",
+   "sid": 951668,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "New York Yankees signed free agent RHP Yander Melendez to a minor league contract.",
+   "name": "Yander Melendez",
+   "team": "NYY",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951661,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "New York Yankees signed free agent RHP Adrian Rodriguez to a minor league contract.",
+   "name": "Adrian Rodriguez",
+   "team": "NYY",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951671,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "sign_minor",
+   "summary": "Boston Red Sox signed free agent RHP Walter Mulato to a minor league contract.",
+   "name": "Walter Mulato",
+   "team": "BOS",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951659,
+   "status": "official"
+  },
+  {
    "status": "official",
    "date": "2026-11-26",
    "type": "sign",
@@ -4142,6 +4406,17 @@
    "team": "STL",
    "pos": "RHP",
    "src": "https://www.mlbtraderumors.com/2026/11/cardinals-re-sign-max-rajcic.html"
+  },
+  {
+   "date": "2026-11-26",
+   "type": "sign_minor",
+   "summary": "Los Angeles Dodgers signed free agent RHP Benito Bull to a minor league contract.",
+   "name": "Benito Bull",
+   "team": "LAD",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951662,
+   "status": "official"
   },
   {
    "status": "reported",
@@ -4272,6 +4547,28 @@
    "pos": "UT",
    "forty": true,
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-to-sign-ryan-fitzgerald-to-major-league-deal.html"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "sign_minor",
+   "summary": "Atlanta Braves signed free agent RHP Tyler Zuber to a minor league contract.",
+   "name": "Tyler Zuber",
+   "team": "ATL",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 951703,
+   "status": "official"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "sign_minor",
+   "summary": "Seattle Mariners signed free agent OF Steward Berroa to a minor league contract.",
+   "name": "Steward Berroa",
+   "team": "SEA",
+   "pos": "OF",
+   "src": "MLB Stats API",
+   "sid": 951804,
+   "status": "official"
   },
   {
    "status": "official",
@@ -4960,15 +5257,15 @@
    "sid": 951499,
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres sign OF Seiya Suzuki: 5 years, $110M (Passan, ESPN; Feinsand, MLB.com): $10M in 2027, then $25M a year for 2028-31, with $5.25M of each of the last four years ($21M) deferred without interest; full no-trade clause for 2027-28, partial for 2029-31 (Jon Heyman, NY Post, via MLBTR). Payout dates for the deferred money aren't reported, so the CBT AAV stays $22M at face value until the present value can be figured; it will come in slightly lower. He declined the Cubs' qualifying offer, so San Diego gives up draft picks. Official Dec. 1 (club announced; MLB transaction log).",
+   "summary": "Padres sign OF Seiya Suzuki: 5 years, $110M (Passan, ESPN; Feinsand, MLB.com): $10M in 2027, then $25M a year for 2028-31, with $5.25M of each of the 2028-31 salaries ($21M) deferred without interest; full no-trade clause through 2028, limited after (Jon Heyman, NY Post, via MLBTR; AP). Each year's deferral is paid in 10 equal installments every Dec. 1, starting 10 years after it's earned, so payments run 2038-2050 (AP, via ESPN, Dec. 4). At present value (same ~4.4% discount rate the tracker uses for Benge; MLB's own figure not reported), the deferred $21M is worth about $11.3M, so the CBT AAV is about $20.07M instead of $22M at face value. He declined the Cubs' qualifying offer, so San Diego gives up draft picks. Official Dec. 1 (club announced; MLB transaction log).",
    "name": "Seiya Suzuki",
    "team": "SDP",
    "pos": "RF/LF/DH",
-   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html ; MLB transaction log ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/padres-to-sign-seiya-suzuki.html",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html ; MLB transaction log ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/padres-to-sign-seiya-suzuki.html ; ESPN (AP) https://www.espn.com/mlb/story/_/id/50687535/padres-pay-deferred-payments-seiya-suzuki-2050",
    "forty": true,
    "contract": {
-    "aav": 22000000,
-    "desc": "5 yr, $110M (2027-31): $10M, then $25M x4; $21M deferred without interest (payout dates not reported; CBT AAV at face value for now)",
+    "aav": 20067000,
+    "desc": "5 yr, $110M (2027-31): $10M, then $25M x4; $5.25M of each 2028-31 salary ($21M) deferred without interest, paid in 10 annual Dec. 1 installments 2038-2050; est. present-value CBT AAV ~$20.07M (4.4% rate assumed)",
     "yrs": {
      "2027": 10000000,
      "2028": 25000000,
@@ -4984,19 +5281,19 @@
    "sid": 951454,
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources). Yearly salaries not reported; spread evenly. Official Nov. 30 (MLB transaction log).",
+   "summary": "Padres sign RHP Bryan Abreu: 3 years, $37.5M (ESPN sources): a $1M signing bonus (half on approval, half on Dec. 1, 2028), then $9M (2027), $14M (2028) and $13.5M (2029), plus a road-trip hotel suite (AP, via ESPN, Dec. 4). CBT AAV $12.5M. Official Nov. 30 (MLB transaction log).",
    "name": "Bryan Abreu",
    "team": "SDP",
    "pos": "RP",
-   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html",
+   "src": "ESPN https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/padres-to-sign-bryan-abreu.html ; ESPN (AP) https://www.espn.com/mlb/story/_/id/50687535/padres-pay-deferred-payments-seiya-suzuki-2050",
    "forty": true,
    "contract": {
     "aav": 12500000,
-    "desc": "3 yr, $37.5M (2027-29)",
+    "desc": "3 yr, $37.5M (2027-29): $1M bonus; $9M, $14M, $13.5M",
     "yrs": {
-     "2027": 12500000,
-     "2028": 12500000,
-     "2029": 12500000,
+     "2027": 9000000,
+     "2028": 14000000,
+     "2029": 13500000,
      "2030": "FREE AGENT"
     }
    }
@@ -5605,26 +5902,26 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html; ESPN/AP https://www.espn.com/mlb/story/_/id/50678462/carson-benge-aj-ewing-get-mets-deferred-money-2050"
   },
   {
+   "status": "official",
    "date": "2026-11-30",
    "type": "extend",
-   "status": "reported",
    "name": "Taj Bradley",
    "team": "MIN",
    "pos": "SP",
-   "summary": "Twins extend RHP Taj Bradley: 5 yrs, $72M guaranteed, a straight five-year deal with no options (Bobby Nightengale, Minnesota Star Tribune, the money; Jon Heyman, NY Post; Dan Hayes and Will Sammon, The Athletic; via MLBTR). Buys out his three arbitration years (MLBTR projected $4.5M for 2027) and two free agent years. He had a 3.73 ERA and 205 K in 178 1/3 IP in 2026.",
+   "summary": "Twins extend RHP Taj Bradley: 5 yrs, $72M (2027-31), a straight five-year deal with no options; club announced Nov. 30. Breakdown (Bobby Nightengale, Minnesota Star Tribune, via MLBTR, 12/5): $2M signing bonus, then $2M (2027), $7M, $11M, $25M and $25M (2031). Also Jon Heyman, NY Post; Dan Hayes and Will Sammon, The Athletic. Buys out his three arbitration years and two free agent years. He had a 3.73 ERA and 205 K in 178 1/3 IP in 2026.",
    "contract": {
     "aav": 14400000,
-    "desc": "5 yr, $72M extension (assumed 2027-31; MLBTR says three arb years plus two free agent years, an MLB.com story said through 2030). No options. Yearly salaries, bonus and deferrals not reported, so spread evenly.",
+    "desc": "5 yr, $72M extension (2027-31): $2M signing bonus (in 2027 here) plus salaries of $2M, $7M, $11M, $25M, $25M (Nightengale, Star Tribune). No options; no deferrals reported. CBT AAV $14.4M.",
     "yrs": {
-     "2027": 14400000,
-     "2028": 14400000,
-     "2029": 14400000,
-     "2030": 14400000,
-     "2031": 14400000,
+     "2027": 4000000,
+     "2028": 7000000,
+     "2029": 11000000,
+     "2030": 25000000,
+     "2031": 25000000,
      "2032": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/twins-taj-bradley-extension.html"
   },
   {
    "status": "reported",
@@ -6760,6 +7057,39 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/nationals-to-re-sign-ken-waldichuk-on-minor-league-deal.html ; MLB Stats API"
   },
   {
+   "type": "sign_minor",
+   "name": "Jose Salas",
+   "team": "CLE",
+   "pos": "2B",
+   "date": "2026-12-01",
+   "summary": "Cleveland Guardians signed free agent 2B Jose Salas to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951986,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Brady Cerkownyk",
+   "team": "WSN",
+   "pos": "C",
+   "date": "2026-12-01",
+   "summary": "Washington Nationals signed free agent C Brady Cerkownyk to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 951988,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "sign_minor",
+   "name": "CJ Van Eyk",
+   "team": "CIN",
+   "pos": "RHP",
+   "status": "official",
+   "summary": "Reds sign RHP CJ Van Eyk to a minor league deal just before the lockout (MLBTR, Dec. 4). He's 28, Toronto's 2020 second-rounder, debuted with the Blue Jays in 2026 (7 R in 11 2/3 IP) and had a 4.02 ERA in 112 Triple-A innings.",
+   "src": "MLBTR: Reds Agree To Minor League Deal With Orlando Arcia (12/4) https://www.mlbtraderumors.com/2026/12/reds-sign-orlando-arcia-pj-higgins-cj-van-eyk.html",
+   "sid": 951723
+  },
+  {
    "status": "reported",
    "sid": 951672,
    "date": "2026-12-02",
@@ -6803,16 +7133,6 @@
    "status": "reported"
   },
   {
-   "date": "2026-12-03",
-   "type": "sign_minor",
-   "name": "Sauryn Lao",
-   "team": "SDP",
-   "pos": "RHP",
-   "summary": "Padres sign RHP Sauryn Lao to a minor league deal, per his MLB.com transaction tracker (first reported by Edwin Hernández Jr.; via MLBTR). He's 27, threw 11 big league innings for Seattle and Washington in 2025 (4.91 ERA), then pitched for NPB's Nippon-Ham in 2026; non-roster depth with options left if added.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
-   "status": "reported"
-  },
-  {
    "type": "sign_minor",
    "name": "Angel Perdomo",
    "team": "BAL",
@@ -6822,6 +7142,16 @@
    "src": "MLB Stats API",
    "sid": 951980,
    "status": "official"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "sign_minor",
+   "name": "Sauryn Lao",
+   "team": "SDP",
+   "pos": "RHP",
+   "summary": "Padres sign RHP Sauryn Lao to a minor league deal, per his MLB.com transaction tracker (first reported by Edwin Hernández Jr.; via MLBTR). He's 27, threw 11 big league innings for Seattle and Washington in 2025 (4.91 ERA), then pitched for NPB's Nippon-Ham in 2026; non-roster depth with options left if added.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
+   "status": "reported"
   },
   {
    "type": "sign_minor",
@@ -6835,37 +7165,26 @@
    "status": "official"
   },
   {
+   "sid": 951984,
+   "status": "official",
    "type": "sign_minor",
    "name": "Orlando Arcia",
    "team": "CIN",
    "pos": "SS",
    "date": "2026-12-03",
-   "summary": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 951984,
-   "status": "official"
+   "summary": "Reds sign SS Orlando Arcia to a minor league deal (MLB transaction log; MLBTR). He's 32, hit .271/.300/.354 in 50 PA for the Twins in 2026 and .282/.336/.498 at Triple-A St. Paul; Louisville assignment.",
+   "src": "MLB Stats API"
   },
   {
+   "date": "2026-12-04",
    "type": "sign_minor",
-   "name": "Jose Salas",
-   "team": "CLE",
-   "pos": "2B",
-   "date": "2026-12-01",
-   "summary": "Cleveland Guardians signed free agent 2B Jose Salas to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 951986,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Brady Cerkownyk",
-   "team": "WSN",
+   "status": "official",
+   "name": "Jair Camargo",
+   "team": "CHW",
    "pos": "C",
-   "date": "2026-12-01",
-   "summary": "Washington Nationals signed free agent C Brady Cerkownyk to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 951988,
-   "status": "official"
+   "summary": "White Sox sign C Jair Camargo to a minor league deal, per his MLB.com transaction tracker (via MLBTR). He's 27, spent 2026 in Atlanta's system (.240/.276/.363, 5 HR in 59 Triple-A games; one game for the Braves) and debuted with the Twins in 2024. Catching depth behind Kyle Teel and Edgar Quero.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/white-sox-jair-camargo-agree-to-minor-league-deal.html",
+   "sid": 951727
   }
  ],
  "live": "2026-12-04T17:30:51Z",
