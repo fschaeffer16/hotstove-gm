@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Jury finds Clase, Ortiz guilty in 'rigged pitches' case",
+   "blurb": "A jury on Monday found Cleveland Guardians pitcher Emmanuel Clase of conspiring with bettors to rig pitches, some in exchange for kickbacks.",
+   "link": "https://www.espn.com/mlb/story/_/id/50715063/emmanuel-clase-luis-ortiz-verdict-guilty",
+   "time": "2026-12-07T17:58:50Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Twins Plan To Continue Spending After Lockout",
    "blurb": "The Twins were perhaps baseball&#8217;s most surprising big spender ahead of the current lockout, brokering free agent deals with Sonny Gray (two years, $55M), Kevin Ginkel (two years, $18MM), Edmundo Sosa (two years, $17.5MM) and Steven Okert (one year, $5MM) before extending right-hander Taj Bradl",
    "link": "https://www.mlbtraderumors.com/2026/12/twins-rumors-spend-more-lockout-first-base-second-base.html",
@@ -3192,18 +3201,7 @@
    "teams": [
     "TOR"
    ]
-  },
-  {
-   "title": "Diamondbacks To Sign Ian Hamilton",
-   "blurb": "The D-backs and right-handed reliever Ian Hamilton are in agreement on a contract, reports Jon Heyman of the New York Post. He&#8217;ll be paid $2MM (with more available via incentives) if he makes the big league club on what&#8217;s presumably a minor league deal. Hamilton is represented by ALIGND ",
-   "link": "https://www.mlbtraderumors.com/2026/11/diamondbacks-sign-ian-hamilton-reliever.html",
-   "time": "2026-11-30T15:43:08Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "ARI"
-   ]
   }
  ],
- "updated": "2026-12-07T17:05:06Z"
+ "updated": "2026-12-07T18:05:18Z"
 }
