@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Boston Red Sox signed free agent RHP Jose Atencio to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-07T15:14:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "BOS"
+   ]
+  },
+  {
    "title": "The Opener: HOF Elections, Rosario, Winter Meetings",
    "blurb": "The Dominican Republic knocked off Puerto Rico in an exhibition game over the weekend. Cardinals slugger Joshua Baez homered for Team DR as part of an early offensive outburst. Former Dodger Kiké Hernández launched a three-run homer for Team PR, but they ultimately fell by a score of 7-4. 1. Baker, ",
    "link": "https://www.mlbtraderumors.com/2026/12/the-opener-hof-elections-rosario-winter-meetings.html",
@@ -3194,18 +3205,7 @@
    "teams": [
     "MIA"
    ]
-  },
-  {
-   "title": "The Opener: Padres, Arraez, Jansen",
-   "blurb": "That was a busy weekend. The avalanche of transactions could continue through Tuesday evening ahead of the potential lockout. It&#8217;s been mostly free agent signings so far, but Ken Rosenthal of The Athletic reports that team execs expect the trade market to heat up today. 1. Padres sign &#8230; ",
-   "link": "https://www.mlbtraderumors.com/2026/11/the-opener-padres-arraez-jansen.html",
-   "time": "2026-11-30T14:48:56Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "SDP"
-   ]
   }
  ],
- "updated": "2026-12-07T15:04:33Z"
+ "updated": "2026-12-07T15:14:38Z"
 }
