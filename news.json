@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Report: MLB, union suspend drug testing following lapse of agreement",
+   "blurb": "MLB and the players' association have suspended drug testing following the expiration of their drug program, according to a report.",
+   "link": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report",
+   "time": "2026-12-07T16:29:49Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Boston Red Sox signed free agent RHP Jose Atencio to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3194,18 +3203,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Marlins, Javier Sanoja reach 7-year extension, sources say",
-   "blurb": "The Marlins have agreed to a seven-year extension with third baseman Javier Sanoja worth $65 million sources told ESPN's Jeff Passan.",
-   "link": "https://www.espn.com/mlb/story/_/id/50644826/marlins-javier-sanoja-reach-7-year-extension-sources-say",
-   "time": "2026-11-30T15:09:00Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "MIA"
-   ]
   }
  ],
- "updated": "2026-12-07T15:14:38Z"
+ "updated": "2026-12-07T16:34:54Z"
 }
