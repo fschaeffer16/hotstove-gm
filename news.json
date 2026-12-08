@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "title": "Best fits for top remaining MLB free agents",
+   "blurb": "These six players are still on the board. Here's the case for -- and against -- each of them.",
+   "link": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
+   "time": "2026-12-08T12:06:50Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
+   "title": "What we can learn from last MLB lockout: Timeline, issues, strategy",
+   "blurb": "Five years ago, baseball shut down for 99 days. Here's how history might repeat itself.",
+   "link": "https://www.espn.com/mlb/story/_/id/50714955/lockout-labor-cba-line-issues-lessons",
+   "time": "2026-12-08T11:59:29Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "KBO’s KT Wiz Sign Lewis Thorpe",
    "blurb": "The KT Wiz of the KBO have added left-hander Lewis Thorpe, per a team announcement. Thorpe most recently pitched in the Mexican League. He spent parts of three MLB seasons with the Twins. The 31-year-old Thorpe was with Chihuahua in the Mexican League for 2024 and part of 2025. He was traded to Salt",
    "link": "https://www.mlbtraderumors.com/2026/12/kbos-kt-wiz-sign-lewis-thorpe.html",
@@ -3165,29 +3183,7 @@
    "teams": [
     "TEX"
    ]
-  },
-  {
-   "title": "Athletics Claim Robert Stock",
-   "blurb": "The Athletics announced that they have claimed right-hander Robert Stock off waivers from the Mets. Left-hander Joe Rock has been designated for assignment as the corresponding move. It hadn&#8217;t been reported that the Mets had cut Stock from their roster but they evidently tried to quietly pass ",
-   "link": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html",
-   "time": "2026-11-30T18:48:21Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "ATH"
-   ]
-  },
-  {
-   "title": "Pirates To Sign Connor Wong",
-   "blurb": "The Pirates are signing catcher Connor Wong to a major league deal, per Colin Beazley of the Pittsburgh Post-Gazette. Wong was recently non-tendered by the Red Sox. More to come&#8230;",
-   "link": "https://www.mlbtraderumors.com/2026/11/pirates-to-sign-connor-wong.html",
-   "time": "2026-11-30T18:45:28Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "PIT"
-   ]
   }
  ],
- "updated": "2026-12-08T04:07:48Z"
+ "updated": "2026-12-08T12:09:20Z"
 }
