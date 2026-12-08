@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -7196,9 +7196,20 @@
    "src": "MLB Stats API",
    "sid": 952104,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Andrew Magno",
+   "team": "ATL",
+   "pos": "LHP",
+   "date": "2026-12-07",
+   "summary": "Atlanta Braves signed free agent LHP Andrew Magno to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952155,
+   "status": "official"
   }
  ],
- "live": "2026-12-07T15:14:38Z",
+ "live": "2026-12-08T15:29:56Z",
  "seen_sids": [
   950119,
   950220,
@@ -7683,6 +7694,7 @@
   951984,
   951986,
   951988,
-  952104
+  952104,
+  952155
  ]
 }
