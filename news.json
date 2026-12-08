@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "title": "Philadelphia Phillies signed free agent RHP Moises Esparragoza to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-08T17:20:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
+   "title": "Chicago Cubs signed free agent IF Josual Nunez to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-08T17:20:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent RHP Anier Quinones to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-08T17:20:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
+   "title": "Tampa Bay Rays signed free agent RHP Jens Mejia to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-08T17:20:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "TBR"
+   ]
+  },
+  {
    "title": "NPB’s Yakult Swallows Sign Jared Shuster",
    "blurb": "Former Braves, White Sox and Cardinals left-hander Jared Shuster is headed to Japan. He&#8217;s signed with Nippon Professional Baseball&#8217;s Yakult Swallows, the team announced this week. It&#8217;s a one-year deal, with Japanese outlet Sankei Sports reporting that he&#8217;ll be paid more than ",
    "link": "https://www.mlbtraderumors.com/2026/12/jared-shuster-signs-japan-yakult-swallows.html",
@@ -3132,52 +3176,7 @@
    "teams": [
     "CHW"
    ]
-  },
-  {
-   "title": "Mets To Sign Joel Payamps",
-   "blurb": "The Mets have signed Joel Payamps, according to Jon Heyman of the New York Post. It appears to be a minor league deal. The veteran right-hander will earn $2.5MM if he makes New York&#8217;s roster, plus additional incentive bonus money is available. Payamps tossed only 7 2/3 big league innings in 20",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-joel-payamps.html",
-   "time": "2026-11-30T20:22:39Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "NYM"
-   ]
-  },
-  {
-   "title": "Twins, Steven Okert Nearing Deal",
-   "blurb": "The Twins are closing in on an agreement with free agent left-hander Steven Okert, reports Will Sammon of The Athletic. More to come&#8230;",
-   "link": "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
-   "time": "2026-11-30T20:12:23Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "MIN"
-   ]
-  },
-  {
-   "title": "Seattle Mariners claimed RHP Jack Anderson off waivers from New York Mets.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-30T19:57:37Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "NYM",
-    "SEA"
-   ]
-  },
-  {
-   "title": "Twins, Taj Bradley Agree To Extension",
-   "blurb": "The Twins and breakout righty Taj Bradley are in agreement on a contract extension of &#8220;at least&#8221; five years, reports Jon Heyman of the New York Post. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html",
-   "time": "2026-11-30T19:24:33Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "MIN"
-   ]
   }
  ],
- "updated": "2026-12-08T17:00:32Z"
+ "updated": "2026-12-08T17:20:38Z"
 }

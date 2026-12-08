@@ -7207,9 +7207,53 @@
    "src": "MLB Stats API",
    "sid": 952155,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Moises Esparragoza",
+   "team": "PHI",
+   "pos": "RHP",
+   "date": "2026-12-04",
+   "summary": "Philadelphia Phillies signed free agent RHP Moises Esparragoza to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952162,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Josual Nunez",
+   "team": "CHC",
+   "pos": "?",
+   "date": "2026-12-05",
+   "summary": "Chicago Cubs signed free agent IF Josual Nunez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952160,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Anier Quinones",
+   "team": "CIN",
+   "pos": "RHP",
+   "date": "2026-12-07",
+   "summary": "Cincinnati Reds signed free agent RHP Anier Quinones to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952159,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jens Mejia",
+   "team": "TBR",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Tampa Bay Rays signed free agent RHP Jens Mejia to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952161,
+   "status": "official"
   }
  ],
- "live": "2026-12-08T15:29:56Z",
+ "live": "2026-12-08T17:20:38Z",
  "seen_sids": [
   950119,
   950220,
@@ -7695,6 +7739,10 @@
   951986,
   951988,
   952104,
-  952155
+  952155,
+  952159,
+  952160,
+  952161,
+  952162
  ]
 }
