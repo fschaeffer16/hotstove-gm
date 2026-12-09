@@ -1263,6 +1263,8 @@ function contractModal(id,mode){
     if(!ok){if(N.counter)$('#cCounter').onclick=()=>{$('#cY').value=N.counter.years;$('#cT').value=N.counter.total;upd();offer()};
       $('#cForce').onclick=()=>{const c2=read();confirmBox('Force this signing?','His agent has not agreed. Forcing it records the signing as forced in your transaction log.','Force sign',()=>doSign(true,c2))}}
     $('#cGo').onclick=()=>doSign(false);
+    d.querySelectorAll('[data-agact]').forEach(bt=>bt.onclick=()=>{const st_=UI.neg[ME+'|'+mode+'|'+id],a=st_&&st_.talk&&st_.talk.acts&&st_.talk.acts[+bt.dataset.agact];if(!a)return;
+      if(a.y)$('#cY').value=a.y;if(a.t)$('#cT').value=a.t;if(a.b)$('#cB').value=a.b;if(a.n){const el=$('#cN');if(!el.value.toLowerCase().includes(a.n.toLowerCase()))el.value=(el.value?el.value+', ':'')+a.n}st_.talk.acts=[];upd();offer()});
     {const sb=$('#agSend');if(sb)sb.onclick=()=>{const ta=$('#agSay'),txt=ta?ta.value.trim():'';if(!txt){toast('Type your reply to his agent first.');return}agentReply(txt,id,read(),mode);offer(true);const el=$('#cDec .agtalk');if(el)el.scrollIntoView({block:'center'})}}
     if(peek!==true)d.scrollIntoView({block:'nearest'});
   };
@@ -2069,6 +2071,41 @@ function tradeCompare(){const code=UI.tTeam,out=[...UI.tOut].filter(isMets),inn=
    +12%) but never beats the hard questions: MLB rules, payroll, untouchables, the headliner, big-league help back. */
 const talkKey=(code,o,i,cash)=>JSON.stringify([code,[...o].sort(),[...i].sort(),cash||0]);
 function talkFor(code,o,i,cash){const t=UI.tTalk;return t&&t.key===talkKey(code,o,i,cash)?t:null}
+/* the conversation with a club stays on the screen when the offer changes (owner, 12/9: the back-and-forth has to feel like one negotiation);
+   only the points argued about the players he is asked for carry over, and only while those players are the same */
+function talkClub(code){const t=UI.tTalk;return t&&t.code===code?t:null}
+function talkCarry(code,o,i,cash){const key=talkKey(code,o,i,cash),ik=JSON.stringify([...i].sort());
+  if(!UI.tTalk||UI.tTalk.code!==code)UI.tTalk={code,key,log:[],used:{},bonus:0,done:false};
+  else if(UI.tTalk.key!==key){const t=UI.tTalk;t.key=key;t.said={};t.sum=0;t.done=false;if(t.inKey!==ik){t.used={};t.bonus=0}if(t.log.length&&!t.log[t.log.length-1].sys)t.log.push({sys:'The offer changed.'})}
+  UI.tTalk.inKey=ik;return UI.tTalk}
+/* what the GM just put on the table, as one-tap changes to the offer: {l: label, o: the user's side, i: his side, c: cash} */
+let GMACT=null;
+function gmAct(l,o,i,c){if(GMACT&&GMACT.length<4&&!GMACT.some(a=>a.l===l))GMACT.push({l,o:o||null,i:i||null,c:c==null?null:c})}
+function gmV(code,o,i,cash,E0){const l0=_lite,x0=_liteX;_lite=true;_liteX=(E0&&E0.X)||null;try{return evalTrade(code,o,i,cash).verdict}catch(e){return ''}finally{_lite=l0;_liteX=x0}}
+function gmApply(code,a){if(a.o){UI.tOut.clear();a.o.forEach(id=>UI.tOut.add(id))}if(a.i){UI.tIn.clear();a.i.forEach(id=>UI.tIn.add(id))}if(a.c!=null)UI.tCash=a.c;if(UI.tTeam===code)UI.tTried=tSig()}
+/* the offer was changed from the conversation: he looks at the new one and answers it */
+function gmReact(code,what,meText,pre){const top=!GMACT;if(top)GMACT=[];try{
+    const o=[...UI.tOut].filter(isMets),i=[...UI.tIn].filter(x=>owner(x)===code),cash=UI.tCash,T=talkCarry(code,o,i,cash),E=evalTrade(code,o,i,cash),nm=id=>sn(id),join=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0]||'';
+    if(T.log.length&&T.log[T.log.length-1].sys)T.log.pop();T.off=tNoOf(code);T.rn=(T.rn||0)+1;let gm;
+    if(E.verdict==='accept')gm=[`${join(i.map(nm))} for ${join(o.map(nm))}${cash>0?' and the cash':''}: that works for us. Send it over and I will call it in.`,`Now we have a deal. ${join(o.map(nm))} for ${join(i.map(nm))}. Make it official on your end.`,`That is the one. I will tell my people; send the offer through.`][(T.rn-1)%3];
+    else if(E.verdict==='locked')gm="That is a different offer, but the rules still do not allow it, so it is out of my hands.";
+    else if(!i.length)gm='Tell me who you want from us and I will tell you what it costs.';
+    else gm=['Better. ','I looked at the new one. ','That moves it. '][(T.rn-1)%3].replace(/^(Better|That moves it)\. /,m=>E.verdict==='counter'?m:'I looked at the new one. ')+((E.untouch&&E.untouch.length)?gmSuggest(code,o,i,cash,E,[],T.off):gmTurn(T,code,o,i,cash,E));
+    gm=(pre||'')+gm;T.log.push({me:meText||what,gm,q:1,act:meText?0:1});return gm}finally{if(top){if(UI.tTalk&&UI.tTalk.code===code)UI.tTalk.acts=GMACT;GMACT=null}}}
+/* a smaller ask: the best player of the same kind on his club that the offer on the table already gets */
+function gmAlt(code,outSel,inSel,cashM,E0,anyone){if(!inSel.length||!outSel.length)return null;const top=inSel.slice().sort((a,b)=>gradeTo(b,code,false).g-gradeTo(a,code,false).g)[0],g0=gradeTo(top,code,false).g,gp=pgrp(top),rest=inSel.filter(x=>x!==top);
+  const c=roster(code).filter(id=>P[id]&&!inSel.includes(id)&&(established(id)||P[id].fv)&&!!P[id].p===!!P[top].p&&!untouchable(id,code)).map(id=>({id,g:gradeTo(id,code,false).g,s:pgrp(id)===gp?0:1})).filter(x=>x.g<g0-1.5&&x.g>=Math.max(44,g0-14)&&(anyone||x.s===0||!P[top].p)).sort((a,b)=>a.s-b.s||b.g-a.g).slice(0,12);
+  for(const x of c)if(gmV(code,outSel,rest.concat([x.id]),cashM,E0)==='accept')return {id:x.id,top,i:rest.concat([x.id])};return null}
+/* who he would move, who he would not: read from intel, the backlog rule and the roster, never a fixed list */
+function gmMarket(code,inSel){const nm=id=>sn(id),join=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0]||'',R=roster(code).filter(id=>P[id]&&(established(id)||P[id].fv)),c=ctx(code),out=[];
+  const it=id=>{const x=intelOf(id);return x&&intelOn(x)?x:null},blk=R.filter(id=>{const x=it(id);return x&&x.status==='available'}),lis=R.filter(id=>{const x=it(id);return x&&x.status==='listening'&&!x.pub&&x.price!=='high'});
+  if(blk.length)out.push(`We are taking calls on ${join(blk.slice(0,4).map(nm))}.`);if(lis.length)out.push(`I would listen on ${join(lis.slice(0,3).map(nm))}.`);
+  const bl=backlogOf(code),gs=Object.keys(bl).sort((a,b)=>bl[b].length-bl[a].length)[0];if(gs&&bl[gs].length)out.push(`We have more ${({OF:'outfielders',SP:'starters',C:'catchers',SS:'shortstops','1B':'first basemen','2B':'second basemen','3B':'third basemen',DH:'bats'})[gs]||'players'} than jobs, so ${join(bl[gs].slice(0,3).map(nm))} ${bl[gs].length>1?'are':'is'} available for the right piece.`);
+  if(c.win!=='allin'&&c.win!=='contend'){const wk=R.filter(id=>established(id)&&ctrl(id).length<=1&&P[id].proj.war>=1.2&&!blk.includes(id)&&!lis.includes(id)).sort((a,b)=>P[b].proj.war-P[a].proj.war).slice(0,3);if(wk.length)out.push(`${join(wk.map(nm))} ${wk.length>1?'are':'is'} a year from free agency, and I would rather get something than nothing.`)}
+  const un=R.map(id=>({id,g:gradeTo(id,code,false).g})).sort((a,b)=>b.g-a.g).slice(0,14).filter(x=>untouchable(x.id,code)).slice(0,4).map(x=>x.id);
+  if(un.length)out.push(`${join(un.map(nm))} ${un.length>1?'are':'is'} not going anywhere unless a better player comes back.`);
+  const ns=R.filter(id=>{const x=it(id);return x&&x.pub&&!un.includes(id)}).slice(0,3);if(ns.length)out.push(`I am not shopping ${join(ns.map(nm))}, so it would take an overpay to get me to move.`);
+  const T_=talkClub(code)||{};T_.mk=(T_.mk||0)+1;return (T_.mk>1?'Nothing has changed since you asked. ':'')+(out.length?out.join(' '):'Nobody is on the block, and nobody is nailed down either.')+(T_.mk>1?' Name the one you want and I will give you a price.':' Everybody else has a price. Give me a name and I will tell you what it is.')}
 /* what the GM would want added: tries the user's players one at a time on top of the current offer and names the ones that close it,
    cheapest first, leaning to players who fill one of his club's needs */
 /* what the GM says about THIS deal: built from the players in it (who their best piece is, what they like and what worries them
@@ -2180,41 +2217,42 @@ function gmPaths(code,outSel,inSel,cashM,E0,skip){skip=skip||{};const nm=id=>sn(
     let solo=null;const t=giv[0];
     if(t&&inSel.length>1&&V(outSel,[t.id])==='accept'){let keep=outSel.slice();for(const id of outSel.slice().sort((a,b)=>gradeTo(a,code,true).g-gradeTo(b,code,true).g)){const tr=keep.filter(i=>i!==id);if(tr.length&&V(tr,[t.id])==='accept')keep=tr}
       const back=outSel.filter(i=>!keep.includes(i));solo={keep,back};
-      out.push({k:'solo',s:`${nm(t.id)} alone for ${join(keep.map(nm))}`,t:`If ${nm(t.id)} is the one you really want, I can do that without ${join(inSel.filter(i=>i!==t.id).map(nm))} in it: ${join(keep.map(nm))} for ${nm(t.id)}${back.length?`, and you keep ${join(back.map(nm))}`:''}.`})}
+      out.push({k:'solo',a:[`Make it ${nm(t.id)} for ${join(keep.map(nm))}`,keep,[t.id]],s:`${nm(t.id)} alone for ${join(keep.map(nm))}`,t:`If ${nm(t.id)} is the one you really want, I can do that without ${join(inSel.filter(i=>i!==t.id).map(nm))} in it: ${join(keep.map(nm))} for ${nm(t.id)}${back.length?`, and you keep ${join(back.map(nm))}`:''}.`})}
     if(inSel.length>1){let d=null;for(const x of giv.slice().sort((a,b)=>a.g-b.g)){if(solo&&inSel.length===2&&x.id!==t.id)continue;if(V(outSel,inSel.filter(i=>i!==x.id))==='accept'){d=x;break}}
       if(d){const tg=inSel.filter(i=>i!==d.id);let keep=outSel.slice();/* and he does not take more than he needs: the pieces he likes least go back */
         for(const id of outSel.slice().sort((a,b)=>gradeTo(a,code,true).g-gradeTo(b,code,true).g)){const tr=keep.filter(i=>i!==id);if(tr.length&&V(tr,tg)==='accept')keep=tr}
         const back=outSel.filter(i=>!keep.includes(i));
-        out.push({k:'drop:'+d.id,s:`${join(tg.map(nm))} without ${nm(d.id)}, for ${join(keep.map(nm))}`,t:`Take ${nm(d.id)} out of what you are asking for and we have a deal: ${join(tg.map(nm))} for ${join(keep.map(nm))}${back.length?`. I would not need ${join(back.map(nm))} for that, so you keep ${back.length>1?'them':'him'}`:''}.`})}}
+        out.push({k:'drop:'+d.id,a:[`Take ${nm(d.id)} out`,keep,tg],s:`${join(tg.map(nm))} without ${nm(d.id)}, for ${join(keep.map(nm))}`,t:`Take ${nm(d.id)} out of what you are asking for and we have a deal: ${join(tg.map(nm))} for ${join(keep.map(nm))}${back.length?`. I would not need ${join(back.map(nm))} for that, so you keep ${back.length>1?'them':'him'}`:''}.`})}}
     /* a player to add, chosen for what the deal would leave his club short of */
     const pool=roster(ME).filter(id=>!outSel.includes(id)&&P[id]&&!skip[id]&&!lockedFA(id)&&!noAsk(id,code)&&(established(id)||P[id].fv)).map(id=>({id,g:gradeTo(id,code,true).g,f:established(id)?fillsNeed(id,code):(needRep(code).rows.some(x=>x.need&&x.k==='p'+pgrp(id))?.5:0)})).filter(x=>x.g>=38).sort((a,b)=>b.g-a.g).slice(0,40);
     const vs=pool.map(x=>({x,v:V(outSel.concat([x.id]),inSel)})),ok=vs.filter(y=>y.v==='accept').map(y=>y.x).sort((a,b)=>(a.g-6*a.f)-(b.g-6*b.f));
     if(ok.length){const a=ok[0],b=ok.find(x=>x.id!==a.id&&(established(x.id)!==established(a.id)||pgrp(x.id)!==pgrp(a.id)||Math.abs(x.g-a.g)>=2));
-      out.push({k:'add:'+a.id,s:`add ${nm(a.id)}`,t:`${inSel.length>1?'To keep all of '+join(inSel.map(nm))+' in it, add':'Add'} ${nm(a.id)} and I would do it: ${gmWhy(a.id,code)}.`});
-      if(b)out.push({k:'add:'+b.id,s:`add ${nm(b.id)} instead`,t:`If ${nm(a.id)} is more than you want to give, ${nm(b.id)} gets us there too: ${gmWhy(b.id,code)}.`})}
+      out.push({k:'add:'+a.id,a:[`Add ${nm(a.id)}`,outSel.concat([a.id]),null],s:`add ${nm(a.id)}`,t:`${inSel.length>1?'To keep all of '+join(inSel.map(nm))+' in it, add':'Add'} ${nm(a.id)} and I would do it: ${gmWhy(a.id,code)}.`});
+      if(b)out.push({k:'add:'+b.id,a:[`Add ${nm(b.id)} instead`,outSel.concat([b.id]),null],s:`add ${nm(b.id)} instead`,t:`If ${nm(a.id)} is more than you want to give, ${nm(b.id)} gets us there too: ${gmWhy(b.id,code)}.`})}
     else{const near=vs.filter(y=>y.v==='counter').map(y=>y.x).sort((a,b)=>b.g-a.g)[0];
-      out.push(near?{k:'near:'+near.id,s:`${nm(near.id)} plus one more piece`,t:`Nobody in your system closes it alone. ${nm(near.id)} gets us close, ${gmWhy(near.id,code)}; it would be him plus one more real piece.`}:{k:'none',t:`I have been through your system and I do not see the player who closes this with what is on the table.${inSel.length>1?' Asking for one of ours instead of '+(inSel.length>2?'all of them':'both')+' is where I would start.':' You would have to ask for less.'}`})}
+      out.push(near?{k:'near:'+near.id,a:[`Add ${nm(near.id)}`,outSel.concat([near.id]),null],s:`${nm(near.id)} plus one more piece`,t:`Nobody in your system closes it alone. ${nm(near.id)} gets us close, ${gmWhy(near.id,code)}; it would be him plus one more real piece.`}:{k:'none',t:`I have been through your system and I do not see the player who closes this with what is on the table.${inSel.length>1?' Asking for one of ours instead of '+(inSel.length>2?'all of them':'both')+' is where I would start.':' You would have to ask for less.'}`})}
     /* quality for quantity: with the right player added he does not need the whole pile, and hands back the pieces he likes least */
     if(ok.length&&outSel.length>=2){let bestF=null;for(const a of ok.slice(0,4)){let keep=outSel.concat([a.id]);
         for(const id of outSel.slice().sort((x,y)=>gradeTo(x,code,true).g-gradeTo(y,code,true).g)){const tr=keep.filter(i=>i!==id);if(tr.length&&V(tr,inSel)==='accept')keep=tr}
         if(keep.length<outSel.length+1&&(!bestF||keep.length<bestF.keep.length))bestF={a,keep}}
-      if(bestF){const back=outSel.filter(i=>!bestF.keep.includes(i));out.push({k:'fewer:'+bestF.a.id,s:`${join(bestF.keep.map(nm))} for ${join(inSel.map(nm))}`,t:`I would rather have ${bestF.keep.length===1?'one player I really want':bestF.keep.length+' players I really want'} than ${outSel.length+1} I only like. ${join(bestF.keep.map(nm))} for ${join(inSel.map(nm))}, and you keep ${join(back.map(nm))}. ${nm(bestF.a.id)} is the piece that makes it work: ${gmWhy(bestF.a.id,code)}.`})}
+      if(bestF){const back=outSel.filter(i=>!bestF.keep.includes(i));out.push({k:'fewer:'+bestF.a.id,a:[`Make it ${join(bestF.keep.map(nm))}`,bestF.keep,null],s:`${join(bestF.keep.map(nm))} for ${join(inSel.map(nm))}`,t:`I would rather have ${bestF.keep.length===1?'one player I really want':bestF.keep.length+' players I really want'} than ${outSel.length+1} I only like. ${join(bestF.keep.map(nm))} for ${join(inSel.map(nm))}, and you keep ${join(back.map(nm))}. ${nm(bestF.a.id)} is the piece that makes it work: ${gmWhy(bestF.a.id,code)}.`})}
       else out.push({k:'whymany',d:1,t:E0.walk?`With ${nm(giv[0].id)} a year from free agency I am happy to take several players for him. Every one of these counts, and it still needs the one more.`:`It takes this many because none of them is a front-line piece for us: ${nm(giv[0].id)} is the best player in the deal by a distance. One better player would replace several of these.`})}
-    if(!ok.length&&E0.add2&&E0.add2.a&&E0.add2.b&&!skip[E0.add2.a.id]&&!skip[E0.add2.b.id])out.push({k:'pair:'+E0.add2.a.id+E0.add2.b.id,s:`add ${nm(E0.add2.a.id)} and ${nm(E0.add2.b.id)}`,t:`Two pieces would do what one cannot: add ${nm(E0.add2.a.id)} and ${nm(E0.add2.b.id)} and I would do it.`});
-    if(E0.eat){const M0=v=>'$'+Math.round(v/1e6)+'M';out.push({k:'eat',s:`pay down ${M0(E0.eat.m*1e6)} on ${nm(E0.eat.id)}`,t:`Money can do part of the work. ${nm(E0.eat.id)} is owed ${M0(E0.eat.rem)}, which is more than he gives us: pay down ${M0(E0.eat.m*1e6)} of it (put it in the cash box) and I would say yes.`})}
+    if(!ok.length&&E0.add2&&E0.add2.a&&E0.add2.b&&!skip[E0.add2.a.id]&&!skip[E0.add2.b.id])out.push({k:'pair:'+E0.add2.a.id+E0.add2.b.id,a:[`Add ${nm(E0.add2.a.id)} and ${nm(E0.add2.b.id)}`,outSel.concat([E0.add2.a.id,E0.add2.b.id]),null],s:`add ${nm(E0.add2.a.id)} and ${nm(E0.add2.b.id)}`,t:`Two pieces would do what one cannot: add ${nm(E0.add2.a.id)} and ${nm(E0.add2.b.id)} and I would do it.`});
+    if(E0.eat){const M0=v=>'$'+Math.round(v/1e6)+'M';out.push({k:'eat',a:[`Pay down ${M0(E0.eat.m*1e6)}`,null,null,(cashM||0)+E0.eat.m],s:`pay down ${M0(E0.eat.m*1e6)} on ${nm(E0.eat.id)}`,t:`Money can do part of the work. ${nm(E0.eat.id)} is owed ${M0(E0.eat.rem)}, which is more than he gives us: pay down ${M0(E0.eat.m*1e6)} of it (put it in the cash box) and I would say yes.`})}
     /* then, piece by piece, why each of the user's players grades the way it does for this club */
     const us=t=>t.replace(/\bthey're\b/g,"we're").replace(/\bthey are\b/g,'we are').replace(/\bthey have\b/g,'we have').replace(/\bthey\b/g,'we').replace(/\btheir\b/g,'our').replace(/\bthem\b/g,'us');
     for(const x of rec){const ns=(x.notes||[]).filter(n=>!/Hot Stove grade/.test(n)).slice(0,3).map(us);if(ns.length)out.push({k:'p:'+x.id,d:1,t:`On ${nm(x.id)}: ${ns.join('; ')}.`})}
   }finally{NEED_AFTER=_na}
   return out}
 function gmTurn(T,code,outSel,inSel,cashM,E0,pre,prefer){T.said=T.said||{};const all=gmPaths(code,outSel,inSel,cashM,E0,T.off);let ps=all.filter(p=>!T.said[p.k]);
-  if(prefer){const rk=p=>{const i=prefer.findIndex(q=>p.k.indexOf(q)===0);return i<0?99:i};ps=ps.slice().sort((a,b)=>rk(a)-rk(b));const hit=ps.filter(p=>rk(p)<99);if(hit.length){T.said.read=T.said.read||0;hit.slice(0,2).forEach(p=>T.said[p.k]=1);return (pre||'')+hit.slice(0,2).map(p=>p.t).join(' ')}}
+  if(prefer){const rk=p=>{const i=prefer.findIndex(q=>p.k.indexOf(q)===0);return i<0?99:i};ps=ps.slice().sort((a,b)=>rk(a)-rk(b));const hit=ps.filter(p=>rk(p)<99);if(hit.length){T.said.read=T.said.read||0;hit.slice(0,2).forEach(p=>{T.said[p.k]=1;if(p.a)gmAct(...p.a)});return (pre||'')+hit.slice(0,2).map(p=>p.t).join(' ')}
+    const old=all.filter(p=>rk(p)<99&&p.s).sort((a,b)=>rk(a)-rk(b)).slice(0,2);if(old.length){old.forEach(p=>p.a&&gmAct(...p.a));T.sum=(T.sum||0)+1;return (pre||'')+['It is what I told you: ','That is still ','The way I see it working is still '][(T.sum-1)%3]+old.map(p=>p.s).join(', or ')+'.'}}
   const opts=all.filter(p=>p.s).map(p=>p.s);
-  if(!ps.length){T.sum=(T.sum||0)+1;const o=opts.join('; or ');return (pre||'')+(opts.length?[`That is everything I have. The ways I see this working: ${o}. Tell me which one you want to work on, or change the offer and I will look at it fresh.`,`Nothing has moved on my side since you last asked. It is still: ${o}. Change one of those and we have something new to talk about.`,`I would rather not go around again. The quickest way to a yes is to ${opts[0]}.`][(T.sum-1)%3]:[`I have told you where I am: I do not see the match with these players. Ask for less and I will look at it fresh.`,`It is the same answer, because it is the same offer. Take one of our players out of it and send it back to me.`][(T.sum-1)%2])}
+  if(!ps.length){T.sum=(T.sum||0)+1;all.forEach(p=>p.a&&gmAct(...p.a));const o=opts.join('; or ');return (pre||'')+(opts.length?[`That is everything I have. The ways I see this working: ${o}. Tell me which one you want to work on, or change the offer and I will look at it fresh.`,`Nothing has moved on my side since you last asked. It is still: ${o}. Change one of those and we have something new to talk about.`,`I would rather not go around again. The quickest way to a yes: ${opts[0]}.`][(T.sum-1)%3]:[`I have told you where I am: I do not see the match with these players. Ask for less and I will look at it fresh.`,`It is the same answer, because it is the same offer. Take one of our players out of it and send it back to me.`][(T.sum-1)%2])}
   /* first the read and one real way forward; after that the remaining ways, then the piece-by-piece detail, two at a time */
   const main=ps.filter(p=>!p.d),det=ps.filter(p=>p.d),take=main.length?main.slice(0,T.said.read?2:3):det.slice(0,2);
   if(!T.said.read&&take.length===3&&!take.some(p=>p.s)){const w=main.find(p=>p.s);if(w)take[2]=w}
-  take.forEach(p=>T.said[p.k]=1);const left=ps.length-take.length;
+  take.forEach(p=>{T.said[p.k]=1;if(p.a)gmAct(...p.a)});const left=ps.length-take.length;if(!take.some(p=>p.a))all.filter(p=>p.a).slice(0,2).forEach(p=>gmAct(...p.a));
   return (pre||'')+take.map(p=>p.t).join(' ')+(!main.length&&opts.length&&left<=0?` So it comes back to the same choices: ${opts.join('; or ')}.`:'')}
 function gmSuggest(code,outSel,inSel,cashM,E0,asked,skip){const _na=NEED_AFTER;try{return gmSuggest0(code,outSel,inSel,cashM,E0,asked,skip)}finally{NEED_AFTER=_na}}
 function gmSuggest0(code,outSel,inSel,cashM,E0,asked,skip){skip=skip||{};const nm=id=>sn(id),join=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0]||'';
@@ -2227,21 +2265,33 @@ function gmSuggest0(code,outSel,inSel,cashM,E0,asked,skip){skip=skip||{};const n
     const g=hsGrade(id);return `our scouts have him as ${/^[aeiou]/i.test(ROLE(id,g))?'an':'a'} ${ROLE(id,g)}${top100(id)?', No. '+top100(id)+' in the game':''}`};
   const pool=roster(ME).filter(id=>!outSel.includes(id)&&P[id]&&!skip[id]&&!noAsk(id,code)&&(established(id)||P[id].fv)).map(id=>({id,g:gradeTo(id,code,true).g,f:established(id)?fillsNeed(id,code):0})).filter(x=>x.g>=38).sort((a,b)=>b.g-a.g).slice(0,45);
   /* a player the user asked about by name */
-  if(asked&&asked.length){const id=asked[0],E=evalTrade(code,outSel.concat([id]),inSel,cashM);
+  if(asked&&asked.length){const id=asked[0],E=evalTrade(code,outSel.concat([id]),inSel,cashM);if(E.verdict==='accept'||E.verdict==='counter')gmAct(`Add ${nm(id)}`,outSel.concat([id]),null);
     return E.verdict==='accept'?`${nm(id)}? Yes. Add him and we have a deal: ${why(id)}.`:E.verdict==='counter'?`${nm(id)} gets us close, ${why(id)}. I'd still need a small piece with him.`:(E.untouch&&E.untouch.length?`${nm(id)}? ${why(id).replace(/^./,ch=>ch.toUpperCase())}, but ${nm(E.untouch[0].x.id)} only moves for a better player than that.`:`${nm(id)} doesn't get it done; ${why(id)}, and that's not enough for what you're asking.`)}
   const ok=pool.filter(x=>evalTrade(code,outSel.concat([x.id]),inSel,cashM).verdict==='accept').sort((a,b)=>(a.g-6*a.f)-(b.g-6*b.f));
   if(E0.add){const i=ok.findIndex(x=>x.id===E0.add.id);if(i>0)ok.unshift(ok.splice(i,1)[0])}
-  if(E0.untouch&&E0.untouch.length){const u=E0.untouch[0].x.id;return ok.length?`${nm(u)} is not a player we move for a package of pieces. One better player coming back is the only way, and from your side that's ${nm(ok[0].id)}; ${why(ok[0].id)}.${ok[1]?' '+nm(ok[1].id)+' would open it too.':''}`:`${nm(u)} isn't moving. It would take a better player coming back, and with what's on the table I don't see that player in your system. ${want}Ask me about someone else on our roster.`}
+  if(E0.untouch&&E0.untouch.length){const u=E0.untouch[0].x.id;if(ok.length)gmAct(`Add ${nm(ok[0].id)}`,outSel.concat([ok[0].id]),null);
+    if(!ok.length){const T_=talkClub(code)||{},n=T_.un=(T_.un||0)+1,why=untouchable(u,code)||'',alt=gmAlt(code,outSel,inSel,cashM,E0,true),
+        whyT=/extended/.test(why)?'we just signed him for the long haul':/franchise/.test(why)?'he is the player we build the club around':/young core|their young/.test(why)?'he is young, he is good and we control him for years':/contender/.test(why)?'he is in the middle of a club that is trying to win':/top prospect/.test(why)?'he is the best player in our system':/reported/.test(why)?'I have told every club the same thing':'he is not a player we are moving',
+        altT=alt?` If it is ${P[alt.id].p?(pgrp(alt.id)==='RP'?'a reliever':'a starter'):'a '+(({C:'catcher',OF:'outfielder',SS:'shortstop',DH:'bat'})[pgrp(alt.id)]||'player at '+pgrp(alt.id))} you are after, I would talk about ${nm(alt.id)} for what you have offered: ${established(alt.id)?gmDesc(alt.id):gradeTo(alt.id,code,false).label}.`:'';
+      if(alt)gmAct(`Ask for ${nm(alt.id)} instead`,null,alt.i);
+      return [`${nm(u)} isn't moving. It would take a better player coming back, and with what's on the table I don't see that player in your system.${altT||' '+want+'Ask me about someone else on our roster.'}`,
+        `It is not the size of the offer. On ${nm(u)}: ${whyT}. Pieces do not change that; one player better than he is would.${altT}`,
+        `I do not want to waste your afternoon on ${nm(u)}, so let me tell you where I can do business. ${gmMarket(code,inSel)}`,
+        `Same answer on ${nm(u)}, and I mean it kindly.${altT||' Give me another name from our side and I will give you a real price.'}`][(n-1)%4]}
+    return ok.length?`${nm(u)} is not a player we move for a package of pieces. One better player coming back is the only way, and from your side that's ${nm(ok[0].id)}; ${why(ok[0].id)}.${ok[1]?' '+nm(ok[1].id)+' would open it too.':''}`:`${nm(u)} isn't moving. It would take a better player coming back, and with what's on the table I don't see that player in your system. ${want}Ask me about someone else on our roster.`}
   if(ok.length){const a=ok[0],b=ok.find(x=>x.id!==a.id&&(established(x.id)!==established(a.id)||Math.abs(x.g-a.g)>=2))||ok[1];
+    gmAct(`Add ${nm(a.id)}`,outSel.concat([a.id]),null);if(b)gmAct(`Add ${nm(b.id)} instead`,outSel.concat([b.id]),null);
     return `${want}Looking at your system and what's already on the table: add ${nm(a.id)} and I'd do it; ${why(a.id)}.${b?` If he's off limits, ${nm(b.id)} gets us there too.`:''}`}
   const near=pool.filter(x=>evalTrade(code,outSel.concat([x.id]),inSel,cashM).verdict==='counter').sort((a,b)=>b.g-a.g);
   if(E0.needMLB){const m=pool.filter(x=>established(x.id)&&P[x.id].proj.war>=1.5).sort((a,b)=>b.f-a.f||b.g-a.g)[0];return `${want}We're trying to win, so if ${nm(E0.mlbLead||E0.hOut.id)} goes I need a big leaguer back, not just prospects.${m?' '+nm(m.id)+' is the kind of player I mean: '+why(m.id)+'.':''}`}
   if(!E0.headOK&&E0.hOut&&E0.hOut.id){const top=pool[0];return `${want}The problem is the top of the deal. For ${nm(E0.hOut.id)} I need one player close to his level, and ${top?nm(top.id)+' is the one in your system who is; '+why(top.id):'I do not see him in your system'}. More small pieces won't do it.`}
+  if(near.length)gmAct(`Add ${nm(near[0].id)}`,outSel.concat([near[0].id]),null);
   if(near.length)return `${want}Nobody closes it alone, but ${nm(near[0].id)} gets us close; ${why(near[0].id)}. Him plus one more real piece.`;
   return `${want}Honestly, I don't see the match for ${inSel.length>1?'those players':nm(inSel[0])} in your system right now. You'd have to ask for less.`}
-function gmReply(text,code,outSel,inSel,cashM){
-  const key=talkKey(code,outSel,inSel,cashM);if(!UI.tTalk||UI.tTalk.key!==key)UI.tTalk={key,log:[],used:{},bonus:0,done:false};
-  const T=UI.tTalk;T.off=tNoOf(code);const tx=' '+text.toLowerCase()+' ',c=ctx(code),win=c.win,now=win==='allin'||win==='contend',a=ana(code),say=[],E0=evalTrade(code,outSel,inSel,cashM);
+function gmReply(text,code,outSel,inSel,cashM){const top=!GMACT;if(top)GMACT=[];
+  try{return gmReply1(text,code,outSel,inSel,cashM)}finally{if(top){if(UI.tTalk&&UI.tTalk.code===code)UI.tTalk.acts=GMACT;GMACT=null}}}
+function gmReply1(text,code,outSel,inSel,cashM){
+  const T=talkCarry(code,outSel,inSel,cashM),key=T.key,acts0=T.acts||[];T.off=tNoOf(code);const tx=' '+text.toLowerCase()+' ',c=ctx(code),win=c.win,now=win==='allin'||win==='contend',a=ana(code),say=[],E0=evalTrade(code,outSel,inSel,cashM);
   const named=ids=>ids.filter(id=>{const l=sn(id).toLowerCase();return l.length>=4&&tx.includes(l)});
   const best=(ids,f)=>ids.slice().sort((x,y)=>f(y)-f(x))[0];
   const theirs=inSel.filter(id=>established(id)||P[id].fv),mine=outSel.filter(id=>established(id)||P[id].fv);
@@ -2266,9 +2316,65 @@ function gmReply(text,code,outSel,inSel,cashM){
     if(off.length){T.off=T.off||{};off.forEach(id=>T.off[id]=1);save()}
     T._ask=cand.filter(id=>!(T.off&&T.off[id]));
     if(off.length){const q=(again?`I heard you: ${off.map(nm).join(' and ')} ${off.length>1?'are':'is'} out, and I will not bring ${off.length>1?'them':'him'} up again. `:`Understood, ${off.map(nm).join(' and ')} ${off.length>1?'are':'is'} off the table. `)+gmSay(T._ask);T.log.push({me:text,gm:q,q:1});return q}}
+  /* ===== Moves made in words (owner, 12/9: "we have to work hard on the GM trade logic back and forth"). The audit of 50 plain messages showed the GM ignoring
+     "ok deal", "I'll add a reliever", "I'll take on salary", "meet me in the middle", "who else would you move", "what do you think of my system".
+     Each is now read as what it is: a change to the offer (applied, then he answers the new offer), or a question with a real answer from his roster. ===== */
+  const join=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0]||'',words=tx.trim().split(/\s+/).length,isQ=/\?|what if|would you|how about|what about|could you|do you/.test(tx);
+  const push=(gm)=>{T.log.push({me:text,gm,q:1});return gm};
+  /* yes: he takes the way forward the GM just named */
+  if(words<=8&&/^\s*(ok(ay)?|fine|deal|done|yes|yep|yeah|sure|alright|all right|agreed|sold|sounds good|works for me|you got it|you have a deal|we have a deal|let'?s do (it|that)|i'?ll do (it|that)|do it|i can do that|that works)\b/.test(tx.trim())&&!isQ){
+    if(E0.verdict==='accept')return push('Then we have a deal as it stands. Send it over and I will call it in.');
+    if(acts0.length){const a=acts0[0];gmApply(code,a);return gmReact(code,a.l,text,acts0.length>1?`I will take that as "${a.l}". `:'')}}
+  /* "I'll add Wenninger", "take Senga out", "you keep Raleigh": the offer changes and he answers the new one */
+  {const addN=named(roster(ME).filter(id=>!outSel.includes(id)&&!lockedFA(id)));
+    if(addN.length&&!isQ&&(/\b(i'?ll|i will|i can|i could|i'?d|let me|we'?ll|we can|gonna|going to|willing to)\s+(also |even )?(add|include|throw in|put in|give you|send you|part with|toss in|offer)\b|\badding\b|^\s*(add|include|plus|throw in|and)\b|you can have\b/.test(tx))){
+      gmApply(code,{o:outSel.concat(addN)});return gmReact(code,'Added '+join(addN.map(nm)),text)}
+    const inO=named(outSel.concat(inSel));
+    if(inO.length&&/take .{0,40}\bout\b|\bremove\b|\bwithout\b|\bdrop\b|pull .{0,40}\b(out|back)\b|forget (about )?|leave .{0,40}\bout\b|\bminus\b|not including|\bkeep(ing)?\b|never ?mind/.test(tx)){
+      const o2=outSel.filter(id=>!inO.includes(id)),i2=inSel.filter(id=>!inO.includes(id));
+      if(o2.length+i2.length){gmApply(code,{o:o2,i:i2});return gmReact(code,'Took out '+join(inO.map(nm)),text)}}
+    /* a kind of player with no name: "I'll add a reliever", "what if I include a catcher" */
+    const KIND=[[/reliever|bullpen (arm|piece)|setup man|closer/,id=>pgrp(id)==='RP','reliever'],[/starter|starting pitcher|rotation (arm|piece)/,id=>pgrp(id)==='SP','starter'],[/catcher/,id=>pgrp(id)==='C','catcher'],[/outfielder/,id=>pgrp(id)==='OF','outfielder'],[/shortstop/,id=>pgrp(id)==='SS','shortstop'],[/infielder/,id=>['1B','2B','3B','SS'].includes(pgrp(id)),'infielder'],[/pitcher|\barm\b/,id=>!!P[id].p,'pitcher'],[/\bbat\b|hitter|position player/,id=>!P[id].p,'bat'],[/big leaguer|veteran|major leaguer|proven (player|piece)/,id=>established(id),'big leaguer'],[/prospect|minor leaguer|young (player|arm|bat)/,id=>!established(id)&&!!P[id].fv,'prospect']];
+    const kd=!addN.length&&inSel.length&&/\b(add|adding|include|including|throw in|toss in|give you|send you|part with|put in)\b/.test(tx)&&!/\bcash\b|money|salary/.test(tx)?KIND.find(k=>k[0].test(tx)):null;
+    if(kd&&E0.verdict!=='accept'&&E0.verdict!=='locked'){const pool=roster(ME).filter(id=>!outSel.includes(id)&&P[id]&&kd[1](id)&&!(T.off&&T.off[id])&&!lockedFA(id)&&!noAsk(id,code)&&(established(id)||P[id].fv)).map(id=>({id,g:gradeTo(id,code,true).g})).filter(x=>x.g>=36).sort((a,b)=>b.g-a.g).slice(0,18),
+        vs=pool.map(x=>({x,v:gmV(code,outSel.concat([x.id]),inSel,cashM,E0)})),ok=vs.filter(y=>y.v==='accept').map(y=>y.x).sort((a,b)=>a.g-b.g),nr=vs.filter(y=>y.v==='counter').map(y=>y.x);
+      const an=/^[aeiou]/i.test(kd[2])?'an':'a';let gm;
+      if(ok.length){gmAct(`Add ${nm(ok[0].id)}`,outSel.concat([ok[0].id]),null);if(ok[1])gmAct(`Add ${nm(ok[1].id)} instead`,outSel.concat([ok[1].id]),null);
+        gm=`${an==='an'?'An':'A'} ${kd[2]} can do it, depending on which one. ${nm(ok[0].id)} gets it done: ${gmWhy(ok[0].id,code)}.${ok[1]?` ${nm(ok[1].id)} would too.`:''}${pool[0]&&pool[0].id!==ok[0].id&&!ok.some(x=>x.id===pool[0].id)?'':''}`}
+      else if(nr.length&&E0.verdict==='reject'){gmAct(`Add ${nm(nr[0].id)}`,outSel.concat([nr[0].id]),null);gm=`${an==='an'?'An':'A'} ${kd[2]} helps, but none of yours closes it alone. The one I like best is ${nm(nr[0].id)}: ${gmWhy(nr[0].id,code)}. With him in it we are close, and it would take one more piece.`}
+      else gm=`I went through your ${kd[2]}s${pool.length?` (${join(pool.slice(0,3).map(x=>nm(x.id)))})`:''} and none of them changes my answer. `+((E0.untouch&&E0.untouch.length)?gmSuggest(code,outSel,inSel,cashM,E0,[],T.off):gmTurn(T,code,outSel,inSel,cashM,E0,'',['add','near','pair','fewer','solo','drop']));
+      return push(gm)}}
+  /* "I'll take on salary": he looks for a contract on HIS books that he would like to move, and says what taking it is worth */
+  if(/take on|absorb|take back|take (his|a|the|their|your|some|that|any|more) (bad |dead |big |of the )?(contract|salary|money|deal)|bad contract|off your (hands|books)|salary relief/.test(tx)&&!theirs.some(id=>dumpOf(id,code)||(intelOf(id)&&intelOf(id).dump))&&E0.verdict!=='locked'){
+    const M0=v=>'$'+Math.round(v/1e6)+'M',bad=roster(code).filter(id=>P[id]&&established(id)&&!inSel.includes(id)&&remGuar(id)>=8e6&&(dumpOf(id,code)||gradeTo(id,code,false).burden>.3)).sort((x,y)=>remGuar(y)-remGuar(x)).slice(0,4);let gm;
+    if(!bad.length)gm=`I appreciate it, but we do not have a contract we are trying to get out from under, so taking on money does not buy you anything with us. This one comes down to the players.`;
+    else if(E0.verdict==='accept')gm=`You do not need to. This works as it stands. If you want ${nm(bad[0])} and the ${M0(remGuar(bad[0]))} he is owed anyway, tell me and I will make it easier on you somewhere else.`;
+    else{const hitB=bad.find(b=>gmV(code,outSel,inSel.concat([b]),cashM,E0)==='accept'),b=hitB||bad[0],yrs=ctrl(b).length;
+      if(hitB){gmAct(`Take ${nm(b)} too`,null,inSel.concat([b]));gm=`Now that is worth something to me. ${nm(b)} is owed ${M0(remGuar(b))} over ${yrs} more year${yrs===1?'':'s'}, and that is more than he gives us. Take him along with ${join(inSel.map(nm))||'the rest'} and I would do this as it stands.`}
+      else if(E0.untouch&&E0.untouch.length)gm=`Taking ${nm(b)} off our books would help us (${M0(remGuar(b))} owed), but it does not put ${nm(E0.untouch[0].x.id)} in play. Money does not move him.`;
+      else{gmAct(`Take ${nm(b)} too`,null,inSel.concat([b]));gm=`It helps. ${nm(b)} is the one I would move: ${M0(remGuar(b))} owed over ${yrs} more year${yrs===1?'':'s'}. Taking him closes some of the gap, not all of it${E0.needMLB?', because I still need a big leaguer back':!E0.headOK?', because the top of your side is still short':''}. Put him in and I will tell you exactly what is left.`}}
+    return push(gm)}
+  /* "that's too much / meet me in the middle": he cannot cut a player in half, so he gives the real smaller versions */
+  if(/too much|too high|too steep|too rich|overpay|meet (me )?(in the middle|half ?way)|in the middle|half ?way|come down|lower (your|the) (price|ask)|be reasonable|split the difference|asking (for )?(a lot|too)|for less|cheaper|that'?s steep/.test(tx)&&inSel.length&&E0.verdict!=='accept'&&E0.verdict!=='locked'){
+    T.ease=(T.ease||0)+1;const alt=gmAlt(code,outSel,inSel,cashM,E0),lead=['I hear you. I cannot send you half of a player, so here is how this gets smaller. ','Fair. Let me find the middle in players, since that is the only place it exists. ','I would rather make a smaller deal than no deal. '][(T.ease-1)%3];
+    let gm=(E0.untouch&&E0.untouch.length)?lead+gmSuggest(code,outSel,inSel,cashM,E0,[],T.off):gmTurn(T,code,outSel,inSel,cashM,E0,lead,['fewer','solo','drop','add','eat','pair','near']);
+    if(alt&&!(E0.untouch&&E0.untouch.length)&&!T.said['alt:'+alt.id]){T.said['alt:'+alt.id]=1;gmAct(`Ask for ${nm(alt.id)} instead`,null,alt.i);gm+=` Or go the other way: if ${nm(alt.top)} costs more than you want to pay, what you have on the table gets you ${nm(alt.id)} today (${established(alt.id)?gmDesc(alt.id):gradeTo(alt.id,code,false).label}).`}
+    return push(gm)}
+  /* "who else would you move / is anyone untouchable" */
+  if(/who else (are|is|would|will|can|could|do|might) (you|they)|who('?s| is| are) (available|on the block|untouchable|off limits|for sale)|any(one|body) (untouchable|off limits|available|on the block)|\buntouchables?\b|off[- ]limits|on the block|\bshopping\b|willing to (move|trade|deal|sell)|who can i (get|have|ask)|who would you (move|trade|deal|sell)|what are you (selling|moving)|who are you (selling|moving|trading)/.test(tx)&&!named(theirs).length){
+    return push(gmMarket(code,inSel))}
+  /* "what do you think of my system" */
+  if(/my (farm|system|prospects|minor leaguers|organization|org)\b|which of my|any(one| of my guys) you like|who do you like (in|on|from) my/.test(tx)&&!named(roster(ME)).length){
+    const pool=roster(ME).filter(id=>!outSel.includes(id)&&P[id]&&P[id].fv&&!established(id)).map(id=>({id,g:gradeTo(id,code,true).g,no:!!noAsk(id,code)||!!(T.off&&T.off[id])})).sort((a,b)=>b.g-a.g),like=pool.filter(x=>!x.no).slice(0,4),no=pool.filter(x=>x.no&&x.g>=(like[0]?like[0].g:50)).slice(0,2);
+    let gm=like.length?`There are players in it I like. ${like.slice(0,3).map(x=>`${nm(x.id)} (${gradeTo(x.id,code,true).label})`).join(', ')}${like[3]?', and '+nm(like[3].id)+' after them':''} are the ones my scouts bring up.${no.length?` I know better than to ask about ${join(no.map(x=>nm(x.id)))}.`:''}`:`Honestly, it is thin for what I need. I would be looking at your big-league roster.`;
+    if(inSel.length&&E0.verdict!=='accept'&&!(E0.untouch&&E0.untouch.length))gm+=' For this deal: '+gmTurn(T,code,outSel,inSel,cashM,E0,'',['add','near','pair']);
+    return push(gm)}
+  /* "two lesser prospects instead of my top guy" */
+  if(/two (lesser|smaller|lower|other|more|mid)|couple (of )?(lesser|smaller|lower|other|mid)|a pair of|instead of (my |our )?(top|best|no\.? ?1|number one)|lesser (prospects?|pieces?|players?)|quantity/.test(tx)&&inSel.length&&E0.verdict!=='accept'&&!(E0.untouch&&E0.untouch.length)){
+    const q=gmTurn(T,code,outSel,inSel,cashM,E0,E0.add2?'Two can do it if they are the right two. ':'Two lesser pieces do not add up to one real one for me. After the lead piece, depth barely moves my answer. ',['pair','near','add']);return push(q)}
   /* "Five for one? No thanks": the objection is the size of the package, so he answers THAT, with the smallest deal he would do (owner, 11/27: the GM
      answered with another name to add). A plain no gets the structural alternatives first, never another player to pile on. */
-  if(/\b(\d|two|three|four|five|six|seven)\s*(-|\s)?(for|4)(-|\s)?\s*(1|one|2|two)\b|too many|that'?s a lot|too much|so many|quantity|whole (farm|system)|gutting|the house/.test(tx)){
+  if(/\b(\d|two|three|four|five|six|seven)\s*(-|\s)?(for|4)(-|\s)?\s*(1|one|2|two)\b|too many|that'?s a lot of (players|pieces|guys)|so many|whole (farm|system)|gutting|the house/.test(tx)){
     const n=outSel.length+(E0.add?1:0);const q=gmSay([],`You are right that ${n>2?n:'that'} is a lot of players for ${inSel.length===1?nm(inSel[0]):'what you are asking for'}. `,['fewer','solo','drop','whymany']);T.log.push({me:text,gm:q,q:1});return q}
   if(/^\s*(no|nope|pass|no thanks|no thank you|not happening|not doing that|no deal|no way|hard pass|forget it)\b[\s.!]*$/.test(tx.trim())||/\bno thanks\b|\bnot doing that\b|\bnot happening\b/.test(tx)){
     /* a plain no to a player he just asked for takes that player off the table with this club for good (owner, 11/29) */
@@ -2284,11 +2390,11 @@ function gmReply(text,code,outSel,inSel,cashM){
     const q=gmSay(T._ask);T.log.push({me:text,gm:q,q:1});return q}
   /* health of their player */
   /* money talk: eat / retain / pay down / kick in / cash considerations. A question with a real answer, so it does not use up a reply. */
-  if(/\beat(ing)?\b|retain|pay(ing)? (down|part|some|half)|kick(ing)? in|cash considerations|send (cash|money)|cover (some|part|half)|offset/.test(tx)){let gm;const M0=v=>'$'+Math.round(v/1e6)+'M';
+  if(/\beat(ing)?\b|retain|pay(ing)? (down|part|some|half)|kick(ing)? in|cash considerations|\bcash\b|send (you )?(cash|money)|cover (some|part|half)|offset/.test(tx)){let gm;const M0=v=>'$'+Math.round(v/1e6)+'M';
     if(E0.verdict==='accept')gm=cashM>0?`With the ${M0(cashM*1e6)} you are sending, this works for us as it stands.`:`You do not need to send money. This works for us as it stands.`;
-    else if(E0.eat)gm=`Now we are talking. ${nm(E0.eat.id)} is owed ${M0(E0.eat.rem)} and that is more than he gives us. Pay down ${M0(E0.eat.m*1e6)} of it and we have a deal. Put it in the cash box.`;
+    else if(E0.eat&&(gmAct(`Pay down ${M0(E0.eat.m*1e6)}`,null,null,(cashM||0)+E0.eat.m),1))gm=`Now we are talking. ${nm(E0.eat.id)} is owed ${M0(E0.eat.rem)} and that is more than he gives us. Pay down ${M0(E0.eat.m*1e6)} of it and we have a deal. Put it in the cash box.`;
     else if(E0.dump&&E0.dump.length)gm=`The money is the point for us here: we are trying to get out from under ${nm(E0.dump[0].id)}. We are not sending cash along with him, but we will take some salary back.`;
-    else{const big=mine.filter(id=>established(id)&&remGuar(id)>=8e6).sort((a,b)=>remGuar(b)-remGuar(a))[0];gm=big?`Money is not what is holding this up. Even if you paid down ${nm(big)}, we would still be short on talent.`:`There is no contract in this deal for you to pay down. This one comes down to the players.`}
+    else{const big=mine.filter(id=>established(id)&&remGuar(id)>=8e6).sort((a,b)=>remGuar(b)-remGuar(a))[0];gm=big?`Money is not what is holding this up. Even if you paid down ${nm(big)}, we would still be short on talent.`:`Cash is not what I am short of, and there is no contract in this deal for you to pay down. This one comes down to the players.`}
     T.log.push({me:text,gm,q:1});return gm}
   if(/injur|hurt|health|medical|\bil\b|surger|elbow|shoulder|fragile|durab|banged|missed time|tommy john/.test(tx)){const id=their(x=>(scout(x).inj||{r:0}).r);
     if(id){const s=scout(id),I=s.inj;
@@ -2323,10 +2429,11 @@ function gmReply(text,code,outSel,inSel,cashM){
   {const re=/bounce[- ]?back|down year|bad year|off year|\brisk|slump|struggl|if he (does not|doesn't|doesnt|can't|cannot)|bad contract|stuck with/;
    if(re.test(tx)){const cand=theirs.filter(established),t=nearTo(cand,re)||(cand.length?best(cand,id=>remGuar(id)):null);
     if(t){const pj=P[t].proj,wh=pj.wh||[],w26=wh[wh.length-1],w25=wh[wh.length-2],rem=remGuar(t),yrs=ctrl(t).length,ag=Math.floor(P[t].age||0),down=w26!=null&&(w26<=pj.war-1||(w25!=null&&w26<=w25-1.5));
-      if(down&&rem>=5e7)hit('risk',.05,`I won't pretend there is no risk. ${nm(t)} was worth ${w26.toFixed(1)} WAR in 2026${w25!=null&&w25>w26?', down from '+w25.toFixed(1):''}, and he is owed ${M0(rem)} over ${yrs} more year${yrs===1?'':'s'}. That is part of why I am listening.`);
-      else if(down)hit('risk',.02,`2026 was a step back for ${nm(t)}, ${w26.toFixed(1)} WAR. We expect more from him, but I understand the worry.`);
-      else if(rem>=1e8&&ag>=30)hit('risk',.02,`Any deal that runs ${yrs} more years on a ${ag}-year-old carries risk, I agree. But ${nm(t)} ${w26!=null?'was worth '+w26.toFixed(1)+' WAR in 2026':'is producing'}, so he is not a bounce-back case today.`);
-      else hit('riskx',0,`I understand the concern, but ${nm(t)} ${w26!=null?'was worth '+w26.toFixed(1)+' WAR in 2026':'is producing'}. I don't see him as a risk we need to get out from under.`)}}}
+      const l26=line26(t).split(' · ').slice(0,2).join(', '),did=l26?`${nm(t)} ${P[t].p?'had a':'hit'} ${l26} in 2026`:`2026 was a down year for ${nm(t)}`;
+      if(down&&rem>=5e7)hit('risk',.05,`I won't pretend there is no risk. ${did}${w25!=null&&w25>w26+1.5?', a long way from the year before':''}, and he is owed ${M0(rem)} over ${yrs} more year${yrs===1?'':'s'}. That is part of why I am listening.`);
+      else if(down)hit('risk',.02,`2026 was a step back: ${did}. We expect more from him, but I understand the worry.`);
+      else if(rem>=1e8&&ag>=30)hit('risk',.02,`Any deal that runs ${yrs} more years on a ${ag}-year-old carries risk, I agree. But ${did}, so he is not a bounce-back case today.`);
+      else hit('riskx',0,`I understand the concern, but ${did}. I don't see him as a risk we need to get out from under.`)}}}
   /* flexibility: where a player can play, and what the deal does to their roster */
   {const re=/flexib|versatil|play (him|them) at|move (him|them) to|\b1b\b|first base|\bdh\b|utility|multiple positions|options/;
    if(re.test(tx)){const t=nearTo(theirs.filter(established),/play (him|them) at|move (him|them) to|\b1b\b|first base|\bdh\b/),mv=mine.filter(id=>established(id)&&String(P[id].pos||'').includes('/'))[0];
@@ -2356,7 +2463,7 @@ function gmReply(text,code,outSel,inSel,cashM){
   /* age and decline of their player */
   if(/\bold\b|\bage\b|aging|declin|past his prime|slowing|washed|over the hill|on the way down|getting older|years old|\b3[2-9]\b/.test(tx)){const t=their(id=>(P[id].age||0)+(scout(id).trend===-1?5:0));
     if(t){const s=scout(t),ag=P[t].age||0;
-      if(s.trend===-1&&ag>=30)hit('age',.05,`${nm(t)} is ${Math.floor(ag)} and his WAR has dropped two years running. I see the same curve you do.`);
+      if(s.trend===-1&&ag>=30)hit('age',.05,`${nm(t)} is ${Math.floor(ag)} and his production has dropped two years running. I see the same curve you do.`);
       else if(ag>=33)hit('age',.03,`He's ${Math.floor(ag)}. I know which way that goes, even if it hasn't shown up yet.`);
       else hit('agex',-.01,`${nm(t)} is ${Math.floor(ag)||'young'}${s.trend===1?' and still getting better':' and in his prime'}. Age is the reason he costs this much.`)}}
   /* prospect upside */
@@ -2386,20 +2493,22 @@ function gmReply(text,code,outSel,inSel,cashM){
   /* where that leaves the deal */
   const E=evalTrade(code,outSel,inSel,cashM);let end;
   if(E.verdict==='locked')end="The rules don't allow this one, though, so it is out of my hands.";
-  else if(E.untouch&&E.untouch.length)end=`But ${nm(E.untouch[0].x.id)} isn't moving. Only a better player coming back changes that.`;
+  else if(E.untouch&&E.untouch.length){T.en=(T.en||0)+1;const u=nm(E.untouch[0].x.id);end=[`But ${u} isn't moving. Only a better player coming back changes that.`,`That does not put ${u} in play, though. It is one better player for him, or it is someone else on our roster.`,`On ${u} my answer is the same. Ask me who I would move and we can get somewhere.`][(T.en-1)%3]}
   else if(E.verdict==='accept')end=E0.verdict==='accept'?'We already had a deal.':"Alright. You've made your case. We can do this.";
-  else if(E.needMLB)end=`I still need big-league help back if ${nm(E.mlbLead||E.hOut.id)} leaves. We're trying to win.`;
+  else if(E.needMLB){T.en=(T.en||0)+1;const u=nm(E.mlbLead||E.hOut.id),m=roster(ME).filter(id=>!outSel.includes(id)&&established(id)&&P[id].proj.war>=1.5&&!noAsk(id,code)&&!(T.off&&T.off[id])).sort((a,b)=>fillsNeed(b,code)-fillsNeed(a,code)||gradeTo(b,code,true).g-gradeTo(a,code,true).g)[0];if(m)gmAct(`Add ${nm(m)}`,outSel.concat([m]),null);
+    end=[`I still need big-league help back if ${u} leaves. We're trying to win.`,`It comes back to this: ${u} plays for us every day, and prospects do not replace him this year.${m?` ${nm(m)} is the kind of player I mean.`:''}`,`Same sticking point: somebody who helps us win right away has to come back for ${u}.${m?` Start with ${nm(m)} and we can talk about the rest.`:''}`][(T.en-1)%3]}
   else if(!E.headOK&&E.hOut.id)end=`${delta>=.06?'Those are fair points and they count with me. ':delta>0?'That is a fair point and it counts with me. ':''}Where I am stuck is the top of the deal: ${nm(E.hOut.id)} is the best player in it, and ${E.hIn.id?nm(E.hIn.id)+' is a good player but not in his class':'nothing coming back is in his class'}. ${E.add&&E.add.id?'Someone like '+nm(E.add.id)+' at the front of your side would get us there.':'Put a piece closer to him at the front of your side and we can keep going.'}`;
-  else if(E.verdict==='counter')end=delta>0?"That gets us closer. I still need a little more in the deal.":"We're close. One more piece would do it.";
+  else if(E.verdict==='counter'){const ad=E.add&&E.add.id&&!(T.off&&T.off[E.add.id])?E.add.id:null;if(ad)gmAct(`Add ${nm(ad)}`,outSel.concat([ad]),null);end=(delta>0?"That gets us closer. ":"We're close. ")+(ad?`Add ${nm(ad)} and it is done.`:'One more piece would do it.')}
   else end=delta>0?"I'll give you the point. We're still a real piece apart.":"I appreciate the case, but we are still well apart on the players.";
-  if(T.log.filter(l=>!l.q).length>=2&&E.verdict!=='accept'){T.done=true;end+=' That is as far as I can go on the argument alone. Change the offer and I will look at it again.'}
+  if(T.bonus>=.12&&delta>0&&E.verdict!=='accept')end+=' That is as far as talk moves me. The rest has to come from the offer.';
   const gm=say.join(' ')+' '+end;T.log.push({me:text,gm,up:delta>0});return gm}
-function gmTalkHTML(E,code,outSel,inSel,cashM){if(E.verdict==='locked')return '';const T=talkFor(code,outSel,inSel,cashM),log=T?T.log:[];
+function gmTalkHTML(E,code,outSel,inSel,cashM){if(E.verdict==='locked')return '';const T=talkClub(code),log=T?T.log:[],live=T&&T.key===talkKey(code,outSel,inSel,cashM),acts=live&&E.verdict!=='accept'?(T.acts||[]):[];
   if(E.verdict==='accept'&&!log.length)return '';
-  return `<div class="gmtalk"><div class="subh">Make your case</div>
-    ${log.map(l=>`<div class="say me"><b>You:</b> ${esc(l.me)}</div><div class="say gm"><b>${esc(tnm(code))} GM:</b> ${esc(l.gm)}</div>`).join('')}
-    ${T&&T.done||E.verdict==='accept'?'':`<textarea id="gmSay" maxlength="300" rows="2" placeholder="Make a point, or ask: who do you want from my side?" aria-label="Your reply to the ${esc(tnm(code))} GM"></textarea>
-    <div class="dact" style="margin-top:6px;justify-content:space-between;align-items:center"><span class="hint" style="flex:1;min-width:0">He checks what you say against the numbers. A true point can tip a close deal. ${3-log.length} repl${3-log.length===1?'y':'ies'} left.</span><button class="btn primary" type="button" data-act="gmsay">Send</button></div>`}</div>`}
+  return `<div class="gmtalk"><div class="subh">Talk to the GM</div>
+    ${log.slice(-14).map(l=>l.sys?`<div class="hint" style="text-align:center;margin:6px 0">${esc(l.sys)}</div>`:`<div class="say me">${l.act?`<i>${esc(l.me)}</i>`:`<b>You:</b> ${esc(l.me)}`}</div><div class="say gm"><b>${esc(tnm(code))} GM:</b> ${esc(l.gm)}</div>`).join('')}
+    ${acts.length?`<div class="filters" style="margin:6px 0 0">${acts.map((a,i)=>`<button class="btn sm" type="button" data-gmact="${i}">${esc(a.l)}</button>`).join('')}</div>`:''}
+    ${T&&T.done&&live||E.verdict==='accept'?'':`<textarea id="gmSay" maxlength="300" rows="2" placeholder="Talk to him: make a point, ask who he wants, say &quot;I'll add ...&quot; or &quot;ok, deal&quot;" aria-label="Your reply to the ${esc(tnm(code))} GM"></textarea>
+    <div class="dact" style="margin-top:6px;justify-content:space-between;align-items:center"><span class="hint" style="flex:1;min-width:0">He answers what you say and checks it against the numbers. A true point can tip a close deal. Tap a button above to make that change to the offer.</span><button class="btn primary" type="button" data-act="gmsay">Send</button></div>`}</div>`}
 /* untouchable to the club that holds him */
 function untouchable(id,code){const p=P[id],c=ctx(code),gp=pgrp(id),it=intelOf(id);
   if(it&&it.status==='untouchable'&&intelOn(it))return 'reported untouchable';
@@ -2616,6 +2725,33 @@ function faSuitors(id){
     const gain=w-best;if(gain<.5)continue;
     out.push({code,score:gain+(teamReady(code)?1:0)+room/50e6+fillsNeed(id,code)})}
   return out.sort((a,b)=>b.score-a.score)}
+/* ===== Agents are not all alike (owner, 12/9: "Not every agent can act arrogant like Scott Boras"). Four manners, none named after a real person:
+   hard (opens high, quotes comparable deals, waits, does not name his other clubs), straight (a real number early), closer (would rather sign this week),
+   player (takes everything to the player). Stars are more often with a hard bargainer; most players are not. The player himself has ONE thing he cares
+   about most (money, years, winning, a job, where he plays, a way back to the market), and the contract terms that match it are worth more to him.
+   The manner changes how he opens, how fast he moves and how he talks; it never changes what the player is worth. ===== */
+const AG_STY={hard:{n:'drives a hard bargain',open:1.09,k:.7,d:'Opens high, leans on comparable contracts, is willing to wait, and will not name the other clubs.'},
+  straight:{n:'a straight shooter',open:1.03,k:1.2,d:'Gives a real number early and expects the same from you.'},
+  closer:{n:'likes to get deals done',open:1.045,k:1.1,d:'Would rather sign this week than wait out the market.'},
+  player:{n:'takes everything to the player',open:1.05,k:1,d:'What the player cares about decides it, more than the last dollar.'}};
+function agentOf(id){const p=P[id],r=hashN(p.n+'|ag')%100,q=hashN(p.n+'|pri')%100,w=faW(id)||0,age=p.age||30,wh=p.proj&&p.proj.wh,down=!!(wh&&wh[4]!=null&&wh[3]!=null&&wh[4]<wh[3]-1.2);
+  const cut=w>=3.5?[34,64,78]:w>=1.5?[14,52,76]:[5,45,80],sty=r<cut[0]?'hard':r<cut[1]?'straight':r<cut[2]?'closer':'player';
+  let pri=age>=33?(q<48?'years':q<70?'win':q<86?'home':'money'):(age<=28||down)?(q<40?'flex':q<68?'money':q<84?'win':'role'):(q<34?'money':q<55?'years':q<72?'win':q<86?'home':'role');
+  if(w<1&&pri==='money')pri='role';return {sty,pri}}
+function agentPri(id,Y){const p=P[id],A=agentOf(id),age=Math.floor(p.age||30),like=((hashN(p.n+ME)%7)-3)<0,job=p.p?(pgrp(id)==='SP'?'a rotation spot that is his':'the late innings'):'everyday at-bats';
+  return ({money:`What matters to him is the size of the guarantee. Sell me on anything else and he will still ask what the total is.`,
+    years:`Security. At ${age} he wants the years guaranteed, and he would take a little less per year to get them.`,
+    win:`He wants to play in October. A club that can show him it is built to win gets a little off the price.`,
+    role:`He wants to know the job is his: ${job}. Promise him that and the money gets easier.`,
+    home:like?`Where he plays matters to him and to his family, and he likes ${D.teams[ME].name}. That is worth a little to you.`:`Where he plays matters to him and to his family, and ${D.teams[ME].name} was not the first place on his list. A no-trade clause would mean a lot to him.`,
+    flex:`He is betting on himself. A way back to the market, an opt-out, is worth more to him than to most players.`})[A.pri]}
+/* what the terms in the notes are worth to him, as a multiplier on the offer: opt-outs, a no-trade clause, a signing bonus (paid whatever a lockout does
+   to the season), incentives for a player with an injury file */
+function termK(id,c,mode){const n=String(c.notes||''),A=mode==='ext'?{pri:''}:agentOf(id),opts=Math.min(2,(n.match(/opt[- ]?outs?|player option/gi)||[]).length);let k=1+(A.pri==='flex'?.06:.04)*opts;
+  if(/no[- ]?trade|\bntc\b/i.test(n))k+=(A.pri==='home'||A.pri==='years')?.025:.015;
+  if(c.total>0&&(c.bonus||0)/c.total>=.1)k+=.01;
+  if(/incentiv|escalator|performance bonus|bonus(es)? for|games started|plate appearances|innings pitched/i.test(n)){const I=scout(id).inj;if(I&&I.r>=1.5)k+=.02}
+  return k}
 function agentEval(id,c,mode){
   const p=P[id],T=c.total*1e6,Y=c.years,notes=[];let need,my,askAAV;
   if(mode==='ext'){
@@ -2632,16 +2768,16 @@ function agentEval(id,c,mode){
     if(star)notes.push(`Top-of-market player: +${Math.round(star*100)}% over the median`);
     notes.push(n?`Bidding war: ${n} other team${n>1?'s have':' has'} the payroll room and a need (${su.slice(0,4).map(s=>D.teams[s.code].name).join(', ')}${n>4?'…':''}); you have to beat their offers`:'Thin market: no other team has both the room and a need, so his camp will come down');
     if(interest)notes.push(interest>0?`Wants ${Math.round(interest*100)}% more to pick the ${MEN()}`:`Likes the ${MEN()}: will take ${Math.round(-interest*100)}% less`);
-    need=ask+Math.max(0,Y-my)*askAAV*.6;
-    if(Y>my)notes.push(`Extra years past ${my} need about ${M1(askAAV*.6)} each`);
+    const xk=({years:.5,money:.66})[agentOf(id).pri]||.6;need=ask+Math.max(0,Y-my)*askAAV*xk;
+    if(Y>my)notes.push(`Extra years past ${my} need about ${M1(askAAV*xk)} each`);
     if(Y<my){/* shorter deal (Tucker 4/$240M with LAD, Bichette 3/$126M with NYM): he gets back to free agency sooner, so he takes less guaranteed money but wants a higher AAV.
        Younger players value the early exit more; a hot market resists short deals (another club will give him the years). */
       const d=my-Y,age=p.age||30,prem=age<=30?.10:age<=33?.07:.04,gl=n>=4?.12:n>=1?.15:.18;
       need=Math.max(askAAV*Y*Math.min(1.6,1+prem*d),ask*Math.max(.2,1-gl*d));
       notes.push(`${Y} yr instead of ${my}: he'd want about ${M1(need/Y)} a year (vs ${M1(askAAV)} over ${my}), less guaranteed money but a higher AAV`)}
   }
-  let eff=T;
-  const opts=((c.notes||'').match(/opt/gi)||[]).length;if(opts){eff+=T*.04*Math.min(2,opts);notes.push('Opt-out adds value for him')}
+  const tk=termK(id,c,mode);let eff=T*tk;
+  if(tk>1.001)notes.push(`The terms in the notes are worth about ${Math.round((tk-1)*100)}% to him`);
   const defShare=c.total?c.deferred/c.total:0;
   let verdict;const ratio=eff/need;
   if(defShare>.5){verdict='reject';notes.unshift('Will not take more than half of the money deferred')}
@@ -2655,36 +2791,40 @@ function negotiate(id,c,mode,peek){
   const A=agentEval(id,c,mode),key=ME+'|'+mode+'|'+id;
   const n=mode==='ext'?-1:faSuitors(id).length;
   const fl=mode==='ext'?.88:n>=5?.93:n>=3?.91:n>=1?.88:.84;
-  const st=UI.neg[key]||(UI.neg[key]={f:mode==='ext'?1.03:1.05,f0:mode==='ext'?1.03:1.05,fl,rounds:0,last:0});
+  const AG=mode==='ext'?null:agentOf(id),SY=AG?AG_STY[AG.sty]:{open:1.03,k:1},f00=mode==='ext'?1.03:SY.open;
+  const st=UI.neg[key]||(UI.neg[key]={f:f00,f0:f00,fl,rounds:0,last:0});
   if(!peek)st.rounds++;const r=A.ratio,defBad=c.total&&c.deferred/c.total>.5;
-  const opts=Math.min(2,((c.notes||'').match(/opt/gi)||[]).length);
+  const tk=termK(id,c,mode),sty=AG?AG.sty:'straight',pick=(k,arr)=>{st.rot=st.rot||{};const i=(st.rot[k]||0)%arr.length;if(!peek)st.rot[k]=(st.rot[k]||0)+1;return arr[peek?Math.max(0,i-1):i]};
   const quote=f=>{const Yc=c.years;const need=agentEval(id,{...c,years:Yc,total:0},mode).need;
-    return {years:Yc,total:Math.ceil(need*f/(1+.04*opts)/1e6*2)/2}};
+    return {years:Yc,total:Math.ceil(need*f/tk/1e6*2)/2}};
   if(c.deferred>c.total)return {A,verdict:'invalid',tag:'NOT VALID',vc:'bad',say:'Deferred money cannot exceed the total.',st};
-  if(!defBad&&(r>=st.f*.995||(r>=st.fl&&st.f-r<.03))){const meet=r<st.f*.995;st.f=Math.min(st.f,r);return {A,verdict:'accept',tag:'ACCEPTED',vc:'good',say:meet?'"We can meet you there. Deal."':'"We have a deal."',st}}
-  let k=r>=st.fl?.5:r>=st.fl*.88?.35:r>=st.fl*.75?.2:.08,back=false;
+  if(!defBad&&(r>=st.f*.995||(r>=st.fl&&st.f-r<.03))){const meet=r<st.f*.995;st.f=Math.min(st.f,r);return {A,verdict:'accept',tag:'ACCEPTED',vc:'good',say:meet?({hard:'"You got there. We have a deal."',straight:'"We can meet you there. Deal."',closer:'"Close enough. Done. I will call him right now."',player:'"I took it to him and he said yes. We can meet you there."'})[sty]:({hard:'"We have a deal. He earned every dollar of it."',straight:'"We have a deal. Good doing business with you."',closer:'"Done. I will call him now."',player:'"He says yes. We have a deal."'})[sty],st}}
+  let k=(r>=st.fl?.5:r>=st.fl*.88?.35:r>=st.fl*.75?.2:.08)*SY.k,back=false;
   if(defBad)k=0;if(!peek&&st.last&&r<st.last-.005){k=0;back=true}if(peek)k=0;
   st.f=Math.max(st.fl,st.f-(st.f-r)*k);st.last=Math.max(st.last,r);
   const q=quote(st.f);let t=`${q.years} yr / $${q.total}M`;let tag,vc,say;
-  if(mode!=='ext'&&c.years<A.my){const Yl=A.my,need=agentEval(id,{...c,years:Yl,total:0},mode).need;t+=` (or ${Yl} yr / $${Math.ceil(need*st.f/(1+.04*opts)/1e6*2)/2}M)`}
+  if(mode!=='ext'&&c.years<A.my){const Yl=A.my,need=agentEval(id,{...c,years:Yl,total:0},mode).need;t+=` (or ${Yl} yr / $${Math.ceil(need*st.f/termK(id,{...c,years:Yl},mode)/1e6*2)/2}M)`}
   if(defBad){tag='COUNTER';vc='warn';say=`"He won't take more than half of it deferred. Same money, less deferred, and we can talk. We're at ${t}."`}
   else if(back){tag='COUNTER';vc='warn';say=`"You went down from your last offer. Our number stays at ${t}."`}
-  else if(st.f<=st.fl+.001&&r>=st.fl*.85){tag='FINAL OFFER';vc='warn';say=`"That's as low as we go. ${t}, or he signs somewhere else."`}
-  else if(r>=st.fl*.95||st.f-r<.08){tag='CLOSE';vc='warn';say=`"We're close. Get to ${t} and we're done."`}
-  else if(r>=st.fl*.78){tag='COUNTER';vc='warn';say=st.rounds>1?`"We came down, but you're still light. We'd do ${t}."`:`"You're light. We'd do ${t}."`}
-  else{tag='NOT INTERESTED';vc='bad';say=`"We're not interested at that number. If you're serious, it's ${t}."`}
+  else if(st.f<=st.fl+.001&&r>=st.fl*.85){tag='FINAL OFFER';vc='warn';say='"'+({hard:`That is the number. ${t}, or he ${n>0?'signs somewhere else':'waits'}.`,straight:`I am at the bottom, and I am telling you so: ${t}.`,closer:`Last move from me: ${t}. Say yes and we are done today.`,player:`He told me not to go below ${t}. That is his line, not mine.`})[sty]+'"'}
+  else if(r>=st.fl*.95||st.f-r<.08){tag='CLOSE';vc='warn';say='"'+({hard:`We are in the same neighborhood now. ${t} and he is yours.`,straight:`We're close. Get to ${t} and we're done.`,closer:`That is nearly it. ${t} and we shake hands.`,player:`He is listening now. ${t} and he says yes.`})[sty]+'"'}
+  else if(r>=st.fl*.78){tag='COUNTER';vc='warn';say='"'+(st.rounds>1?pick('c2',({hard:[`We came down. You have not come far enough. ${t}.`,`I moved again, which I do not do often. ${t}.`],straight:[`We moved, and you're still light. I need you at ${t}.`,`Closer. ${t} is where it gets done.`],closer:[`We are getting there. ${t} closes it.`,`One more step from you. ${t}.`],player:[`He came down some after we talked. ${t}.`,`I went back to him again. He is at ${t}.`]})[sty])
+      :({hard:`I have his file open and nothing in it says that number. Players like him are getting ${t}.`,straight:`That is light, and I would rather tell you now than string you along. He signs at ${t}.`,closer:`We can get this done today, just not there. ${t} and I call him right now.`,player:`I took it to him. He said no. He is looking for ${t}.`})[sty])+'"'}
+  else{tag='NOT INTERESTED';vc='bad';say='"'+({hard:`I am not taking that to him. When you are serious, it is ${t}.`,straight:`We are too far apart for me to counter properly. He is at ${t}.`,closer:`I want to make a deal with you, but that is not a real offer. ${t}.`,player:`He would not discuss that number. It starts at ${t}.`})[sty]+'"'}
   return {A,verdict:'counter',tag,vc,say,counter:q,st}}
 
 /* ===== Talking to the agent: the user answers in his own words; each point is checked against the data.
    A true point moves the agent's number down a little; a false one stiffens him. Three replies per negotiation. ===== */
 const NOTAX=['MIA','TBR','TEX','HOU','SEA'];
 function agentReply(text,id,c,mode){const key=ME+'|'+mode+'|'+id,st=UI.neg[key];if(!st)return null;
-  const T=st.talk=st.talk||{log:[],used:{},n:0,mv:0};if(T.n>=3)return T;var used=false;
+  const T=st.talk=st.talk||{log:[],used:{},n:0,mv:0};var used=false;T.acts=[];
+  const AG=mode==='ext'?{sty:'straight',pri:''}:agentOf(id),sty=AG.sty,pri=AG.pri,capped=()=>T.mv<=-.06+1e-9,act=(l,o)=>{if(T.acts.length<3&&!T.acts.some(a=>a.l===l))T.acts.push({l,...o})},
+    pk=k=>({win:pri==='win'?1.7:1,role:pri==='role'?2:1,home:pri==='home'?2:1,yrs:pri==='years'?1.5:1})[k]||1;
   const p=P[id],s=scout(id),x=text.toLowerCase(),has=(...w)=>w.some(k=>x.includes(k)),age=p.age||30,su=mode==='ext'?[]:faSuitors(id),pts=[],A0=agentEval(id,c,mode);let d=0;
-  const pt=(k,ok,amt,yes,no)=>{if(T.used[k]){pts.push(['We covered that already.','You made that point. It is in my number.','Same point, same answer.'][(T.rep=(T.rep||0)+1)%3]);return}T.used[k]=1;used=true;if(ok){d-=amt;pts.push(yes)}else{d+=amt*.4;pts.push(no)}};
-  let fitDone=false;const Y=c.years||1,opts=Math.min(2,((c.notes||'').match(/opt/gi)||[]).length),
-    quote=y=>Math.ceil(agentEval(id,{...c,years:y,total:0},mode).need*st.f/(1+.04*opts)/1e6*2)/2,ask=quote(Y),gap=Math.max(0,ask-(c.total||0)),
-    clubs=su.slice(0,3).map(z=>D.teams[z.code].name),g=pgrp(id),w=p.proj?p.proj.war:(p.pwar||0),money=v=>'$'+(Math.round(v*10)/10)+'M';
+  const pt=(k,ok,amt,yes,no)=>{if(T.used[k]){pts.push(['We covered that already.','You made that point. It is in my number.','Same point, same answer.'][(T.rep=(T.rep||0)+1)%3]);return}T.used[k]=1;used=true;amt*=pk(k)*(pri==='money'?.75:1);if(ok&&capped()){pts.push(yes+' But I have come down as far as talk alone moves me. The rest is the offer.');return}if(ok){d-=amt;pts.push(yes)}else{d+=amt*.4;pts.push(no)}};
+  let fitDone=false;const Y=c.years||1,
+    quoteC=c2=>Math.ceil(agentEval(id,{...c2,total:0},mode).need*st.f/termK(id,c2,mode)/1e6*2)/2,quote=y=>quoteC({...c,years:y}),ask=quote(Y),gap=Math.max(0,ask-(c.total||0)),
+    clubs=sty==='hard'?[]:su.slice(0,3).map(z=>D.teams[z.code].name),g=pgrp(id),w=p.proj?p.proj.war:(p.pwar||0),money=v=>'$'+(Math.round(v*10)/10)+'M';
   const say1=(k,arr)=>{T.rot=T.rot||{};const i=(T.rot[k]||0)%arr.length;T.rot[k]=(T.rot[k]||0)+1;return arr[i]};
   if(has('greedy','ridiculous','insane','a joke','delusional','crazy','overpaid','rip off','ripoff')){d+=.01;used=true;pts.push(say1('rude',["That's not how you get a deal done. He knows what he's worth.","Insults don't lower the price. They raise it.","Keep that up and I take the next call instead."]))}
   /* a number said out loud: "would he take 5 years, 140?" */
@@ -2693,21 +2833,22 @@ function agentReply(text,id,c,mode){const key=ME+'|'+mode+'|'+id,st=UI.neg[key];
       if(mm){const t=+mm[1];pts.push(t>=need*.995?`${y} years and ${money(t)} works. Put it in the offer and we sign.`:`At ${y} years I need ${money(need)}, about ${money(need/y)} a year. ${money(t)} leaves us ${money(need-t)} short.`)}
       else pts.push(`${y} years? That would be ${money(need)}, about ${money(need/y)} a year.${y<A0.my?` Shorter than the ${A0.my} he is looking for, so the yearly number goes up: he gets back to the market sooner but gives up security.`:y>A0.my?` He'd take the extra years, and each one past ${A0.my} comes a bit cheaper.`:''}`)}}
   /* questions: what does he want, who else is in */
-  if(/what (would|will|does|do|is) (it|he|you|his)|what are you (looking|asking)|what'?s (your|his|the) (number|price|ask)|your number|his number|how much|bottom line|lowest|where are (you|we)|what do you need|name your price/.test(x)){
-    const age_=Math.floor(age),pref=mode==='ext'?`He would rather stay, which is why this is below what the open market would pay.`:age_>=32?`At ${age_} this is probably his last big contract, so the guaranteed years matter more to him than the yearly number.`:age_<=28?`He's ${age_}. He'd listen to a shorter deal or an opt-out that gets him back on the market at ${age_+Math.min(3,Y)}, but the yearly number has to go up for it.`:`He wants to be paid like what he is, and he wants the years to match.`;
-    pts.push(`${Y===A0.my?`He's looking for ${Y} year${Y>1?'s':''} and ${money(ask)}`:`${A0.my} years is what he's looking for. At your ${Y}, the number is ${money(ask)}`}, about ${money(ask/Y)} a year${gap>0?`; you are ${money(gap)} short`:''}. ${pref}${clubs.length?` The ${clubs.join(', ')}${su.length>3?' and others':''} ${su.length===1?'is':'are'} in on him, so I am not bidding against myself.`:mode==='ext'?'':` It is a quiet market, so there's room to talk.`}`)}
-  let askedMkt=false;if(mode!=='ext'&&/who else|which (teams|clubs)|what (teams|clubs)|any(one|body) else|competition|who is in|who's in/.test(x)){askedMkt=true;
-    pts.push(su.length?`${su.slice(0,4).map(z=>D.teams[z.code].name).join(', ')}${su.length>4?' and '+(su.length-4)+' more':''}. Those are the clubs with the payroll room and a need at ${g}.${su.length>=4?' With that many, I don\'t have to come down.':''}`:`Honestly, nobody with both the money and the need right now. That's why I'm still on the phone with you.`)}
-  if(/defer/.test(x))pts.push(`He'll defer up to half of it. It lowers your tax number, but the value in today's dollars has to hold, so the total goes up if you push money back.`);
+  if(/what (would|will|does|do|is) (it|he|you|his)|what are you (looking|asking)|what'?s (your|his|the) (number|price|ask)|your number|his number|how much|where are (you|we)|what do you need|name your price|what matters|what does he (care|value)|priorit|important to him|tell me about him/.test(x)){T.know=1;
+    const age_=Math.floor(age),pref=mode==='ext'?`He would rather stay, which is why this is below what the open market would pay.`:agentPri(id,Y);
+    pts.push(`${Y===A0.my?`He's looking for ${Y} year${Y>1?'s':''} and ${money(ask)}`:`${A0.my} years is what he's looking for. At your ${Y}, the number is ${money(ask)}`}, about ${money(ask/Y)} a year${gap>0?`; you are ${money(gap)} short`:''}. ${pref}${mode==='ext'?'':sty==='hard'?(su.length?` He has other clubs. I do not name them.`:` There is more interest than you might think.`):clubs.length?` The ${clubs.join(', ')}${su.length>3?' and others':''} ${su.length===1?'is':'are'} in on him, so I am not bidding against myself.`:` It is a quiet market, so there's room to talk.`}`)}
+  let askedMkt=false;if(mode!=='ext'&&/who else|which (teams|clubs)|what (teams|clubs)|any(one|body) else|competition|who is in|who's in|other (teams|clubs|offers)/.test(x)&&!/nobody|no one|no other|isn'?t any|aren'?t any|there is no|there'?s no/.test(x)){askedMkt=true;
+    if(sty==='hard'){T.bluff=su.length?0:1;pts.push(su.length>=3?`Several clubs. I do not name them, and I would not name you to them either.`:su.length?`He has somewhere else to go. I will leave it at that.`:`More than you would think. I will leave it at that.`)}
+    else pts.push(su.length?`${su.slice(0,4).map(z=>D.teams[z.code].name).join(', ')}${su.length>4?' and '+(su.length-4)+' more':''}. Those are the clubs with the payroll room and a need at ${g}.${su.length>=4?' With that many, I don\'t have to come down.':''}`:`Honestly, nobody with both the money and the need right now. That's why I'm still on the phone with you.`)}
+  if(/defer/.test(x))pts.push(pri==='money'?`He does not love deferrals, but he will defer up to half of it. It lowers your tax number; the value in today's dollars has to hold, so the total goes up if you push money back.`:`He'll defer up to half of it. It lowers your tax number, but the value in today's dollars has to hold, so the total goes up if you push money back.`);
   /* the fit: teammates named, the lineup, the core */
   {const mates=metsIds().filter(m=>m!==id&&P[m].proj&&established(m)).filter(m=>{const l=sn(m).toLowerCase();return l.length>=4&&x.includes(l)}).sort((a,b)=>P[b].proj.war-P[a].proj.war).slice(0,4);
     if(mates.length||/\bfit\b|perfect|core|missing piece|final piece|\bwith us\b|our lineup|our rotation|our roster|our club|protect|built to win/.test(x)){fitDone=true;
       const cur=needAt(ME,g,id),up=w-cur,ahead=groupDepth(ME,g,id)[0],wins=Math.round(47+baseWAR(ME)),ready=teamReady(ME),
-        core=mates.length?`${mates.map(m=>sn(m)).join(', ').replace(/, ([^,]*)$/,' and $1')} ${mates.length>1?'are':'is'} about ${mates.reduce((t,m)=>t+P[m].proj.war,0).toFixed(1)} WAR${mates.length>1?' between them':''}`:`You project for about ${wins} wins as it stands`;
+        core=mates.length?`${mates.map(m=>sn(m)).join(', ').replace(/, ([^,]*)$/,' and $1')} ${mates.length>1?'are':'is'} ${mates.reduce((t,m)=>t+P[m].proj.war,0)>=4*mates.length?'as good a group as he would find anywhere':mates.reduce((t,m)=>t+P[m].proj.war,0)>=2.2*mates.length?'a real core':'good players'}`:`You look like about a ${wins}-win club as it stands`;
       const spot=p.p?(g==='SP'?`he'd slot into your rotation`:`he'd pitch late for you`):`he'd play ${g} for you`;
       if(T.used.win)pts.push(`${core}. We covered the winning part; it's already in my number.`);
       else{T.used.win=1;used=true;
-        if(ready&&up>=1){d-=.015;pts.push(`${core}, and ${spot} about ${up.toFixed(1)} wins better than what you have there now. He sees that, and winning matters to him. I can move a little for it.${su.length>=3?` But the ${clubs[0]} can show him a lineup too.`:''}`)}
+        if(ready&&up>=1){d-=.015;pts.push(`${core}, and ${spot} as a clear upgrade on what you have there now. He sees that, and winning matters to him. I can move a little for it.${su.length>=3?` But the ${clubs[0]} can show him a lineup too.`:''}`)}
         else if(ready){d-=.005;pts.push(`${core}. Good club. But ${ahead?`you already have ${sn(ahead)} at ${g}`:`you're covered at ${g}`}, so ${spot} as a smaller upgrade than he'd be elsewhere. That's worth a little to him, not a lot.`)}
         else{d+=.004;pts.push(`${core}. ${mates.length?'Good players, but':'That is'} ${wins<82?'not a playoff club on paper':'a club on the edge'}, and he's not taking less to find out. Show him more than names.`)}}}}
   if(has('injur','hurt','health',' il ','injured list','surgery','elbow','shoulder','durab','games played','innings')){const I=s.inj;
@@ -2722,10 +2863,10 @@ function agentReply(text,id,c,mode){const key=ME+'|'+mode+'|'+id,st=UI.neg[key];
     else pt('luck',false,.02,'',s.luck===-1?'Look again: he hit the ball better than his results. If anything he was unlucky.':'His results match the contact. Nothing there for you.')}
   if(has('down year','bad year','struggl','slump','worst','off year','fell off')){const wh=p.proj&&p.proj.wh,l=wh&&wh[4],pv=wh&&wh[3];
     pt('down',l!=null&&pv!=null&&l<pv-.9,.015,'2026 was not his best, agreed. One year, though; the track record is longer than that.','There was no down year. Check the numbers again.')}
-  if(has('platoon','lefties','righties','left-hand','right-hand','split','same side','specialist')){
+  if(has('platoon','lefties','righties','left-hand','right-hand','splits','his split','platoon split','same side','specialist')){
     pt('split',!!(s.platoon||s.spec),.015,'He has a split, sure. Used right, he is still a weapon.','He hits both sides. No platoon discount here.')}
   if(mode!=='ext'&&!askedMkt&&has('market','no one else','nobody','other team','thin','bidding','suitors','leverage','offers')){const n=su.length;
-    pt('mkt',n<=1,.025,n?`Only the ${D.teams[su[0].code].name} are really in. I won't pretend otherwise.`:"It's quieter than I'd like. I can work with you.",`${su.slice(0,3).map(z=>D.teams[z.code].name).join(', ')}${n>3?' and others':''} are all in. I don't need to come down.`)}
+    pt('mkt',n<=1,.025,T.bluff?`All right. It is quieter than I let on. I can work with you.`:n?`Only the ${D.teams[su[0].code].name} are really in. I won't pretend otherwise.`:"It's quieter than I'd like. I can work with you.",sty==='hard'?`That is not so, and I think you know it. There ${n>1?'are '+n+' clubs':'is a club'} with the room and a need at his position. I am not coming down for that.`:`${su.slice(0,3).map(z=>D.teams[z.code].name).join(', ')}${n>3?' and others':''} are all in. I don't need to come down.`)}
   if(!fitDone&&has('win','contend','ring','playoff','world series','championship','october','pennant')){const w=D.teams[ME].win;
     pt('win',teamReady(ME),.015,'He wants to win, and you can. That is worth something to him.',w==='rebuild'?"You're rebuilding. He isn't signing up for that at a discount.":"He's not sure you're a contender yet. Money talks.")}
   if(has('everyday','every day','start','playing time','role','closer','ace','lineup','rotation spot','at-bats','at bats')){
@@ -2736,13 +2877,52 @@ function agentReply(text,id,c,mode){const key=ME+'|'+mode+'|'+id,st=UI.neg[key];
     pt('tax',NOTAX.includes(ME),.01,'No state income tax. We run those numbers too; fair point.','He pays state tax with you like anywhere else.')}
   if(has('home','hometown','family','loyal','stay','organization','fans','city','clubhouse','teammates')){const lk=mode==='ext'||((hashN(p.n+ME)%7)-3)<0;
     pt('home',lk,.01,mode==='ext'?'He likes it here, and I have told him not to give that away. A little.':'He does like the fit with you. A little.',"He'd go anywhere for the right deal.")}
-  if(has('security','guarantee','long-term','long term','extra year','more years')){
+  if(has('security','guaranteed years','long-term','long term','extra year','more years')){
     pt('yrs',c.years>=(mode==='ext'?4:(p.my||1)),.01,'The years are what he wants. That helps.',"You're not offering the years, so don't sell me security.")}
-  if(has('opt-out','opt out','no-trade','no trade','incentive','bonus'))pts.push('Put it in the contract notes ("opt-out after year 2") and it counts toward his number.');
+  /* ===== The structure of the deal, each piece answered with what it is worth to THIS player (12/9). Free: these are questions, not arguments. ===== */
+  const hasN=re=>re.test(String(c.notes||'')),withN=t=>({...c,notes:(c.notes?c.notes+', ':'')+t}),yrw=y=>`${y} year${y>1?'s':''}`;
+  if(/opt[- ]?out|player option/.test(x)){const yy=Math.max(1,Math.min(+((x.match(/after (?:year |yr )?(\d)/)||[])[1]||2),Y-1));
+    if(Y<2)pts.push(`On a one-year deal there is nothing to opt out of. Give him two or more years and we can talk about one.`);
+    else if(hasN(/opt[- ]?out|player option/i))pts.push(`The opt-out you wrote in is already in my number: ${money(ask)} over ${yrw(Y)}.`);
+    else{const w=quoteC(withN('opt-out after year '+yy));act('Add the opt-out',{n:'opt-out after year '+yy});pts.push(`An opt-out after year ${yy} is worth about ${money(Math.max(.5,ask-w))} to him${pri==='flex'?', more than to most players, because he is betting on himself':''}. With it written in, the number is ${money(w)} over ${yrw(Y)} instead of ${money(ask)}.`)}}
+  if(/no[- ]?trade|\bntc\b/.test(x)){if(hasN(/no[- ]?trade|\bntc\b/i))pts.push(`The no-trade clause is in my number already.`);
+    else{const w=quoteC(withN('full no-trade clause'));act('Add a no-trade clause',{n:'full no-trade clause'});pts.push(`A full no-trade clause is worth about ${money(Math.max(.5,ask-w))} to him${pri==='home'?': where he lives matters to this player':pri==='years'?': it is part of the security he wants':''}. With it, ${money(w)} over ${yrw(Y)}.`)}}
+  if(/incentive|escalator|performance bonus|games started|innings bonus/.test(x)){const I=s.inj,risk=I&&I.r>=1.5;
+    if(risk&&!hasN(/incentiv|escalator|performance bonus/i)){const w=quoteC(withN(p.p?'incentives for innings pitched':'incentives for plate appearances'));act('Add incentives',{n:p.p?'incentives for innings pitched':'incentives for plate appearances'});pts.push(`With his medical file I understand why you ask. He would take ${money(w)} guaranteed over ${yrw(Y)} with bonuses for ${p.p?'innings':'plate appearances'} on top: he bets on staying healthy and you pay only if he does.`)}
+    else pts.push(risk?`The incentives are already in there. The guarantee is ${money(ask)}.`:`Incentives on top are welcome. For a healthy player they do not replace guaranteed money, so the guarantee stays at ${money(ask)}.`)}
+  if(/signing bonus|up ?front|front[- ]?load|bonus (money )?now/.test(x)){const b=Math.ceil((c.total||ask)*.1*2)/2,w=quoteC({...c,total:1,bonus:.1});
+    if((c.bonus||0)>=(c.total||1)*.1)pts.push(`The signing bonus is in my number. He likes being paid before anyone knows how long the lockout runs.`);
+    else{act(`Add a ${money(b)} signing bonus`,{b});pts.push(`With a lockout on, money that is paid whatever happens to the season matters to players. Put ${money(b)} or more of it in a signing bonus and the total can come down to about ${money(Math.ceil(agentEval(id,{...c,total:0},mode).need*st.f/(termK(id,c,mode)+.01)/1e6*2)/2)}.`)}}
+  /* shorter, or longer */
+  if(!x.match(/(\d{1,2})\s*-?\s*(?:years?|yrs?|yr)\b/)){
+    if(/too many years|too long|shorter|fewer years|less years|short[- ]?term|higher aav|pillow|prove[- ]?it|bridge deal|one[- ]year|two[- ]year/.test(x)){const base=Math.min(Y,A0.my),one=/pillow|prove[- ]?it|one[- ]year/.test(x),y1=one?1:/two[- ]year/.test(x)?2:Math.max(1,base-1);
+      if(base<=1&&!one)pts.push(`It is a one-year deal already: ${money(ask)}. There is nothing shorter.`);
+      else{const q1=quote(y1);act(`Offer ${yrw(y1)} / ${money(q1)}`,{y:y1,t:q1});
+        pts.push(`${pri==='years'?'The years are what he is after, so a shorter deal costs you on the yearly number. ':pri==='flex'?'He does not mind shorter: it gets him back to the market sooner. ':'Shorter can work. '}${yrw(y1).replace(/^./,ch=>ch.toUpperCase())}: ${money(q1)}, about ${money(q1/y1)} a year, against ${money(ask)} over ${yrw(Y)}.${y1>1&&!one?` One year would be ${money(quote(1))}.`:''}`)}}
+    else if(/add a year|extra year|another year|one more year|more years|longer deal|\blonger\b/.test(x)&&Y<12){const q1=quote(Y+1);act(`Offer ${yrw(Y+1)} / ${money(q1)}`,{y:Y+1,t:q1});
+      pts.push(`${pri==='years'?'Now you are talking his language. ':''}${yrw(Y+1).replace(/^./,ch=>ch.toUpperCase())} would be ${money(q1)}, about ${money(q1/(Y+1))} a year: the extra year comes cheaper than the ones before it.`)}}
+  /* comparable contracts */
+  if(/\bcomps?\b|comparable|similar (players|contracts|deals)|precedent|what did .{2,30} get/.test(x))pts.push(p.mt&&mode!=='ext'?`The number clubs keep landing on for him is ${p.my} year${p.my>1?'s':''} and ${money(p.mt/1e6)}. That is where the industry has him, and ${Y!==p.my?'you are asking about a different length':ask>p.mt/1e6*1.02?`I am above it because ${su.length?'more than one club wants him':'that is where a negotiation starts'}`:ask<p.mt/1e6*.97?'I am already under it, because his market has been quieter than it should be':'I am right around it'}.`:`There is no clean comparison for him, so I am pricing what he projects to do.`);
+  /* "split the difference": a real move, once */
+  if(/split the difference|meet (me )?(in the middle|half ?way)|half ?way|in the middle|meet me there/.test(x)){const off=c.total||0,r=A0.ratio||0;
+    if(!off)pts.push(`Put a number in the offer first and I will tell you where the middle is.`);
+    else if(off>=ask)pts.push(`You are already there. Send the offer.`);
+    else if(T.used.halfway)pts.push(`We split it once already. I am at ${money(ask)} over ${yrw(Y)}.`);
+    else{T.used.halfway=1;const mid=Math.ceil((off+ask)/2*2)/2,fMid=st.f*mid/ask;
+      if(fMid>=st.fl&&sty!=='hard'){st.f=fMid;act(`Offer ${yrw(Y)} / ${money(mid)}`,{y:Y,t:mid});pts.push(({straight:`Halfway is ${money(mid)} over ${yrw(Y)}. Fine. Put that in the offer and he signs.`,closer:`Done: ${money(mid)} over ${yrw(Y)}. Send it and I call him.`,player:`I asked him. He will do ${money(mid)} over ${yrw(Y)}. Send it.`})[sty])}
+      else{const f2=Math.max(st.fl,st.f-(st.f-Math.max(r,st.fl*.9))*(sty==='hard'?.34:.5)),n2=Math.ceil(ask*f2/st.f*2)/2;st.f=f2;act(`Offer ${yrw(Y)} / ${money(n2)}`,{y:Y,t:n2});
+        pts.push(sty==='hard'?`I do not split differences as a habit. I will come to ${money(n2)} over ${yrw(Y)}, and that is me moving more than you have.`:`Halfway would be ${money(mid)}, and he does not sign there. The furthest I can come is ${money(n2)} over ${yrw(Y)}.`)}}}
+  /* "what is the lowest he would take": some agents tell you, some never do */
+  if(/lowest|bottom line|the least|walk[- ]?away (number|price)|his floor|rock bottom|best price|bare minimum/.test(x)){const tell=f=>{const f2=Math.min(st.f,Math.max(st.fl,f)),n2=Math.ceil(ask*f2/st.f*2)/2;st.f=f2;act(`Offer ${yrw(Y)} / ${money(n2)}`,{y:Y,t:n2});return n2};
+    if(T.used.low)pts.push(`You have my number: ${money(ask)} over ${yrw(Y)}.`);
+    else{T.used.low=1;pts.push(sty==='hard'?`I do not bid against myself. You have my number, ${money(ask)} over ${yrw(Y)}. Make an offer and you will see how I react.`
+      :sty==='straight'?`I will save us both a week. ${money(tell(st.fl+.015))} over ${yrw(Y)} gets it done, and there is very little under that.`
+      :sty==='closer'?`If you can do ${money(tell(st.fl+.02))} over ${yrw(Y)} today, I can sell it to him today.`
+      :`I asked him that myself. He will not go much under ${money(tell(st.fl+.03))} over ${yrw(Y)}.`)}}
   /* "That was our final offer, we will move on" (owner, 11/27: the agent answered "I'm not sure how that changes his price"). An ultimatum is a move in the
      negotiation and he answers it as one: he takes the offer when it is at or above the least he would sign for, gives his own last number when it is close,
      and otherwise says plainly why he can let the user walk (who else is bidding) and the number that would bring him back. Free: it does not use up a reply. */
-  if(!pts.length&&/final offer|last offer|best offer|best and final|take it or leave|mov(e|ing) on|walk(ing)? away|we('| a)?re done|i('| a)?m done|not going (any )?higher|no more|that'?s it\b|haggl|pull(ing)? (the|our) offer|off the table/.test(x)){
+  if(!pts.length&&/final offer|last offer|best offer|best and final|deadline|by (tonight|tomorrow|friday|the end of)|expires|exploding|24 hours|on the clock|take it or leave|mov(e|ing) on|walk(ing)? away|we('| a)?re done|i('| a)?m done|not going (any )?higher|no more|that'?s it\b|haggl|pull(ing)? (the|our) offer|off the table/.test(x)){
     const off=c.total||0,r=A0.ratio||0,low=quote(Y)*st.fl/st.f,lowT=Math.ceil(low*2)/2;T.ult=(T.ult||0)+1;
     if(off>0&&r>=st.fl){st.f=Math.min(st.f,r);pts.push(T.ult>1?`It is done on my end: ${money(off)} over ${Y}. Send the offer and he signs.`:`Understood. I took it to him, and he would rather sign than lose this one: ${money(off)} over ${Y} year${Y>1?'s':''} works. Send the offer and we are done.`)}
     else if(off>0&&r>=st.fl*.96){st.f=st.fl;pts.push(T.ult>1?`My last number has not moved: ${money(lowT)} over ${Y}. You are ${money(Math.max(0,lowT-off))} from a deal.`:`I believe you, so here is my last number too: ${money(lowT)} over ${Y} year${Y>1?'s':''}. That is ${money(Math.max(0,lowT-off))} above where you are, and there is nothing behind it. If you can get there, he is a ${D.teams[ME].name.replace(/s$/,'')}.`)}
@@ -2759,10 +2939,11 @@ function agentReply(text,id,c,mode){const key=ME+'|'+mode+'|'+id,st=UI.neg[key];
   d=Math.max(-.03,Math.min(.015,d));const room=-.06-T.mv;if(d<room)d=room;T.mv+=d;
   st.f=Math.max(.8,st.f+d);if(d<0)st.fl=Math.max(.8,st.fl+d*.5);
   if(used)T.n++;T.log.push({me:text.slice(0,300),ag:pts.join(' '),d});return T}
-function agentTalkHTML(id,mode,ok){const st=UI.neg[ME+'|'+mode+'|'+id],T=st&&st.talk,log=T?T.log:[],left=3-(T?T.n:0);
-  return `<div class="gmtalk agtalk">${log.map(l=>`<div class="say me">${esc(l.me)}</div><div class="say gm">"${esc(l.ag)}"${l.d<-.001?' <b class="up">He comes down.</b>':l.d>.001?' <b class="dn">He digs in.</b>':''}</div>`).join('')}
-    ${ok?'':left>0?`<div class="subh" style="margin-top:6px">Make your case</div><textarea id="agSay" rows="2" maxlength="300" placeholder="Make a point, or ask: what does he want? would he take 5 years?"></textarea>
-    <div style="display:flex;gap:8px;align-items:center;margin-top:6px"><span class="hint" style="flex:1">He checks what you say against the numbers. A true point brings him down a little; questions are free. ${left} argument${left===1?'':'s'} left.</span><button class="btn primary" type="button" id="agSend">Send</button></div>`:'<p class="hint" style="margin:6px 0 0">He has heard enough. Change the offer.</p>'}</div>`}
+function agentTalkHTML(id,mode,ok){const st=UI.neg[ME+'|'+mode+'|'+id],T=st&&st.talk,log=T?T.log:[],left=1,AG=mode==='ext'?null:agentOf(id),acts=!ok&&T&&T.acts||[];
+  return `<div class="gmtalk agtalk">${AG?`<p class="hint" style="margin:0 0 6px">His agent ${AG_STY[AG.sty].n}. ${AG_STY[AG.sty].d}${T&&T.know?' '+esc(agentPri(id,1)):' Ask what matters to the player.'}</p>`:''}${log.slice(-12).map(l=>`<div class="say me">${esc(l.me)}</div><div class="say gm">"${esc(l.ag)}"${l.d<-.001?' <b class="up">He comes down.</b>':l.d>.001?' <b class="dn">He digs in.</b>':''}</div>`).join('')}
+    ${acts.length?`<div class="filters" style="margin:6px 0 0">${acts.map((a,i)=>`<button class="btn sm" type="button" data-agact="${i}">${esc(a.l)}</button>`).join('')}</div>`:''}
+    ${ok?'':left>0?`<div class="subh" style="margin-top:6px">Talk to his agent</div><textarea id="agSay" rows="2" maxlength="300" placeholder="Ask what matters to him, what an opt-out is worth, the lowest he'd take; or make your case"></textarea>
+    <div style="display:flex;gap:8px;align-items:center;margin-top:6px"><span class="hint" style="flex:1">Questions are free and he answers with numbers. A true point brings him down a little (talk alone moves him up to 6%); the rest is the offer.</span><button class="btn primary" type="button" id="agSend">Send</button></div>`:'<p class="hint" style="margin:6px 0 0">He has heard enough. Change the offer.</p>'}</div>`}
 /* ---------- trade ---------- */
 function teamIds(code){const s=new Set(D.teams[code].players);for(const k in S.team)if(S.team[k]===code)s.add(k);return [...s].filter(id=>P[id]&&owner(id)===code)}
 function teamCBTbase(code){
@@ -2863,6 +3044,8 @@ function renderTrade(){
   </div>`:''}`;
 }
 const xl=(E,side)=>((E.X&&E.X.lines)||[]).filter(l=>l.side===side).map(l=>`<div class="kv"><span>${esc(l.n)} <span class="hint">${esc(l.notes.join(' · '))}</span></span></div>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-gmact]');if(!b)return;e.preventDefault();e.stopPropagation();
+  const code=UI.tTeam,T=talkClub(code),a=T&&T.acts&&T.acts[+b.dataset.gmact];if(!a)return;gmApply(code,a);gmReact(code,a.l);render();const el=document.querySelector('.gmtalk');if(el)el.scrollIntoView({block:'center'})},true);
 document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-nothim],[data-nothimx]');if(!t)return;e.preventDefault();e.stopPropagation();
   const [code,id]=(t.dataset.nothim||t.dataset.nothimx).split('|');if(t.dataset.nothim)tNoOf(code)[id]=1;else delete tNoOf(code)[id];UI.tTalk=null;save();render()},true);
 function verdictHTML(E){
@@ -4433,7 +4616,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261206155304';
+const BUILD='20261209230439';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
