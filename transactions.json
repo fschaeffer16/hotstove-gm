@@ -7970,9 +7970,26 @@
    "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
    "sid": 952261,
    "status": "official"
+  },
+  {
+   "type": "trade",
+   "players": [
+    {
+     "name": "Michael Knorr",
+     "from": "HOU",
+     "to": "CLE",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "date": "2026-12-09",
+   "summary": "Houston Astros traded RHP Michael Knorr to Cleveland Guardians for Future Considerations. International Bonus Pool Money.",
+   "src": "MLB Stats API",
+   "sid": 952366,
+   "status": "official"
   }
  ],
- "live": "2026-12-09T14:54:28Z",
+ "live": "2026-12-09T23:06:40Z",
  "seen_sids": [
   950119,
   950220,
@@ -8463,6 +8480,48 @@
   952160,
   952161,
   952162,
-  952223
+  952223,
+  952227,
+  952228,
+  952229,
+  952230,
+  952235,
+  952236,
+  952239,
+  952240,
+  952241,
+  952245,
+  952246,
+  952249,
+  952250,
+  952251,
+  952252,
+  952253,
+  952259,
+  952260,
+  952261,
+  952265,
+  952266,
+  952267,
+  952268,
+  952273,
+  952274,
+  952275,
+  952279,
+  952280,
+  952281,
+  952282,
+  952283,
+  952289,
+  952290,
+  952291,
+  952295,
+  952297,
+  952299,
+  952300,
+  952303,
+  952305,
+  952306,
+  952366
  ]
 }
