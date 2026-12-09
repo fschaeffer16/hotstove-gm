@@ -5448,20 +5448,21 @@
    "sid": 951531,
    "date": "2026-11-30",
    "type": "sign",
-   "summary": "Twins sign LHP Steven Okert: 1 yr, $7M with a 2028 club option (Jeff Passan, ESPN, via MLBTR and NBC Sports; Jon Heyman, NY Post, says the deal is in place; Will Sammon, The Athletic, first had it). Option terms not reported. Fills the Twins' left-handed relief need. Official Dec. 1 (MLB transaction log).",
+   "summary": "Twins sign LHP Steven Okert: 1 yr, $5M guaranteed with a 2028 club option (Jeff Passan, ESPN, the deal; terms per Dave Campbell, AP, via MLBTR, Dec. 7): $500K signing bonus, $3M salary and a $1.5M buyout on a $7M 2028 club option; he can reach $7M in 2027 earnings with incentives. Earlier reports had $7M guaranteed. Official Dec. 1 (MLB transaction log).",
    "name": "Steven Okert",
    "team": "MIN",
    "pos": "RP",
    "forty": true,
    "contract": {
-    "aav": 7000000,
-    "desc": "1 yr, $7M (2027), 2028 club option (terms not reported)",
+    "aav": 5000000,
+    "desc": "1 yr, $5M guaranteed: $500K signing bonus + $3M 2027 salary + $1.5M buyout on a $7M 2028 club option (AP, Dec. 7). CBT AAV $5M; incentives count only when earned.",
     "yrs": {
-     "2027": 7000000,
-     "2028": "FREE AGENT"
+     "2027": 5000000,
+     "2028": "CLUB OPTION",
+     "2029": "FREE AGENT"
     }
    },
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html ; NBC Sports https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html ; NBC Sports https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal ; MLB Trade Rumors (AP terms, Dec. 7) https://www.mlbtraderumors.com/2026/12/twins-steven-okert-nearing-deal.html"
   },
   {
    "sid": 951435,
@@ -7176,17 +7177,6 @@
    "src": "MLB Stats API"
   },
   {
-   "date": "2026-12-04",
-   "type": "sign_minor",
-   "status": "official",
-   "name": "Jair Camargo",
-   "team": "CHW",
-   "pos": "C",
-   "summary": "White Sox sign C Jair Camargo to a minor league deal, per his MLB.com transaction tracker (via MLBTR). He's 27, spent 2026 in Atlanta's system (.240/.276/.363, 5 HR in 59 Triple-A games; one game for the Braves) and debuted with the Twins in 2024. Catching depth behind Kyle Teel and Edgar Quero.",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/white-sox-jair-camargo-agree-to-minor-league-deal.html",
-   "sid": 951727
-  },
-  {
    "type": "sign_minor",
    "name": "Jose Atencio",
    "team": "BOS",
@@ -7198,15 +7188,15 @@
    "status": "official"
   },
   {
+   "date": "2026-12-04",
    "type": "sign_minor",
-   "name": "Andrew Magno",
-   "team": "ATL",
-   "pos": "LHP",
-   "date": "2026-12-07",
-   "summary": "Atlanta Braves signed free agent LHP Andrew Magno to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952155,
-   "status": "official"
+   "status": "official",
+   "name": "Jair Camargo",
+   "team": "CHW",
+   "pos": "C",
+   "summary": "White Sox sign C Jair Camargo to a minor league deal, per his MLB.com transaction tracker (via MLBTR). He's 27, spent 2026 in Atlanta's system (.240/.276/.363, 5 HR in 59 Triple-A games; one game for the Braves) and debuted with the Twins in 2024. Catching depth behind Kyle Teel and Edgar Quero.",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/white-sox-jair-camargo-agree-to-minor-league-deal.html",
+   "sid": 951727
   },
   {
    "type": "sign_minor",
@@ -7220,14 +7210,35 @@
    "status": "official"
   },
   {
+   "sid": 952160,
+   "status": "official",
    "type": "sign_minor",
    "name": "Josual Nunez",
    "team": "CHC",
-   "pos": "?",
+   "pos": "IF",
    "date": "2026-12-05",
    "summary": "Chicago Cubs signed free agent IF Josual Nunez to a minor league contract.",
+   "src": "MLB Stats API"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "retire",
+   "name": "Eddie Rosario",
+   "team": "FA",
+   "pos": "OF",
+   "summary": "Free agent OF Eddie Rosario, 35, announced his retirement after 11 MLB seasons; 2021 NLCS MVP with Atlanta (MLBTR, The Opener, 12/7; AJC).",
+   "src": "https://www.ajc.com/sports/2026/12/braves-eddie-rosario-retires/",
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Andrew Magno",
+   "team": "ATL",
+   "pos": "LHP",
+   "date": "2026-12-07",
+   "summary": "Atlanta Braves signed free agent LHP Andrew Magno to a minor league contract.",
    "src": "MLB Stats API",
-   "sid": 952160,
+   "sid": 952155,
    "status": "official"
   },
   {
@@ -7261,6 +7272,703 @@
    "summary": "Philadelphia Phillies signed free agent LHP Kirby Snead to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 952223,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Los Angeles Angels selected RHP Michael Perez from the Miami Marlins ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Michael Perez",
+     "from": "MIA",
+     "to": "LAA",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952235,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: New York Mets selected RHP Marques Johnson from the San Francisco Giants ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Marques Johnson",
+     "from": "SFG",
+     "to": "NYM",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952249,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Washington Nationals selected LHP Jonas Uzcategui from the Miami Marlins ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Jonas Uzcategui",
+     "from": "MIA",
+     "to": "WSN",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952273,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Baltimore Orioles selected RHP Ernesto Mercedes from the New York Mets ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Ernesto Mercedes",
+     "from": "NYM",
+     "to": "BAL",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952297,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Kansas City Royals selected 3B Tucker Toman from the Toronto Blue Jays ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Tucker Toman",
+     "from": "TOR",
+     "to": "KCR",
+     "forty": false,
+     "pos": "3B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952245,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Minnesota Twins selected RHP Trent Sellers from the New York Yankees ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Trent Sellers",
+     "from": "NYY",
+     "to": "MIN",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952282,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Colorado Rockies selected SS Casey Yamauchi from the Athletics ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Casey Yamauchi",
+     "from": "ATH",
+     "to": "COL",
+     "forty": false,
+     "pos": "SS"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952228,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: New York Mets selected RF Jose Gonzalez from the Los Angeles Dodgers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Jose Gonzalez",
+     "from": "LAD",
+     "to": "NYM",
+     "forty": false,
+     "pos": "RF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952250,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Miami Marlins selected RHP Brett Banks from the New York Mets ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Brett Banks",
+     "from": "NYM",
+     "to": "MIA",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952300,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: St. Louis Cardinals selected RHP Jonathan Jimenez from the New York Mets ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Jonathan Jimenez",
+     "from": "NYM",
+     "to": "STL",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952291,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Minnesota Twins selected RHP Matt Pushard from the Miami Marlins ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Matt Pushard",
+     "from": "MIA",
+     "to": "MIN",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952279,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Minnesota Twins selected OF Chris Meyers from the Detroit Tigers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Chris Meyers",
+     "from": "DET",
+     "to": "MIN",
+     "forty": false,
+     "pos": "OF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952283,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Los Angeles Angels selected RHP Daniel Keaney from the Texas Rangers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Daniel Keaney",
+     "from": "TEX",
+     "to": "LAA",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952236,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Seattle Mariners selected RHP Tyler Owens from the Pittsburgh Pirates ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Tyler Owens",
+     "from": "PIT",
+     "to": "SEA",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952265,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Cincinnati Reds selected RHP Danis Correa from the New York Mets ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Danis Correa",
+     "from": "NYM",
+     "to": "CIN",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952259,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Seattle Mariners selected 2B E.J. Exposito from the Detroit Tigers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "E.J. Exposito",
+     "from": "DET",
+     "to": "SEA",
+     "forty": false,
+     "pos": "2B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952266,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Seattle Mariners selected LHP Ryan Ramsey from the Kansas City Royals ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Ryan Ramsey",
+     "from": "KCR",
+     "to": "SEA",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952267,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Minnesota Twins selected RHP Kyle Luckham from the Washington Nationals ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Kyle Luckham",
+     "from": "WSN",
+     "to": "MIN",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952281,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: St. Louis Cardinals selected RHP Frank Martinez from the Texas Rangers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Frank Martinez",
+     "from": "TEX",
+     "to": "STL",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952289,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: St. Louis Cardinals selected 3B Ben Cowles from the Chicago Cubs ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Ben Cowles",
+     "from": "CHC",
+     "to": "STL",
+     "forty": false,
+     "pos": "3B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952290,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Colorado Rockies selected RHP Zach Messinger from the New York Yankees ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Zach Messinger",
+     "from": "NYY",
+     "to": "COL",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952227,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Athletics selected RHP Gleiner Diaz from the Seattle Mariners ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Gleiner Diaz",
+     "from": "SEA",
+     "to": "ATH",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952240,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: New York Mets selected CF Mark Coley II from the Milwaukee Brewers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Mark Coley II",
+     "from": "MIL",
+     "to": "NYM",
+     "forty": false,
+     "pos": "CF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952253,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: New York Mets selected RHP Aaron Shortridge from the Pittsburgh Pirates ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Aaron Shortridge",
+     "from": "PIT",
+     "to": "NYM",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952252,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Washington Nationals selected RHP LJ McDonough from the Atlanta Braves ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "LJ McDonough",
+     "from": "ATL",
+     "to": "WSN",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952275,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Houston Astros selected RHP Case Matter from the Texas Rangers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Case Matter",
+     "from": "TEX",
+     "to": "HOU",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952306,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Toronto Blue Jays selected 2B Oswaldo Osorio from the Los Angeles Dodgers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Oswaldo Osorio",
+     "from": "LAD",
+     "to": "TOR",
+     "forty": false,
+     "pos": "2B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952295,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Colorado Rockies selected LHP Oscar Rayo from the Kansas City Royals ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Oscar Rayo",
+     "from": "KCR",
+     "to": "COL",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952229,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Athletics selected C Carlos Pérez from the Detroit Tigers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Carlos Pérez",
+     "from": "DET",
+     "to": "ATH",
+     "forty": false,
+     "pos": "C"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952239,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Washington Nationals selected RHP David Bracho from the Chicago Cubs ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "David Bracho",
+     "from": "CHC",
+     "to": "WSN",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952274,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Miami Marlins selected RHP Alex Pham from the Baltimore Orioles ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Alex Pham",
+     "from": "BAL",
+     "to": "MIA",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952299,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Texas Rangers selected RHP Alvaro Mejias from the Tampa Bay Rays ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Alvaro Mejias",
+     "from": "TBR",
+     "to": "TEX",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952303,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: New York Mets selected RHP Tommy McCollum from the Tampa Bay Rays ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Tommy McCollum",
+     "from": "TBR",
+     "to": "NYM",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952251,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Colorado Rockies selected 2B Christian Olivo from the Chicago Cubs ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Christian Olivo",
+     "from": "CHC",
+     "to": "COL",
+     "forty": false,
+     "pos": "2B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952230,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Seattle Mariners selected LF Andy Garriola from the Chicago Cubs ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Andy Garriola",
+     "from": "CHC",
+     "to": "SEA",
+     "forty": false,
+     "pos": "LF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952268,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Kansas City Royals selected 3B Jesus Hernandez from the Miami Marlins ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Jesus Hernandez",
+     "from": "MIA",
+     "to": "KCR",
+     "forty": false,
+     "pos": "3B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952246,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Athletics selected LHP Anfernny Reyes from the Milwaukee Brewers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Anfernny Reyes",
+     "from": "MIL",
+     "to": "ATH",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952241,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Cincinnati Reds selected RF Tyler Whitaker from the Houston Astros ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Tyler Whitaker",
+     "from": "HOU",
+     "to": "CIN",
+     "forty": false,
+     "pos": "RF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952260,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Houston Astros selected LHP Garrett McDaniels from the Los Angeles Dodgers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Garrett McDaniels",
+     "from": "LAD",
+     "to": "HOU",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952305,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Minnesota Twins selected RHP Kelly Austin from the New York Yankees ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Kelly Austin",
+     "from": "NYY",
+     "to": "MIN",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952280,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Cincinnati Reds selected CF Jack Hurley from the Arizona Diamondbacks ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Jack Hurley",
+     "from": "ARI",
+     "to": "CIN",
+     "forty": false,
+     "pos": "CF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952261,
    "status": "official"
   }
  ],
