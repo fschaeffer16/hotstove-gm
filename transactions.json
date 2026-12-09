@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -7251,9 +7251,20 @@
    "src": "MLB Stats API",
    "sid": 952161,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Kirby Snead",
+   "team": "PHI",
+   "pos": "LHP",
+   "date": "2026-12-08",
+   "summary": "Philadelphia Phillies signed free agent LHP Kirby Snead to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952223,
+   "status": "official"
   }
  ],
- "live": "2026-12-08T17:20:38Z",
+ "live": "2026-12-09T14:54:28Z",
  "seen_sids": [
   950119,
   950220,
@@ -7743,6 +7754,7 @@
   952159,
   952160,
   952161,
-  952162
+  952162,
+  952223
  ]
 }
