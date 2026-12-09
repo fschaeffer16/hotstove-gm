@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "MLBTR Podcast: Lockout Primer",
+   "blurb": "The latest episode of the MLB Trade Rumors Podcast is now live on Spotify, Apple Podcasts, and wherever you get your podcasts! Make sure you subscribe as well! You can also use the player at this link to listen, if you don’t use Spotify or Apple for podcasts. This week, host Darragh McDonald is join",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-podcast-lockout-primer.html",
+   "time": "2026-12-09T15:01:05Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Philadelphia Phillies signed free agent LHP Kirby Snead to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3151,18 +3160,7 @@
    "teams": [
     "WSN"
    ]
-  },
-  {
-   "title": "New York Yankees signed free agent RHP Kosei Hiroike to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-30T21:38:17Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "NYY"
-   ]
   }
  ],
- "updated": "2026-12-09T14:54:28Z"
+ "updated": "2026-12-09T15:04:45Z"
 }
