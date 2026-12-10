@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Seattle Mariners signed free agent OF Sammy Siani to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:09:37Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "SEA"
+   ]
+  },
+  {
    "title": "Houston Astros signed free agent RHP Christ Nunez to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3142,18 +3153,7 @@
    "teams": [
     "WSN"
    ]
-  },
-  {
-   "title": "Diamondbacks Release Tyler Locklear",
-   "blurb": "The Diamondbacks have released Tyler Locklear, according to the team&#8217;s official transactions page. This type of straight release without an initial transaction (i.e. being designated for assignment or outrighted) is fairly unusual, unless the D&#8217;Backs made such a move without a public ann",
-   "link": "https://www.mlbtraderumors.com/2026/11/diamondbacks-release-tyler-locklear.html",
-   "time": "2026-12-01T02:42:23Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "ARI"
-   ]
   }
  ],
- "updated": "2026-12-10T14:59:33Z"
+ "updated": "2026-12-10T15:09:37Z"
 }

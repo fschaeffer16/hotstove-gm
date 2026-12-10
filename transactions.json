@@ -8032,9 +8032,20 @@
    "src": "MLB Stats API",
    "sid": 952404,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Sammy Siani",
+   "team": "SEA",
+   "pos": "OF",
+   "date": "2026-12-09",
+   "summary": "Seattle Mariners signed free agent OF Sammy Siani to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952411,
+   "status": "official"
   }
  ],
- "live": "2026-12-10T14:59:33Z",
+ "live": "2026-12-10T15:09:37Z",
  "seen_sids": [
   950119,
   950220,
@@ -8572,6 +8583,7 @@
   952404,
   952405,
   952407,
-  952408
+  952408,
+  952411
  ]
 }
