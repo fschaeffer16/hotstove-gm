@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Phillies Re-Sign Kirby Snead To Minor League Deal",
+   "blurb": "The Phillies have re-signed left-hander Kirby Snead to a minor league deal, per his MLB.com transaction tracker. Snead spent last season at Triple-A Lehigh Valley. He&#8217;s been assigned to Double-A Reading for 2027. Snead joined the organization in May. He had a strong campaign with the Iron Pigs",
+   "link": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-kirby-snead-to-minor-league-deal.html",
+   "time": "2026-12-10T02:54:08Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
    "title": "This Date In Transactions History: The Shelby Miller/Dansby Swanson Trade",
    "blurb": "On this date in 2015, the Diamondbacks and Braves officially announced the Shelby Miller trade. Atlanta parted with Miller and reliever Gabe Speier for a package headlined by shortstop Dansby Swanson and outfielder Ender Inciarte. The Braves also received right-hander Aaron Blair in the deal. Rumors",
    "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-shelby-miller-dansby-swanson-trade.html",
@@ -3145,18 +3156,7 @@
    "teams": [
     "ARI"
    ]
-  },
-  {
-   "title": "Atlanta Braves designated RHP Rolddy Muñoz for assignment.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-30T23:58:59Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATL"
-   ]
   }
  ],
- "updated": "2026-12-10T01:17:06Z"
+ "updated": "2026-12-10T02:57:33Z"
 }
