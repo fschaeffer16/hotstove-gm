@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "title": "Cactus League letter to Rob Manfred warns of MLB lockout's impact on Arizona",
+   "blurb": "The Cactus League and Arizona Gov. Katie Hobbs sent a letter to MLB commissioner Rob Manfred saying a disruption of spring training would severely damage the state's tourism economy.",
+   "link": "https://www.espn.com/mlb/story/_/id/50746100/cactus-league-letter-warns-mlb-lockout-impact-arizona",
+   "time": "2026-12-10T23:27:54Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
+   "title": "U.S. representatives query Manfred about MLB's lockout",
+   "blurb": "Twelve Democratic members of the U.S. House of Representatives sent a letter to MLB commissioner Rob Manfred on Thursday.",
+   "link": "https://www.espn.com/mlb/story/_/id/50746182/us-representatives-query-manfred-mlb-lockout",
+   "time": "2026-12-10T23:25:08Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Mets' Ethan Wilson wins Fishel Award for MLB PR excellence",
    "blurb": "Ethan Wilson of the New York Mets has won the Robert O. Fishel Award for public relations excellence.",
    "link": "https://www.espn.com/mlb/story/_/id/50746108/mets-ethan-wilson-wins-fishel-award-mlb-pr-excellence",
@@ -2031,6 +2049,15 @@
    "teams": []
   },
   {
+   "title": "Passan: Where negotiations stand as 2026 MLB lockout arrives",
+   "blurb": "Struggling to find reason for optimism in baseball's ugly labor battle? So are we.",
+   "link": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026",
+   "time": "2026-12-02T05:01:08Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Brewers Trade Garrett Stallings To Astros",
    "blurb": "The Brewers are trading right-hander Garrett Stallings to the Astros for minor league catcher Luis De Leon, relays Curt Hogg of The Milwaukee Journal-Sentinel. Milwaukee designated Stallings for assignment a few hours ago to finalize the Michael Soroka signing; Houston already had an opening on the ",
    "link": "https://www.mlbtraderumors.com/2026/12/brewers-trade-garrett-stallings-to-astros.html",
@@ -3116,38 +3143,7 @@
    "teams": [
     "SDP"
    ]
-  },
-  {
-   "title": "Tigers Sign Kevin Gausman",
-   "blurb": "Dec. 1: The Tigers have formally announced Gausman&#8217;s signing. The team confirmed the $25MM salary in today&#8217;s press release and also detailed that there&#8217;s a one-time, $2MM assignment bonus if Gausman is traded to another club. Nov. 25: The Tigers and right-hander Kevin Gausman have ",
-   "link": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-kevin-gausman.html",
-   "time": "2026-12-01T16:07:50Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "DET"
-   ]
-  },
-  {
-   "title": "Are the Padres better after their flurry of moves?",
-   "blurb": "Are the Padres better after their flurry of moves?",
-   "link": "https://www.espn.com/video/clip/_/id/50654603/are-padres-better-their-flurry-moves",
-   "time": "2026-12-01T16:07:16Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "SDP"
-   ]
-  },
-  {
-   "title": "MLB labor battle: Latest updates, full coverage on CBA, salary cap, more",
-   "blurb": "We tackle the toughest questions and burning issues as the owners and players negotiate on a new CBA.",
-   "link": "https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates",
-   "time": "2026-12-01T15:50:02Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-10T23:21:33Z"
+ "updated": "2026-12-10T23:31:37Z"
 }
