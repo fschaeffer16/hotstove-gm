@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Atlanta Braves signed free agent SS Freilyn Reyes to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:29:45Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent SS Steven Lugo to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:29:45Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "San Francisco Giants signed free agent RHP Wilger Moreno to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3132,29 +3154,7 @@
    "teams": [
     "DET"
    ]
-  },
-  {
-   "title": "Rays To Sign Jeffrey Springs",
-   "blurb": "The Rays are bringing back free agent left-hander Jeffrey Springs on a one-year, $4MM deal, report Will Sammon and Ken Rosenthal of The Athletic. There are an additional $4MM in performance bonuses. More to come.",
-   "link": "https://www.mlbtraderumors.com/2026/11/rays-to-sign-jeffrey-springs.html",
-   "time": "2026-12-01T04:13:23Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "TBR"
-   ]
-  },
-  {
-   "title": "Red Sox Looking To Supplement Pitching Depth",
-   "blurb": "The Red Sox made an early strike in free agency with the Jake Bauers signing. They&#8217;ve gone very quiet since then, sitting out the hectic past couple weeks on the free agent front. They haven&#8217;t added anyone since acquiring backup catcher Nick Fortes from Tampa Bay around the tender deadli",
-   "link": "https://www.mlbtraderumors.com/2026/11/red-sox-looking-to-supplement-pitching-depth.html",
-   "time": "2026-12-01T04:10:09Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "BOS"
-   ]
   }
  ],
- "updated": "2026-12-10T15:19:41Z"
+ "updated": "2026-12-10T15:29:45Z"
 }

@@ -8087,9 +8087,31 @@
    "src": "MLB Stats API",
    "sid": 952415,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Freilyn Reyes",
+   "team": "ATL",
+   "pos": "SS",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent SS Freilyn Reyes to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952418,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Steven Lugo",
+   "team": "ATL",
+   "pos": "SS",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent SS Steven Lugo to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952417,
+   "status": "official"
   }
  ],
- "live": "2026-12-10T15:19:41Z",
+ "live": "2026-12-10T15:29:45Z",
  "seen_sids": [
   950119,
   950220,
@@ -8632,6 +8654,8 @@
   952413,
   952414,
   952415,
-  952416
+  952416,
+  952417,
+  952418
  ]
 }
