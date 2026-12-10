@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Mets' Ethan Wilson wins Fishel Award for MLB PR excellence",
+   "blurb": "Ethan Wilson of the New York Mets has won the Robert O. Fishel Award for public relations excellence.",
+   "link": "https://www.espn.com/mlb/story/_/id/50746108/mets-ethan-wilson-wins-fishel-award-mlb-pr-excellence",
+   "time": "2026-12-10T23:15:04Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
    "title": "Angels’ Samy Natera Undergoes Tommy John Surgery",
    "blurb": "Angels left-hander Samy Natera had Tommy John surgery and an internal brace procedure today, per Jeff Fletcher of the Orange County Register. The reliever missed the final two weeks of the season with left forearm inflammation. He&#8217;ll now likely miss most or all of the 2027 campaign. An initial",
    "link": "https://www.mlbtraderumors.com/2026/12/angels-samy-natera-undergoes-tommy-john-surgery.html",
@@ -3136,16 +3147,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Passan: Where negotiations stand as 2026 MLB lockout arrives",
-   "blurb": "Struggling to find reason for optimism in baseball's ugly labor battle? So are we.",
-   "link": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026",
-   "time": "2026-12-01T15:26:26Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-10T22:51:25Z"
+ "updated": "2026-12-10T23:21:33Z"
 }
