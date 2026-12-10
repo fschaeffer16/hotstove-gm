@@ -5525,14 +5525,15 @@
    "src": "MLB Stats API (sid 951436) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-claim-philip-abner-outright-chase-hampton.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-11-30",
    "type": "sign_minor",
    "summary": "Reds sign 1B Pavin Smith to a minor league deal with an invite to big league camp (Jon Heyman, NY Post; Mark Sheldon, MLB.com; via MLBTR).",
    "name": "Pavin Smith",
    "team": "CIN",
    "pos": "1B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
+   "sid": 952401
   },
   {
    "status": "reported",
@@ -8522,6 +8523,7 @@
   952303,
   952305,
   952306,
-  952366
+  952366,
+  952401
  ]
 }
