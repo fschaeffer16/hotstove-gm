@@ -8109,9 +8109,31 @@
    "src": "MLB Stats API",
    "sid": 952417,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Andripher Vizcaino",
+   "team": "ATL",
+   "pos": "OF",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent OF Andripher Vizcaino to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952420,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Roser Reynoso",
+   "team": "ATL",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent RHP Roser Reynoso to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952419,
+   "status": "official"
   }
  ],
- "live": "2026-12-10T15:29:45Z",
+ "live": "2026-12-10T15:39:49Z",
  "seen_sids": [
   950119,
   950220,
@@ -8656,6 +8678,8 @@
   952415,
   952416,
   952417,
-  952418
+  952418,
+  952419,
+  952420
  ]
 }

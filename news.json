@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Atlanta Braves signed free agent OF Andripher Vizcaino to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:39:49Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent RHP Roser Reynoso to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:39:49Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "Atlanta Braves signed free agent SS Freilyn Reyes to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3132,29 +3154,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Pirates Sign Nick Robertson To Minors Contract",
-   "blurb": "The Pirates have signed right-hander Nick Robertson to a minor league deal, according to 7 News&#8217; Ari Alexander. The contract includes an invitation to Pittsburgh&#8217;s big league spring camp. All of Robertson&#8217;s MLB experience came during the 2023-24 seasons, when he posted a 5.30 ERA, ",
-   "link": "https://www.mlbtraderumors.com/2026/11/pirates-sign-nick-robertson-to-minors-contract.html",
-   "time": "2026-12-01T05:07:43Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "PIT"
-   ]
-  },
-  {
-   "title": "Tigers Sign Dylan Ross To Minor League Deal",
-   "blurb": "The Tigers signed Dylan Ross to a minor league contract, according to The Athletic&#8217;s Will Sammon and Cody Stavenhagen. It&#8217;s a two-year deal, which usually only occurs when a player is recovering from an injury, though there hasn&#8217;t been any indication Ross isn&#8217;t healthy. The r",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-sign-dylan-ross-to-minor-league-deal.html",
-   "time": "2026-12-01T04:36:55Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "DET"
-   ]
   }
  ],
- "updated": "2026-12-10T15:29:45Z"
+ "updated": "2026-12-10T15:39:49Z"
 }
