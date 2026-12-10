@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -7988,9 +7988,53 @@
    "src": "MLB Stats API",
    "sid": 952366,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Christ Nunez",
+   "team": "HOU",
+   "pos": "RHP",
+   "date": "2026-12-07",
+   "summary": "Houston Astros signed free agent RHP Christ Nunez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952407,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Benito Rodriguez",
+   "team": "HOU",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Houston Astros signed free agent RHP Benito Rodriguez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952408,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ocean Gabonia",
+   "team": "HOU",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Houston Astros signed free agent RHP Ocean Gabonia to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952405,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jhostyn Medina",
+   "team": "CLE",
+   "pos": "RHP",
+   "date": "2026-12-09",
+   "summary": "Cleveland Guardians signed free agent RHP Jhostyn Medina to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952404,
+   "status": "official"
   }
  ],
- "live": "2026-12-09T23:06:40Z",
+ "live": "2026-12-10T14:59:33Z",
  "seen_sids": [
   950119,
   950220,
@@ -8524,6 +8568,10 @@
   952305,
   952306,
   952366,
-  952401
+  952401,
+  952404,
+  952405,
+  952407,
+  952408
  ]
 }
