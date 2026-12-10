@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Bally's Corp. sues Athletics over Las Vegas stadium funding issues",
+   "blurb": "Bally's Corp. has filed a lawsuit in Delaware against the Athletics after funding fell through on a $250M plaza entrance for the club's Las Vegas stadium.",
+   "link": "https://www.espn.com/mlb/story/_/id/50737578/bally-corp-sues-athletics-las-vegas-stadium-issues",
+   "time": "2026-12-10T03:03:09Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": [
+    "ATH"
+   ]
+  },
+  {
    "title": "Phillies Re-Sign Kirby Snead To Minor League Deal",
    "blurb": "The Phillies have re-signed left-hander Kirby Snead to a minor league deal, per his MLB.com transaction tracker. Snead spent last season at Triple-A Lehigh Valley. He&#8217;s been assigned to Double-A Reading for 2027. Snead joined the organization in May. He had a strong campaign with the Iron Pigs",
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-kirby-snead-to-minor-league-deal.html",
@@ -3145,18 +3156,7 @@
    "teams": [
     "MIN"
    ]
-  },
-  {
-   "title": "Arizona Diamondbacks released 1B Tyler Locklear.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-11-30T23:58:59Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ARI"
-   ]
   }
  ],
- "updated": "2026-12-10T02:57:33Z"
+ "updated": "2026-12-10T03:07:36Z"
 }
