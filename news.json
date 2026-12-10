@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Draft Lottery Will Not Take Place As Scheduled",
+   "blurb": "The MLB draft lottery was scheduled to take place this week at the Winter Meetings. The meetings were canceled because of the lockout. In theory, the lottery could have proceeded regardless but a report from Jesús Cano, Dennis Lin and Melissa Lockard of The Athletic says it will not happen as schedu",
+   "link": "https://www.mlbtraderumors.com/2026/12/draft-lottery-will-not-take-place-as-scheduled.html",
+   "time": "2026-12-10T16:32:41Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Atlanta Braves signed free agent OF Andripher Vizcaino to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3145,16 +3154,7 @@
     "NYY",
     "SEA"
    ]
-  },
-  {
-   "title": "Everything you need to know about 2026 MLB lockout ahead of deadline",
-   "blurb": "How did we get here? Could we miss games? We've got answers for all your questions ahead of tonight's CBA deadline.",
-   "link": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap",
-   "time": "2026-12-01T12:08:34Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-10T15:39:49Z"
+ "updated": "2026-12-10T16:39:58Z"
 }
