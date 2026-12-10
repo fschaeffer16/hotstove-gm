@@ -8043,9 +8043,53 @@
    "src": "MLB Stats API",
    "sid": 952411,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Wilger Moreno",
+   "team": "SFG",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "San Francisco Giants signed free agent RHP Wilger Moreno to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952414,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Enmanuel Lafalaise",
+   "team": "ATL",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent RHP Enmanuel Lafalaise to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952416,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Diego Meza",
+   "team": "SFG",
+   "pos": "LHP",
+   "date": "2026-12-08",
+   "summary": "San Francisco Giants signed free agent LHP Diego Meza to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952413,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jose Galarraga",
+   "team": "ATL",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "Atlanta Braves signed free agent RHP Jose Galarraga to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952415,
+   "status": "official"
   }
  ],
- "live": "2026-12-10T15:09:37Z",
+ "live": "2026-12-10T15:19:41Z",
  "seen_sids": [
   950119,
   950220,
@@ -8584,6 +8628,10 @@
   952405,
   952407,
   952408,
-  952411
+  952411,
+  952413,
+  952414,
+  952415,
+  952416
  ]
 }

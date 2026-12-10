@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "title": "San Francisco Giants signed free agent RHP Wilger Moreno to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:19:41Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "SFG"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent RHP Enmanuel Lafalaise to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:19:41Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
+   "title": "San Francisco Giants signed free agent LHP Diego Meza to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:19:41Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "SFG"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent RHP Jose Galarraga to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-10T15:19:41Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "Seattle Mariners signed free agent OF Sammy Siani to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3110,50 +3154,7 @@
    "teams": [
     "BOS"
    ]
-  },
-  {
-   "title": "Royals To Sign Myles Straw",
-   "blurb": "The Royals have agreed to a contract with outfielder Myles Straw, Sportsnet&#8217;s Ben Nicholson-Smith reports. Kansas City has a full 40-man roster, so a corresponding move will need to be made before Straw&#8217;s deal is finalized. Straw is represented by Frontline. More to come&#8230;",
-   "link": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
-   "time": "2026-12-01T03:42:35Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "KCR"
-   ]
-  },
-  {
-   "title": "Busy Yankees trade José Caballero to Mariners, clear path for Anthony Volpe",
-   "blurb": "The Yankees stayed busy on Monday night, trading utilityman José Caballero to the Mariners for right-handed reliever Michael Rucker and minor league pitcher Nate Taylor, the club announced, one day after agreeing to terms with second baseman Luis Arraez.",
-   "link": "https://www.espn.com/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe",
-   "time": "2026-12-01T03:39:46Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "NYY",
-    "SEA"
-   ]
-  },
-  {
-   "title": "Prosecutors make closing arguments in Emmanuel Clase sports betting trial",
-   "blurb": "Emmanuel Clase sat still and composed while facing the jury as a federal prosecutor called him the \"lynchpin\" of a gambling conspiracy.",
-   "link": "https://www.espn.com/mlb/story/_/id/50650010/prosecutors-make-closing-arguments-emmanuel-clase-trial",
-   "time": "2026-12-01T03:16:35Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Nationals Re-Sign Carson Palmquist To Minors Contract",
-   "blurb": "The Nationals announced that left-hander Carson Palmquist is back with the team on a minor league deal that includes an invite to Washington&#8217;s big league spring camp. Palmquist was designated for assignment and then non-tendered by the Nats earlier this month. This new contract gets Palmquist ",
-   "link": "https://www.mlbtraderumors.com/2026/11/nationals-re-sign-carson-palmquist-to-minors-contract.html",
-   "time": "2026-12-01T03:13:47Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "WSN"
-   ]
   }
  ],
- "updated": "2026-12-10T15:09:37Z"
+ "updated": "2026-12-10T15:19:41Z"
 }
