@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "title": "How MLB teams planned for not being able to talk to players during lockout",
+   "blurb": "When baseball's work stoppage started, most standard offseason communication stopped -- until whenever the sport returns.",
+   "link": "https://www.espn.com/mlb/story/_/id/50743263/lockout-communication-teams-players-talk",
+   "time": "2026-12-11T11:59:00Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
+   "title": "Stock Watch: Where all 30 MLB teams stand after pre-lockout moves",
+   "blurb": "We rate the offseason so far and break down what each club needs to do next.",
+   "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
+   "time": "2026-12-11T11:46:41Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Hanshin Tigers Sign Bradley Blalock",
    "blurb": "Right-hander Bradley Blalock has reached a deal with the Hanshin Tigers of NPB, as relayed by Yahoo Japan. Blalock was released by the Marlins in early November with the expectation that he would pursue opportunities overseas. He&#8217;ll find a home with the reigning Central League champs. Blalock ",
    "link": "https://www.mlbtraderumors.com/2026/12/hanshin-tigers-sign-bradley-blalock.html",
@@ -3121,29 +3139,7 @@
    "teams": [
     "ATL"
    ]
-  },
-  {
-   "title": "Pirates Sign Connor Wong",
-   "blurb": "Dec. 1: Pittsburgh has officially announced the Wong signing. The contract incentives are tied to games played, per MLBTR contributor Ethan Hullihen. Wong will receive an extra $35K for 50 and 60 games started at catcher. He&#8217;ll get another $40K for reaching 70 and 80 starts. Nov. 30: The Pirat",
-   "link": "https://www.mlbtraderumors.com/2026/12/pirates-to-sign-connor-wong.html",
-   "time": "2026-12-01T17:23:28Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "PIT"
-   ]
-  },
-  {
-   "title": "Sources: Marlins, Randal Grichuk reach $5M, 1-year contract",
-   "blurb": "- The Miami Marlins added more depth by agreeing with outfielder Randal Grichuk on a one-year, $5 million contract, a person familiar with the negotiations said Tuesday.",
-   "link": "https://www.espn.com/mlb/story/_/id/50654995/sources-marlins-randal-grichuk-reach-5m-1-year-contract",
-   "time": "2026-12-01T17:17:46Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "MIA"
-   ]
   }
  ],
- "updated": "2026-12-11T04:02:42Z"
+ "updated": "2026-12-11T12:04:06Z"
 }
