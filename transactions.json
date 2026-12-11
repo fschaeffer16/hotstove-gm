@@ -5525,15 +5525,15 @@
    "src": "MLB Stats API (sid 951436) ; MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/yankees-claim-philip-abner-outright-chase-hampton.html"
   },
   {
-   "status": "official",
+   "status": "reported",
+   "sid": 952401,
    "date": "2026-11-30",
    "type": "sign_minor",
    "summary": "Reds sign 1B Pavin Smith to a minor league deal with an invite to big league camp (Jon Heyman, NY Post; Mark Sheldon, MLB.com; via MLBTR).",
    "name": "Pavin Smith",
    "team": "CIN",
    "pos": "1B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
-   "sid": 952401
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html"
   },
   {
    "status": "reported",
@@ -7255,6 +7255,17 @@
   },
   {
    "type": "sign_minor",
+   "name": "Christ Nunez",
+   "team": "HOU",
+   "pos": "RHP",
+   "date": "2026-12-07",
+   "summary": "Houston Astros signed free agent RHP Christ Nunez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952407,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
    "name": "Jens Mejia",
    "team": "TBR",
    "pos": "RHP",
@@ -7273,6 +7284,105 @@
    "summary": "Philadelphia Phillies signed free agent LHP Kirby Snead to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 952223,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Benito Rodriguez",
+   "team": "HOU",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Houston Astros signed free agent RHP Benito Rodriguez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952408,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ocean Gabonia",
+   "team": "HOU",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Houston Astros signed free agent RHP Ocean Gabonia to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952405,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Wilger Moreno",
+   "team": "SFG",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "San Francisco Giants signed free agent RHP Wilger Moreno to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952414,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Enmanuel Lafalaise",
+   "team": "ATL",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent RHP Enmanuel Lafalaise to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952416,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Diego Meza",
+   "team": "SFG",
+   "pos": "LHP",
+   "date": "2026-12-08",
+   "summary": "San Francisco Giants signed free agent LHP Diego Meza to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952413,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Freilyn Reyes",
+   "team": "ATL",
+   "pos": "SS",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent SS Freilyn Reyes to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952418,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Steven Lugo",
+   "team": "ATL",
+   "pos": "SS",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent SS Steven Lugo to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952417,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Andripher Vizcaino",
+   "team": "ATL",
+   "pos": "OF",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent OF Andripher Vizcaino to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952420,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Roser Reynoso",
+   "team": "ATL",
+   "pos": "RHP",
+   "date": "2026-12-08",
+   "summary": "Atlanta Braves signed free agent RHP Roser Reynoso to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952419,
    "status": "official"
   },
   {
@@ -7973,6 +8083,8 @@
    "status": "official"
   },
   {
+   "sid": 952366,
+   "status": "official",
    "type": "trade",
    "players": [
     {
@@ -7984,43 +8096,8 @@
     }
    ],
    "date": "2026-12-09",
-   "summary": "Houston Astros traded RHP Michael Knorr to Cleveland Guardians for Future Considerations. International Bonus Pool Money.",
-   "src": "MLB Stats API",
-   "sid": 952366,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Christ Nunez",
-   "team": "HOU",
-   "pos": "RHP",
-   "date": "2026-12-07",
-   "summary": "Houston Astros signed free agent RHP Christ Nunez to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952407,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Benito Rodriguez",
-   "team": "HOU",
-   "pos": "RHP",
-   "date": "2026-12-08",
-   "summary": "Houston Astros signed free agent RHP Benito Rodriguez to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952408,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Ocean Gabonia",
-   "team": "HOU",
-   "pos": "RHP",
-   "date": "2026-12-08",
-   "summary": "Houston Astros signed free agent RHP Ocean Gabonia to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952405,
-   "status": "official"
+   "summary": "Houston Astros traded RHP Michael Knorr (non-40-man) to the Cleveland Guardians for international bonus pool space (amount not disclosed; Tim Stebbins, MLB.com). Houston had $5.44M, tied for the lowest pool; signing deadline Dec. 15.",
+   "src": "MLB Stats API"
   },
   {
    "type": "sign_minor",
@@ -8045,36 +8122,343 @@
    "status": "official"
   },
   {
-   "type": "sign_minor",
-   "name": "Wilger Moreno",
-   "team": "SFG",
-   "pos": "RHP",
-   "date": "2026-12-08",
-   "summary": "San Francisco Giants signed free agent RHP Wilger Moreno to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952414,
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Tampa Bay Rays selected LHP Kade Bragg from the Miami Marlins ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Kade Bragg",
+     "from": "MIA",
+     "to": "TBR",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952336,
    "status": "official"
   },
   {
-   "type": "sign_minor",
-   "name": "Enmanuel Lafalaise",
-   "team": "ATL",
-   "pos": "RHP",
-   "date": "2026-12-08",
-   "summary": "Atlanta Braves signed free agent RHP Enmanuel Lafalaise to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952416,
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Pittsburgh Pirates selected CF Chris Newell from the Los Angeles Dodgers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Chris Newell",
+     "from": "LAD",
+     "to": "PIT",
+     "forty": false,
+     "pos": "CF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952309,
    "status": "official"
   },
   {
-   "type": "sign_minor",
-   "name": "Diego Meza",
-   "team": "SFG",
-   "pos": "LHP",
-   "date": "2026-12-08",
-   "summary": "San Francisco Giants signed free agent LHP Diego Meza to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952413,
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Chicago Cubs selected RHP Naoel Mejia from the Philadelphia Phillies ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Naoel Mejia",
+     "from": "PHI",
+     "to": "CHC",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952329,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Milwaukee Brewers selected RHP Rayner Castillo from the Detroit Tigers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Rayner Castillo",
+     "from": "DET",
+     "to": "MIL",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952343,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Cleveland Guardians selected LHP Geoffrey Gilbert from the New York Yankees ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Geoffrey Gilbert",
+     "from": "NYY",
+     "to": "CLE",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952316,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Chicago Cubs selected C Connor Charping from the Seattle Mariners ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Connor Charping",
+     "from": "SEA",
+     "to": "CHC",
+     "forty": false,
+     "pos": "C"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952328,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Milwaukee Brewers selected RHP Walin Castillo from the Miami Marlins ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Walin Castillo",
+     "from": "MIA",
+     "to": "MIL",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952344,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Cleveland Guardians selected LHP Justin Storm from the Miami Marlins ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Justin Storm",
+     "from": "MIA",
+     "to": "CLE",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952315,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: New York Yankees selected RHP Alix Hernandez from the San Francisco Giants ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Alix Hernandez",
+     "from": "SFG",
+     "to": "NYY",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952334,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Pittsburgh Pirates selected 3B Hans Montero from the New York Yankees ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Hans Montero",
+     "from": "NYY",
+     "to": "PIT",
+     "forty": false,
+     "pos": "3B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952310,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Boston Red Sox selected RHP Christian Ruebeck from the Los Angeles Dodgers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Christian Ruebeck",
+     "from": "LAD",
+     "to": "BOS",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952322,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Chicago White Sox selected LHP Juanmi Vasquez from the Detroit Tigers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Juanmi Vasquez",
+     "from": "DET",
+     "to": "CHW",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952313,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Philadelphia Phillies selected RHP Danny Watson from the New York Yankees ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Danny Watson",
+     "from": "NYY",
+     "to": "PHI",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952326,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Boston Red Sox selected LHP Jack Choate from the San Francisco Giants ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Jack Choate",
+     "from": "SFG",
+     "to": "BOS",
+     "forty": false,
+     "pos": "LHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952323,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Milwaukee Brewers selected CF Brock Jones from the Tampa Bay Rays ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Brock Jones",
+     "from": "TBR",
+     "to": "MIL",
+     "forty": false,
+     "pos": "CF"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952346,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Milwaukee Brewers selected RHP Connor Fenlong from the Detroit Tigers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Connor Fenlong",
+     "from": "DET",
+     "to": "MIL",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952345,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Atlanta Braves selected 2B Justin Johnson from the Kansas City Royals ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Justin Johnson",
+     "from": "KCR",
+     "to": "ATL",
+     "forty": false,
+     "pos": "2B"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952335,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Los Angeles Dodgers selected RHP Max Alba from the Detroit Tigers ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Max Alba",
+     "from": "DET",
+     "to": "LAD",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952337,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Milwaukee Brewers selected C Luis Caicuto from the Philadelphia Phillies ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Luis Caicuto",
+     "from": "PHI",
+     "to": "MIL",
+     "forty": false,
+     "pos": "C"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952342,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "claim",
+   "summary": "Rule 5 draft, minor league (Triple-A) phase: Cleveland Guardians selected RHP Yenrri Rojas from the Chicago Cubs ($24,500 fee). Not a 40-man move.",
+   "players": [
+    {
+     "name": "Yenrri Rojas",
+     "from": "CHC",
+     "to": "CLE",
+     "forty": false,
+     "pos": "RHP"
+    }
+   ],
+   "src": "MLB Stats API (Rule 5 Draft, AAA Phase)",
+   "sid": 952318,
    "status": "official"
   },
   {
@@ -8089,48 +8473,14 @@
    "status": "official"
   },
   {
+   "date": "2026-12-10",
    "type": "sign_minor",
-   "name": "Freilyn Reyes",
-   "team": "ATL",
-   "pos": "SS",
-   "date": "2026-12-08",
-   "summary": "Atlanta Braves signed free agent SS Freilyn Reyes to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952418,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Steven Lugo",
-   "team": "ATL",
-   "pos": "SS",
-   "date": "2026-12-08",
-   "summary": "Atlanta Braves signed free agent SS Steven Lugo to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952417,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Andripher Vizcaino",
-   "team": "ATL",
+   "name": "Cade Marlowe",
+   "team": "COL",
    "pos": "OF",
-   "date": "2026-12-08",
-   "summary": "Atlanta Braves signed free agent OF Andripher Vizcaino to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952420,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Roser Reynoso",
-   "team": "ATL",
-   "pos": "RHP",
-   "date": "2026-12-08",
-   "summary": "Atlanta Braves signed free agent RHP Roser Reynoso to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952419,
-   "status": "official"
+   "summary": "Colorado Rockies agreed to a minor league deal with OF Cade Marlowe, with an invitation to major league spring training (Ari Alexander, 7News Boston, via MLB Trade Rumors).",
+   "src": "MLB Trade Rumors (Ari Alexander, 7News Boston)",
+   "status": "reported"
   }
  ],
  "live": "2026-12-10T15:39:49Z",

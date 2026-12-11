@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "about": "Trade intel the opposing GMs use: who is on the block, what each club is looking for, who is shedding salary, and each club's posture. status: available = shopping him or clearly available; listening = open to offers (price high = they want an overpay); untouchable = ONLY for an entry the owner wrote (owner: true) or a player with a full no-trade clause (ntc: true). A club saying publicly that a player is not available is NOT untouchable: record it as listening with price high and \"denied\": true (owner, 11/24: clubs say things they do not mean). dump = the club is reported to want out of the contract or to move a problem player (the trade engine then treats the deal as a salary dump); ntc = full no-trade clause. Team 'win' overrides the window when reporting shows the baseline is wrong. Master copy lives in the public repo; the daily task refreshes it. OWNER NOTES: an entry with \"owner\": true is the owner's own read of a situation. Never change its status, note or src, and never remove it, because of public reporting or a club's public comments (clubs say things they do not mean). Only a completed move (he is traded, signed elsewhere or retires) takes it off. If new reporting disagrees with an owner entry, leave the entry alone and mention the disagreement in your summary. An entry may carry \"until\": \"YYYY-MM-DD\"; it stops applying after that date, and a task may remove it then.",
  "teams": {
   "LAD": {
@@ -78,7 +78,7 @@
     "DH",
     "2B"
    ],
-   "note": "All in; still needs a starter (lost Gil to Detroit) and more power, and shortstop remains a need. The outfield logjam has Duran and Yoshida on the market (Cotillo/McAdam, MassLive). Breslow says the Bauers deal dented the shopping list and hinted at smaller moves; a right-handed starter fits, since the top four starters are lefties (Ian Browne, MLB.com, 11/27). Linked to Seiya Suzuki (MLBTR, 11/28). Added rotation depth: signed RHP Aaron Civale, 1 yr + 2028 club option (Heyman, NY Post; Cotillo, MassLive, 12/1). Traded OF Jarren Duran to San Diego for minor leaguers OF Alex Conover, RHP Ryan Lynch and RHP Kannon Kemp (Passan, ESPN; Cotillo, MassLive; Speier, Boston Globe, 12/1), easing the outfield logjam. Still had interest in Ketel Marte late on lockout eve (Chris Cotillo, MassLive, 12/1); no deal. Not in on Bryan Abreu (signed SDP) or relievers in the Jason Adam/Pete Fairbanks tier; bullpen help is not a focus (Chris Cotillo, MassLive, via MLBTR, 12/6).",
+   "note": "All in; still needs a starter (lost Gil to Detroit) and more power, and shortstop remains a need. The outfield logjam has Duran and Yoshida on the market (Cotillo/McAdam, MassLive). Breslow says the Bauers deal dented the shopping list and hinted at smaller moves; a right-handed starter fits, since the top four starters are lefties (Ian Browne, MLB.com, 11/27). Linked to Seiya Suzuki (MLBTR, 11/28). Added rotation depth: signed RHP Aaron Civale, 1 yr + 2028 club option (Heyman, NY Post; Cotillo, MassLive, 12/1). Traded OF Jarren Duran to San Diego for minor leaguers OF Alex Conover, RHP Ryan Lynch and RHP Kannon Kemp (Passan, ESPN; Cotillo, MassLive; Speier, Boston Globe, 12/1), easing the outfield logjam. Still had interest in Ketel Marte late on lockout eve (Chris Cotillo, MassLive, 12/1); no deal. Not in on Bryan Abreu (signed SDP) or relievers in the Jason Adam/Pete Fairbanks tier; bullpen help is not a focus (Chris Cotillo, MassLive, via MLBTR, 12/6). Was in talks with SP Michael King before he re-signed with San Diego (Robert Murray, FanSided, via MLBTR, 12/9).",
    "win": "allin",
    "src": [
     "https://www.bostonglobe.com/2026/11/21/sports/american-league-east-offseason-moves/",
@@ -88,7 +88,8 @@
     "https://www.mlbtraderumors.com/2026/11/red-sox-looking-to-supplement-pitching-depth.html",
     "https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
     "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-    "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html"
+    "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html",
+    "https://www.mlbtraderumors.com/2026/12/mets-red-sox-white-sox-were-in-on-michael-king.html"
    ]
   },
   "MIL": {
@@ -113,7 +114,7 @@
     "SP",
     "RP"
    ],
-   "note": "Lost the ALCS in six; Antonetti said payroll will rise and a starter was a primary goal; signed Kris Bubic (1 yr, $17.5M, Passan, ESPN, 11/24); added LHP Foster Griffin (3 yr, $48M, Murray, FanSided, 11/25; official 11/28, José Tena DFA'd). Among about 10 clubs interested in FA LHP reliever Sean Newcomb (Feinsand, MLB.com, via MLBTR, 12/1). Antonetti checked in on a reunion with FA C Austin Hedges, though the club says it's comfortable with Patrick Bailey and its internal catchers (Zack Meisel, The Athletic, via MLBTR, 12/5).",
+   "note": "Lost the ALCS in six; Antonetti said payroll will rise and a starter was a primary goal; signed Kris Bubic (1 yr, $17.5M, Passan, ESPN, 11/24); added LHP Foster Griffin (3 yr, $48M, Murray, FanSided, 11/25; official 11/28, José Tena DFA'd). Among about 10 clubs interested in FA LHP reliever Sean Newcomb (Feinsand, MLB.com, via MLBTR, 12/1). Antonetti checked in on a reunion with FA C Austin Hedges, though the club says it's comfortable with Patrick Bailey and its internal catchers (Zack Meisel, The Athletic, via MLBTR, 12/5). Sent international bonus pool space to Houston for minor league RHP Michael Knorr (Tim Stebbins, MLB.com, 12/9).",
    "win": "contend",
    "shedding": false,
    "src": [
@@ -173,7 +174,7 @@
     "DH",
     "SP"
    ],
-   "note": "Signed NPB RHP Kaima Taira (5 yr, $80M, Heyman, 11/24), 2B Jazz Chisholm Jr. (1 yr + $16M 2028 player option; Passan, ESPN, 11/27; official 11/29, C Shawn Ross DFA'd per Bannon, The Athletic) and LHP reliever Adrian Morejón (5 yr, $115M, a reliever record; Passan, ESPN, 11/28; official 11/29, SS Christian Cairo DFA'd). OF and DH are the top needs (a right-handed OF fits; fewest HR in MLB), one of the 'big three' on Arozarena and Suzuki (Morosi, MLB Network, 11/25). Still shopping starters: King, Holmes on the radar (Nicholson-Smith, Sportsnet, 11/25); Mahle (ATL) and N. Martinez (CHW) signed elsewhere. Also in on Tyler Austin. Still need an outfielder after Morejón; in on Suzuki and Arozarena, with San Diego now the Suzuki frontrunner (MLB.com; Nicholson-Smith, Sportsnet, 11/28). Suzuki went to San Diego (11/29). Nicholson-Smith (Sportsnet) says Toronto is open to more rotation additions and is still after outfield help, top free agents and one-year options alike (via MLB.com, 11/29). Listening on lefty relievers Mason Fluharty and Brendon Little after Morejón (Rosenthal/Bannon, The Athletic, 11/30). Still involved on 2B Brandon Lowe (Nicholson-Smith, Sportsnet, 11/30). Still in play for Randy Arozarena as of 11/29, and could instead take an outfielder on a short deal, with Trent Grisham one name (Nicholson-Smith, Sportsnet, via MLB.com, 11/30). Holmes (Dodgers) and Varsho (Phillies) signed elsewhere (11/30). Atkins: open to more pitching but 'mostly focused' on the lineup (Nicholson-Smith, Sportsnet, 11/30); pursuing outfield help (Rosenthal, The Athletic); a possible Ketel Marte trade partner, and Chisholm could move to the OF if they add an infielder (MLBTR, 11/30). Free agent OF Ian Happ has 'arisen as a potential candidate' (Mitch Bannon, The Athletic, via MLBTR, 12/1). Got RHP Carson Seymour from the Giants for LHP Brendan Cellucci (Passan, ESPN; Murray, FanSided, 12/1). Had interest in Randal Grichuk before he signed with Miami; once the lockout ends, a right-handed hitter is expected to be the priority, plus more offense in general (Mitch Bannon, The Athletic, via MLBTR, 12/6). Still in play for Randy Arozarena as of 11/29, and could instead take an outfielder on a short deal, with Trent Grisham one name (Nicholson-Smith, Sportsnet, via MLB.com, 11/30).",
+   "note": "Signed NPB RHP Kaima Taira (5 yr, $80M, Heyman, 11/24), 2B Jazz Chisholm Jr. (1 yr + $16M 2028 player option; Passan, ESPN, 11/27; official 11/29, C Shawn Ross DFA'd per Bannon, The Athletic) and LHP reliever Adrian Morejón (5 yr, $115M, a reliever record; Passan, ESPN, 11/28; official 11/29, SS Christian Cairo DFA'd). OF and DH are the top needs (a right-handed OF fits; fewest HR in MLB), one of the 'big three' on Arozarena and Suzuki (Morosi, MLB Network, 11/25). Still shopping starters: King, Holmes on the radar (Nicholson-Smith, Sportsnet, 11/25); Mahle (ATL) and N. Martinez (CHW) signed elsewhere. Also in on Tyler Austin. Still need an outfielder after Morejón; in on Suzuki and Arozarena, with San Diego now the Suzuki frontrunner (MLB.com; Nicholson-Smith, Sportsnet, 11/28). Suzuki went to San Diego (11/29). Nicholson-Smith (Sportsnet) says Toronto is open to more rotation additions and is still after outfield help, top free agents and one-year options alike (via MLB.com, 11/29). Listening on lefty relievers Mason Fluharty and Brendon Little after Morejón (Rosenthal/Bannon, The Athletic, 11/30). Still involved on 2B Brandon Lowe (Nicholson-Smith, Sportsnet, 11/30). Still in play for Randy Arozarena as of 11/29, and could instead take an outfielder on a short deal, with Trent Grisham one name (Nicholson-Smith, Sportsnet, via MLB.com, 11/30). Holmes (Dodgers) and Varsho (Phillies) signed elsewhere (11/30). Atkins: open to more pitching but 'mostly focused' on the lineup (Nicholson-Smith, Sportsnet, 11/30); pursuing outfield help (Rosenthal, The Athletic); a possible Ketel Marte trade partner, and Chisholm could move to the OF if they add an infielder (MLBTR, 11/30). Free agent OF Ian Happ has 'arisen as a potential candidate' (Mitch Bannon, The Athletic, via MLBTR, 12/1). Got RHP Carson Seymour from the Giants for LHP Brendan Cellucci (Passan, ESPN; Murray, FanSided, 12/1). Had interest in Randal Grichuk before he signed with Miami; once the lockout ends, a right-handed hitter is expected to be the priority, plus more offense in general (Mitch Bannon, The Athletic, via MLBTR, 12/6). Still in play for Randy Arozarena as of 11/29, and could instead take an outfielder on a short deal, with Trent Grisham one name (Nicholson-Smith, Sportsnet, via MLB.com, 11/30). Still in play for Randy Arozarena as of 11/29, and could instead take an outfielder on a short deal, with Trent Grisham one name (Nicholson-Smith, Sportsnet, via MLB.com, 11/30).",
    "win": "retool",
    "src": [
     "https://www.mlb.com/bluejays/news/examining-the-blue-jays-biggest-offseason-needs",
@@ -302,7 +303,7 @@
     "SP",
     "OF"
    ],
-   "note": "Won the AL West, swept in the Wild Card round; new GM Randy Flores. Owner Jim Crane does not expect a teardown. Thin in the outfield and rotation, with one infielder too many now that Correa is healthy. Rotation is thin behind Hunter Brown; wants at least one starter (Rosenthal, The Athletic; McTaggart, MLB.com). One of three clubs (with Toronto and San Diego) reported in on FA OF Randy Arozarena (MLBTR, 11/30). Acquired RHP Jeff Criswell from Colorado for minor league RHP Charlie Weber (club announcement, 12/1). Acquired RHP Garrett Stallings from Milwaukee for minor league C Luis De Leon (Curt Hogg, Milwaukee Journal Sentinel, 12/1).",
+   "note": "Won the AL West, swept in the Wild Card round; new GM Randy Flores. Owner Jim Crane does not expect a teardown. Thin in the outfield and rotation, with one infielder too many now that Correa is healthy. Rotation is thin behind Hunter Brown; wants at least one starter (Rosenthal, The Athletic; McTaggart, MLB.com). One of three clubs (with Toronto and San Diego) reported in on FA OF Randy Arozarena (MLBTR, 11/30). Acquired RHP Jeff Criswell from Colorado for minor league RHP Charlie Weber (club announcement, 12/1). Acquired RHP Garrett Stallings from Milwaukee for minor league C Luis De Leon (Curt Hogg, Milwaukee Journal Sentinel, 12/1). Traded minor league RHP Michael Knorr to Cleveland for international bonus pool space (Tim Stebbins, MLB.com, 12/9).",
    "win": "contend",
    "src": [
     "https://www.mlb.com/news/5-questions-facing-astros-in-2026-offseason",
@@ -371,7 +372,7 @@
     "OF",
     "RP"
    ],
-   "note": "A breakthrough 2026 has Getz talking about improving a contender early in its window; impact starting pitching is the top priority even after signing Dustin May. Signed OF Tyrone Taylor (2 yr, $17M; Heyman, NY Post, 11/24). Signed SP Nick Martinez (2 yr, $44M; Heyman, NY Post, 11/28). Has monitored the Logan Webb trade market (Bruce Levine, 670 The Score, via MLBTR, 11/29). Traded DFA'd UT Rikuu Nishida to Colorado for minor league LHP Garrett Brewer (Feinsand; Harding, MLB.com, 12/1).",
+   "note": "A breakthrough 2026 has Getz talking about improving a contender early in its window; impact starting pitching is the top priority even after signing Dustin May. Signed OF Tyrone Taylor (2 yr, $17M; Heyman, NY Post, 11/24). Signed SP Nick Martinez (2 yr, $44M; Heyman, NY Post, 11/28). Has monitored the Logan Webb trade market (Bruce Levine, 670 The Score, via MLBTR, 11/29). Traded DFA'd UT Rikuu Nishida to Colorado for minor league LHP Garrett Brewer (Feinsand; Harding, MLB.com, 12/1). Was in talks with SP Michael King, who would have been its ace, before he re-signed with San Diego (Robert Murray, FanSided, via MLBTR, 12/9).",
    "win": "ascend",
    "src": [
     "https://chicago.suntimes.com/white-sox/2026/11/09/breaking-down-white-sox-offseason-needs-as-gm-meetings-open-in-las-vegas",
@@ -379,7 +380,8 @@
     "https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html",
     "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
     "https://www.mlbtraderumors.com/2026/11/cubs-white-sox-interested-in-logan-webb.html",
-    "https://www.mlbtraderumors.com/2026/12/rockies-to-acquire-rikuu-nishida.html"
+    "https://www.mlbtraderumors.com/2026/12/rockies-to-acquire-rikuu-nishida.html",
+    "https://www.mlbtraderumors.com/2026/12/mets-red-sox-white-sox-were-in-on-michael-king.html"
    ]
   },
   "ARI": {
@@ -585,7 +587,7 @@
     "OF"
    ],
    "shedding": false,
-   "note": "Signed Skubal (9/$450M), Goldschmidt (1/$8M, 1B platoon with Jared Young) and LHP reliever Alex Vesia (3/$39M; Sammon, The Athletic, 11/28); extended RF Carson Benge (8/$130M; Heyman, NY Post, 11/28); still want relievers, a 1B/DH bat and possibly a starter, now more opportunistically: McLean and Christian Scott are locked in, the last two spots open to Manaea, Senga, Megill, Thornton and Tong (Sammon, The Athletic, 11/26). Want a right-handed bench outfielder, since Soto, Ewing and Benge all hit lefty (Sammon; Rosenthal, The Athletic). Earlier talks with Mahle (re-signed with ATL 11/28), Boyd and Imanaga (signed with TEX 11/29) (Sammon, 11/24); interested in Tyler Austin (Sherman, NY Post), Michael King (MLB.com, 11/24); Chisholm signing with Toronto (11/27). Added RHP Joel Payamps on a minor league deal ($2.5M in the majors) (Heyman, via MLB.com, 11/29). Boyd signed with Tampa Bay, 1 yr/$13M (Heyman; Passan, 11/30). Signed RHP Riley Thompson (2 yr, $7M; Sammon, The Athletic, 11/30), a KBO starter likely used as a swingman; needs a 40-man spot. Thompson's deal is official; RHP Austin Warren was designated to make room (club; Sherman, NY Post, 12/1). Passed on Adrián Morejón because the qualifying offer would have cost picks and pool money (Chelsea Janes, SNY, via MLBTR, 12/8).",
+   "note": "Signed Skubal (9/$450M), Goldschmidt (1/$8M, 1B platoon with Jared Young) and LHP reliever Alex Vesia (3/$39M; Sammon, The Athletic, 11/28); extended RF Carson Benge (8/$130M; Heyman, NY Post, 11/28); still want relievers, a 1B/DH bat and possibly a starter, now more opportunistically: McLean and Christian Scott are locked in, the last two spots open to Manaea, Senga, Megill, Thornton and Tong (Sammon, The Athletic, 11/26). Want a right-handed bench outfielder, since Soto, Ewing and Benge all hit lefty (Sammon; Rosenthal, The Athletic). Earlier talks with Mahle (re-signed with ATL 11/28), Boyd and Imanaga (signed with TEX 11/29) (Sammon, 11/24); interested in Tyler Austin (Sherman, NY Post), Michael King (MLB.com, 11/24); Chisholm signing with Toronto (11/27). Added RHP Joel Payamps on a minor league deal ($2.5M in the majors) (Heyman, via MLB.com, 11/29). Boyd signed with Tampa Bay, 1 yr/$13M (Heyman; Passan, 11/30). Signed RHP Riley Thompson (2 yr, $7M; Sammon, The Athletic, 11/30), a KBO starter likely used as a swingman; needs a 40-man spot. Thompson's deal is official; RHP Austin Warren was designated to make room (club; Sherman, NY Post, 12/1). Passed on Adrián Morejón because the qualifying offer would have cost picks and pool money (Chelsea Janes, SNY, via MLBTR, 12/8). Were in talks with SP Michael King before he re-signed with San Diego (4/$108M) (Robert Murray, FanSided, via MLBTR, 12/9).",
    "src": [
     "https://www.mlbtraderumors.com/2026/09/offseason-outlook-new-york-mets-16.html",
     "https://www.mlbtraderumors.com/2026/11/mets-rumors-tarik-skubal-meeting-free-agent.html",
@@ -595,7 +597,8 @@
     "https://www.mlbtraderumors.com/2026/11/mets-rumors-rotation-manaea-senga-outfield.html",
     "https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html",
     "https://www.mlb.com/news/joel-payamps-mets-minor-league-contract",
-    "https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html"
+    "https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html",
+    "https://www.mlbtraderumors.com/2026/12/mets-red-sox-white-sox-were-in-on-michael-king.html"
    ]
   }
  },
@@ -1775,6 +1778,8 @@
   "MLBTR: Marlins Notes: Alcantara, Free Agency, Marsee (Jackson, Miami Herald; De Nicola, MLB.com; Murray, FanSided; 12/7) https://www.mlbtraderumors.com/2026/12/marlins-rumors-sandy-alcantara-extension-jakob-marsee-rehab.html",
   "MLBTR: Mets Didn't Pursue Adrian Morejon Because Of Qualifying Offer (Janes, SNY; 12/8) https://www.mlbtraderumors.com/",
   "MLBTR: Reid Detmers Will Be The Center Of Attention Post-Lockout (Morgenstern; 12/7) https://www.mlbtraderumors.com/page/2",
-  "FanSided: Devers trade twist, Marte, Gore (Rosenthal, The Athletic; Olney, ESPN; 12/5) https://fansided.com/mlb/mlb-rumors-rafael-devers-trade-twist-and-how-to-watch-juan-soto-play-this-winter"
+  "FanSided: Devers trade twist, Marte, Gore (Rosenthal, The Athletic; Olney, ESPN; 12/5) https://fansided.com/mlb/mlb-rumors-rafael-devers-trade-twist-and-how-to-watch-juan-soto-play-this-winter",
+  "MLBTR: Mets, Red Sox, White Sox Were In On Michael King (Murray, FanSided; 12/9) https://www.mlbtraderumors.com/2026/12/mets-red-sox-white-sox-were-in-on-michael-king.html",
+  "MLBTR: Astros Acquire International Bonus Money From Guardians (Stebbins, MLB.com; 12/9) https://www.mlbtraderumors.com/2026/12/astros-acquire-international-bonus-money-from-guardians.html"
  ]
 }
