@@ -644,7 +644,7 @@ function projTxt(id){
 }
 function warB(w){const c=w>=4?'w4':w>=2.5?'w3':w>=1?'w2':'w1';return `<span class="war ${c}">${w.toFixed(1)}</span>`}
 function fvB(f){if(!f)return '';const n=fvn(f);const c=n>=55?'f55':n>=50?'f50':n>=45?'f45':n>=40?'f40':'';return `<span class="fv ${c}">${esc(f)}</span>`}
-function pwar(id){return P[id].proj?P[id].proj.war:0}
+function pwar(id){const p=P[id];return p&&p.proj?p.proj.war:0}
 function grpOf(id){
   if(isP(id))return 'P';
   const f=String(P[id].pos||'').split('/')[0];
@@ -784,7 +784,19 @@ function showErr(e,where){try{let b=document.getElementById('errbar');if(!b){b=d
   const st=String(e&&e.stack||'').split('\n').slice(0,4).map(x=>x.replace(/https?:\/\/[^\s)]*\//g,'').trim()).join(' · ');
   b.textContent=`Something broke${where?' ('+where+')':''}: ${e&&e.message||e}. ${st} [build ${typeof BUILD==='undefined'?'?':BUILD}, screen ${UI&&UI.tab}${UI&&UI.tab==='season'?'/'+(UI.seView||'home')+'/'+(SE?SE.phase+' day '+SE.day:'no season'):''}] Tap to close, and send this text to Claude.`}catch(x){}}
 window.addEventListener('error',ev=>{if(ev&&ev.error)showErr(ev.error,'script')});
-function render(){try{render0()}catch(e){showErr(e,'drawing the screen');throw e}}
+// a save can name a player the data does not have right now (a record made by a real move or the added minor leaguers that has not loaded, or is gone):
+// he is set aside in S.hold with his slot, and put back when his record is there again, so the screens never read a missing player
+function sScrub(){if(!S||!S.lineup||!P||!D)return 0;let n=0;try{ensureDep();const H=S.hold||(S.hold={});
+  const put=(k,id)=>{H[k+'|'+id]=id;n++};
+  for(const [t,a] of [['L',S.lineup],['B',S.bench],['P',S.pen]])(a||[]).forEach((x,i)=>{if(x&&x[1]&&!P[x[1]]){put(t+i,x[1]);x[1]=null}});
+  (S.rot||[]).forEach((id,i)=>{if(id&&!P[id]){put('R'+i,id);S.rot[i]=null}});
+  for(const [t,nm] of [['H','hdep'],['D','pdep']]){const a=S[nm]||[];if(a.some(id=>id&&!P[id])){a.forEach((id,i)=>{if(id&&!P[id])put(t+i,id)});S[nm]=a.filter(id=>!id||P[id])}}
+  const inUse=new Set(SLOTKEYS().map(getSlot).filter(Boolean));
+  for(const hk in H){const id=H[hk];if(!P[id])continue;delete H[hk];n++;if(inUse.has(id)||!isMets(id))continue;const k=hk.split('|')[0],t=k[0],i=+k.slice(1);
+    const arr=t==='L'?S.lineup:t==='B'?S.bench:t==='P'?S.pen:null;
+    if(arr&&arr[i]&&!arr[i][1])arr[i][1]=id;else if(t==='R'&&i<S.rot.length&&!S.rot[i])S.rot[i]=id;else (P[id].pit?S.pdep:S.hdep).push(id);inUse.add(id)}
+  if(!Object.keys(H).length)delete S.hold}catch(e){}return n}
+function render(){try{sScrub()}catch(e){}try{render0()}catch(e){showErr(e,'drawing the screen');throw e}}
 function render0(){
   renderTiles();
   const c=cbt();
@@ -4616,7 +4628,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261209230439';
+const BUILD='20261211013445';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
@@ -4993,7 +5005,7 @@ function switchTeam(code){
   IL60=new Set(D.il60By[code]||[]);
   BASE_METS=Object.keys(P).filter(id=>P[id].team===ME);
   S=baseline();BASE_T=cbt().total;
-  S=load()||S;applyYear();userFA();txSlotMine();HIST=[];seLoad();UI.sel=null;UI.tOut.clear();UI.tIn.clear();UI.tAdd40.clear();UI.tCash=0;
+  S=load()||S;sScrub();applyYear();userFA();txSlotMine();HIST=[];seLoad();UI.sel=null;UI.tOut.clear();UI.tIn.clear();UI.tAdd40.clear();UI.tCash=0;
   if(UI.tTeam===ME||!D.teams[UI.tTeam])UI.tTeam=ME==='NYM'?'ATL':'NYM';
   $('#teamPick').value=ME;$('#hTeam').textContent=MEN();document.title='Virtual Hot Stove GM · '+MEN();
   try{localStorage.setItem('gm-last-team',ME)}catch(e){}
