@@ -2522,11 +2522,18 @@ function gmTalkHTML(E,code,outSel,inSel,cashM){if(E.verdict==='locked')return ''
     ${T&&T.done&&live||E.verdict==='accept'?'':`<textarea id="gmSay" maxlength="300" rows="2" placeholder="Talk to him: make a point, ask who he wants, say &quot;I'll add ...&quot; or &quot;ok, deal&quot;" aria-label="Your reply to the ${esc(tnm(code))} GM"></textarea>
     <div class="dact" style="margin-top:6px;justify-content:space-between;align-items:center"><span class="hint" style="flex:1;min-width:0">He answers what you say and checks it against the numbers. A true point can tip a close deal. Tap a button above to make that change to the offer.</span><button class="btn primary" type="button" data-act="gmsay">Send</button></div>`}</div>`}
 /* untouchable to the club that holds him */
+/* our own measure of a farm system: the top ten prospects on our grades, each 5 grades doubling; the best twelve of the 30 count as a good farm (owner, 12/11) */
+let _dfC=null,_dfT=0;
+function farmOwn(){const now=Date.now();if(_dfC&&now-_dfT<3000)return _dfC;const sc={};for(const c in D.teams){let v=0;try{v=orgPros(c).map(hsGrade).sort((a,b)=>b-a).slice(0,10).reduce((s,x)=>s+Math.pow(2,(x-40)/5),0)}catch(e){}sc[c]=v}
+  const ord=Object.keys(sc).sort((a,b)=>sc[b]-sc[a]);const rk={};ord.forEach((c,i)=>rk[c]=i+1);_dfC=rk;_dfT=now;return rk}
+function deepFarm(code){return (farmOwn()[code]||99)<=12}
 function untouchable(id,code){const p=P[id],c=ctx(code),gp=pgrp(id),it=intelOf(id);
   if(it&&it.status==='untouchable'&&intelOn(it))return 'reported untouchable';
   if(it&&it.status==='available')return '';
   /* a club that has just bought out a young player's arbitration years and a year or two of free agency is building around him (owner, 11/23) */
   if(extFresh(id)&&(p.age||30)<=27&&ctrl(id).length>=4)return 'just extended';
+  /* owner, 12/11: a club with a good farm system has no untouchables, apart from a player it has just extended (or one the owner / a no-trade clause holds, above): it always has someone coming, so the price decides */
+  if(deepFarm(code))return '';
   if(established(id)){if(it&&it.status==='listening'&&!it.pub)return (p.proj.war>=5.5&&ctrl(id).length>=2)?'franchise player':'';const w=p.proj.war,cy=ctrl(id).length,age=p.age||28;
     if(w>=5.5&&cy>=2)return 'franchise player';
     if(age<=27&&cy>=3&&w>=3.5)return 'young core player';
@@ -4628,7 +4635,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261211013445';
+const BUILD='20261211193518';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
