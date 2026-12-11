@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -8481,6 +8481,16 @@
    "pos": "OF",
    "summary": "Colorado Rockies agreed to a minor league deal with OF Cade Marlowe, with an invitation to major league spring training (Ari Alexander, 7News Boston, via MLB Trade Rumors).",
    "src": "MLB Trade Rumors (Ari Alexander, 7News Boston)",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "sign_minor",
+   "name": "R.J. Dabovich",
+   "team": "LAD",
+   "pos": "RHP",
+   "summary": "Los Angeles Dodgers agreed to a minor league contract with RHP R.J. Dabovich for 2027 (FanGraphs Roster Resource offseason tracker).",
+   "src": "FanGraphs Roster Resource offseason tracker",
    "status": "reported"
   }
  ],
