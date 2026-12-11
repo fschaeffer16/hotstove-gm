@@ -2532,19 +2532,10 @@ function untouchable(id,code){const p=P[id],c=ctx(code),gp=pgrp(id),it=intelOf(i
   if(it&&it.status==='available')return '';
   /* a club that has just bought out a young player's arbitration years and a year or two of free agency is building around him (owner, 11/23) */
   if(extFresh(id)&&(p.age||30)<=27&&ctrl(id).length>=4)return 'just extended';
-  /* owner, 12/11: a club with a good farm system has no untouchables, apart from a player it has just extended (or one the owner / a no-trade clause holds, above): it always has someone coming, so the price decides */
-  if(deepFarm(code))return '';
-  if(established(id)){if(it&&it.status==='listening'&&!it.pub)return (p.proj.war>=5.5&&ctrl(id).length>=2)?'franchise player':'';const w=p.proj.war,cy=ctrl(id).length,age=p.age||28;
-    if(w>=5.5&&cy>=2)return 'franchise player';
-    if(age<=27&&cy>=3&&w>=3.5)return 'young core player';
-    if((c.win==='rebuild'||c.win==='ascend')&&age<=26&&cy>=4&&w>=2.5)return 'part of their young core';
-    if((c.win==='allin'||c.win==='contend')&&w>=4.5)return 'core player on a contender';
-    return ''}
-  const rk=orgPros(code).indexOf(id)+1;
-  if(logjam(id,code))return '';
-  if(rk===1&&hsGrade(id)>=58&&(prof(code).pros==='hoard'||c.win==='ascend'||c.win==='rebuild'))return 'their top prospect';
+  /* owner, 12/11: "Teams like the A's and other with good farm systems have no untouchables unless it's someone they just signed to an extension",
+     then "I told you to stop acting like everyone is untouchable": no club has an untouchable of the engine's own making any more (no franchise player,
+     young core or top prospect block). Only the owner's entries, a no-trade clause and a fresh extension are a flat no; for everyone else the price decides. */
   return ''}
-/* a weighted package: the best piece counts fully, extra pieces count for less (quantity can't buy quality) */
 function pkg(list,w0){const pos=list.filter(x=>x.pts>0).sort((a,b)=>b.pts-a.pts),neg=list.filter(x=>x.pts<=0);const w=[1,.55,.35,.22,.15,.1];
   /* w0 = the flatter walk-year weights: they apply to real pieces only (graded 45+). Depth pieces never add up to a good player (checked 11/27: four
      depth prospects were landing a walk-year starter). */
@@ -4059,7 +4050,12 @@ const ipf=o=>Math.floor(o/3)+(o%3?'.'+o%3:'');
 const INJH=[['hamstring strain',14,28,16,'hamstring'],['oblique strain',28,42,9,'oblique'],['calf strain',12,25,6,'calf'],['quad strain',12,25,5,'quad'],['groin strain',12,25,4,'groin'],['lower back strain',10,24,7,'back'],['broken hand (hit by pitch)',30,50,5,'wrist'],['wrist sprain',12,30,4,'wrist'],['thumb sprain',15,35,4,'thumb'],['knee sprain',15,60,6,'knee'],['ankle sprain',10,25,6,'ankle'],['shoulder strain',15,45,5,'shoulder'],['concussion',7,14,3,'head'],['hip inflammation',15,35,3,'hip'],['torn ACL',999,999,.6,'knee'],['hamate surgery',40,60,1.5,'wrist'],['foot fracture',25,55,3,'foot'],['elbow inflammation',15,40,2,'elbow']];
 const INJP=[['shoulder inflammation',20,45,14,'shoulder'],['elbow inflammation',18,40,12,'elbow'],['forearm strain',30,75,9,'forearm'],['torn UCL (Tommy John surgery)',999,999,3.5,'elbow'],['lat strain',40,80,5,'lat'],['oblique strain',28,42,6,'oblique'],['lower back strain',15,25,6,'back'],['blister',15,15,5,'blister'],['hamstring strain',15,28,3,'hamstring'],['groin strain',15,28,3,'groin'],['calf strain',15,25,2,'calf'],['biceps tendinitis',15,30,5,'shoulder'],['flexor strain',45,90,4,'elbow'],['knee inflammation',15,30,2,'knee'],['rotator cuff strain',45,100,3,'shoulder'],['hip inflammation',15,30,2,'hip'],['neck stiffness',15,20,2,'neck']];
 function seRisk(id){const p=P[id],h=SN.inj[id],a=p.age||28;return (h?h.r:SN.inj0||1)*(a>=36?1.35:a>=33?1.15:a<26?.9:1)*(String(p.pos).split('/')[0]==='C'?1.15:1)}
-function seHurt(id,day,code){const p=P[id],T=p.p?INJP:INJH,h=SN.inj[id],w=T.map(x=>x[3]*(h&&h.b&&h.b.includes(x[4])?4:1));
+/* owner, 12/11: "you had two more of my guys coming off TJS tear their UCL's. That doesn't happen." A pitcher whose elbow was rebuilt since 2023
+   (Tommy John or an internal brace: the injury history, the surgery list, the Opening Day report, or a surgery in an earlier sim season) almost never
+   tears it again: the tear is 1/25 as likely for him as for anyone else, and his elbow is not treated as a sore spot that keeps coming back. */
+function elbowFixed(id){try{const h=SN&&SN.inj&&SN.inj[id];if(h&&h.tj>=2023)return 1;const L=tjOf(id);if(L&&L.some(e=>e[1]!=='x'&&+String(e[0]).slice(0,4)>=2023))return 1;
+  const re=/tommy john|ucl|internal brace/i,o=(SN&&SN.od&&SN.od[id])||(SN&&SN.od0&&SN.od0[id])||(S&&S.carryOD&&S.carryOD[id]);if(o&&re.test(o.what||''))return 1}catch(e){}return 0}
+function seHurt(id,day,code){const p=P[id],T=p.p?INJP:INJH,h=SN.inj[id],fx=p.p&&elbowFixed(id),w=T.map(x=>{const tear=x[1]>=999&&x[4]==='elbow';if(fx&&x[4]==='elbow')return x[3]*(tear?.04:1);return x[3]*(h&&h.b&&h.b.includes(x[4])?(tear?2:4):1)});
   let r=seRnd()*w.reduce((a,b)=>a+b,0),i=0;for(;i<T.length-1;i++){r-=w[i];if(r<=0)break}
   const t=T[i],d=t[1]>=999?999:Math.max(p.p?15:10,Math.round(t[1]+seRnd()*(t[2]-t[1])));
   SE.il[id]={ret:d>=999?999:day+1+d,what:t[0],t:code,d0:day};
@@ -4635,7 +4631,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261211193518';
+const BUILD='20261211194102';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
