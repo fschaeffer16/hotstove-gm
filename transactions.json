@@ -6538,14 +6538,15 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/rays-sign-jake-eder-pitcher.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-01",
    "type": "sign_minor",
    "summary": "Mets sign posted CPBL RHP Jyun-Yue Tseng to a minor league deal (Francys Romero, BeisbolFR, via MLBTR). He's 25, a reliever with a 2.36 ERA, 91 saves and nearly 13 K/9 over six seasons with the Fubon Guardians; fastball 93-96 mph plus a slurve. The Mets owe Fubon a posting fee of 25% of his signing bonus.",
    "name": "Jyun-Yue Tseng",
    "team": "NYM",
    "pos": "RHP",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-to-sign-jyun-yue-tseng-to-minor-league-deal.html"
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/mets-to-sign-jyun-yue-tseng-to-minor-league-deal.html",
+   "sid": 952446
   },
   {
    "status": "reported",
@@ -9050,6 +9051,7 @@
   952417,
   952418,
   952419,
-  952420
+  952420,
+  952446
  ]
 }
