@@ -8464,6 +8464,17 @@
   },
   {
    "type": "sign_minor",
+   "name": "Anthony Calderon",
+   "team": "ATL",
+   "pos": "C",
+   "date": "2026-12-09",
+   "summary": "Atlanta Braves signed free agent C Anthony Calderon to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952490,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
    "name": "Jose Galarraga",
    "team": "ATL",
    "pos": "RHP",
@@ -8494,6 +8505,28 @@
    "status": "reported"
   },
   {
+   "type": "sign_minor",
+   "name": "Ruddy Perez",
+   "team": "NYM",
+   "pos": "?",
+   "date": "2026-12-10",
+   "summary": "New York Mets signed free agent Ruddy Perez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952509,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Abner Pagua",
+   "team": "NYM",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "New York Mets signed free agent RHP Abner Pagua to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952511,
+   "status": "official"
+  },
+  {
    "date": "2026-12-11",
    "type": "trade",
    "summary": "Arizona Diamondbacks sent IF Danny Serretti (non-40-man) to the Boston Red Sox as the player to be named later, completing the November trade that sent RHP Johan Oviedo to Arizona for LHP Luke Dotson (Gabrielle Starr, Boston Herald, via MLBTR). Allowed during the lockout because Serretti is a minor leaguer.",
@@ -8508,17 +8541,6 @@
    ],
    "src": "https://www.mlbtraderumors.com/2026/12/red-sox-acquire-danny-serretti-as-ptbnl-in-johan-oviedo-trade.html",
    "status": "reported"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Anthony Calderon",
-   "team": "ATL",
-   "pos": "C",
-   "date": "2026-12-09",
-   "summary": "Atlanta Braves signed free agent C Anthony Calderon to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952490,
-   "status": "official"
   },
   {
    "type": "release",
@@ -8543,28 +8565,6 @@
    "status": "official"
   },
   {
-   "type": "sign_minor",
-   "name": "Ruddy Perez",
-   "team": "NYM",
-   "pos": "?",
-   "date": "2026-12-10",
-   "summary": "New York Mets signed free agent Ruddy Perez to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952509,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Abner Pagua",
-   "team": "NYM",
-   "pos": "RHP",
-   "date": "2026-12-10",
-   "summary": "New York Mets signed free agent RHP Abner Pagua to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952511,
-   "status": "official"
-  },
-  {
    "type": "release",
    "name": "Anthony Delgado",
    "team": "NYM",
@@ -8573,6 +8573,59 @@
    "summary": "DSL Mets Orange released OF Anthony Delgado.",
    "src": "MLB Stats API",
    "sid": 952508,
+   "status": "official"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "trade",
+   "summary": "Chicago Cubs acquired IF Javier Rivas (24; Double-A Altoona) from the Pittsburgh Pirates for RHP Zac Leigh (29; Triple-A Iowa reliever). A swap of minor leaguers; neither is on a 40-man roster, so it is allowed during the lockout (Jordan Bastian, MLB.com, via MLBTR).",
+   "players": [
+    {
+     "name": "Zac Leigh",
+     "from": "CHC",
+     "to": "PIT",
+     "forty": false,
+     "pos": "RHP"
+    },
+    {
+     "name": "Javier Rivas",
+     "from": "PIT",
+     "to": "CHC",
+     "forty": false,
+     "pos": "INF"
+    }
+   ],
+   "src": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-zac-leigh-from-cubs-for-javier-rivas.html",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "sign_minor",
+   "name": "Simeon Woods Richardson",
+   "team": "MIL",
+   "pos": "RHP",
+   "summary": "Milwaukee Brewers agreed to a minor league deal with RHP Simeon Woods Richardson (26), with an invitation to big league spring training; he had a 6.68 ERA in 66 innings for Minnesota and Toronto in 2026 (Adam McCalvy, MLB.com, via MLBTR).",
+   "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "sign_minor",
+   "name": "Sem Robberse",
+   "team": "MIL",
+   "pos": "RHP",
+   "summary": "Milwaukee Brewers agreed to a minor league deal with RHP Sem Robberse (25; formerly in the Blue Jays and Cardinals systems, back from Tommy John surgery), with an invitation to big league spring training (HonkbalSoftbalNL, via MLBTR).",
+   "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "retire",
+   "name": "Rob Refsnyder",
+   "team": "FA",
+   "pos": "OF",
+   "summary": "Free agent OF/1B Rob Refsnyder, 35, is retiring after 11 MLB seasons and joining the Cardinals' baseball operations department as a hitting analyst (Cardinals announcement, via MLBTR). Seattle released him in August 2026.",
+   "src": "https://www.mlbtraderumors.com/2026/12/rob-refsnyder-retires-joins-cardinals-in-baseball-ops-role.html",
    "status": "official"
   }
  ],
