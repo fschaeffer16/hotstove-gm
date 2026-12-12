@@ -8541,9 +8541,42 @@
    "src": "MLB Stats API",
    "sid": 952496,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ruddy Perez",
+   "team": "NYM",
+   "pos": "?",
+   "date": "2026-12-10",
+   "summary": "New York Mets signed free agent Ruddy Perez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952509,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Abner Pagua",
+   "team": "NYM",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "New York Mets signed free agent RHP Abner Pagua to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952511,
+   "status": "official"
+  },
+  {
+   "type": "release",
+   "name": "Anthony Delgado",
+   "team": "NYM",
+   "pos": "OF",
+   "date": "2026-12-11",
+   "summary": "DSL Mets Orange released OF Anthony Delgado.",
+   "src": "MLB Stats API",
+   "sid": 952508,
+   "status": "official"
   }
  ],
- "live": "2026-12-12T05:47:51Z",
+ "live": "2026-12-12T05:57:55Z",
  "seen_sids": [
   950119,
   950220,
@@ -9125,6 +9158,11 @@
   952504,
   952505,
   952506,
-  952507
+  952507,
+  952508,
+  952509,
+  952511,
+  952513,
+  952514
  ]
 }

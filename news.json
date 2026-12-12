@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "New York Mets signed free agent Ruddy Perez to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-12T05:57:55Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "New York Mets signed free agent RHP Abner Pagua to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-12T05:57:55Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "DSL Mets Orange released OF Anthony Delgado.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-12T05:57:55Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
    "title": "Atlanta Braves signed free agent C Anthony Calderon to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3097,41 +3130,7 @@
    "teams": [
     "COL"
    ]
-  },
-  {
-   "title": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-01T21:24:05Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PIT",
-    "KCR"
-   ]
-  },
-  {
-   "title": "Royals Designate Spencer Bivens, Steven Zobac For Assignment",
-   "blurb": "The Royals announced Tuesday that right-handers Spencer Bivens and Steven Zobac have been designated for assignment. That opens a pair of 40-man roster spots for recent free agent additions Myles Straw (one year, $4.5MM) and Craig Kimbrel (one year, $1.5MM). (Kansas City also announced a trade swapp",
-   "link": "https://www.mlbtraderumors.com/2026/12/royals-dfa-spencer-bivens-steven-zobac.html",
-   "time": "2026-12-01T21:22:48Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "KCR"
-   ]
-  },
-  {
-   "title": "Royals sign Myles Straw to one-year, $4.5 million contract",
-   "blurb": "The Royals signed outfielder Myles Straw to a one-year, $4.5 million contract, giving them a defensive-minded, veteran alternative to Kyle Isbel in center field.",
-   "link": "https://www.espn.com/mlb/story/_/id/50656766/royals-sign-myles-straw-one-year-45-million-contract",
-   "time": "2026-12-01T21:21:13Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "KCR"
-   ]
   }
  ],
- "updated": "2026-12-12T05:47:51Z"
+ "updated": "2026-12-12T05:57:55Z"
 }
