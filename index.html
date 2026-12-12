@@ -3376,8 +3376,14 @@ function ownOf(id){const p=P[id];if(!p||!MX||!MX.own)return null;if(!_ownIx){_ow
 /* our ranking arrived or the id lookup changed: every cached prospect value, rank and backlog read is stale */
 function ownReset(){_ovR={};_rank=null;_ownV=null;_ownPos=null;_midIx=null;_vw={};try{_lgjK=''}catch(e){}}
 function midToId(mid){if(!_midIx||_midIx._n!==Object.keys(P).length){_midIx={_n:Object.keys(P).length};for(const id in P){if(P[id].team==='DUP')continue;const m=P[id].mx||((metaOf(id)||{}).id);if(m&&!_midIx[m])_midIx[m]=id}}return _midIx[mid]||null}
-function ownHTML(id){const r=ownOf(id);if(!r)return '';const kv=(l,v)=>`<div class="kv"><span>${l}</span><b style="text-align:right">${v}</b></div>`,pl=r[10],fg=r[11];
-  return kv('In all of the minors',`No. ${r[7]} <span class="hint" style="font-weight:400">of ${MX.own.n.toLocaleString()}</span>`)+kv(`In the ${esc(tnm(r[3])||r[3])} system`,`No. ${r[8]}`)+
+/* where a ranked player is NOW (owner, 12/12: players taken in the minor-league Rule 5 draft were still listed with their old clubs): the ranking file carries the
+   organization he was in when it was built, so the screen reads the live roster instead (real moves and the user's own), and numbers each system from that */
+let _rkL=null;
+function rkLive(){const n=Object.keys(P).length,k=n+'|'+ME+'|'+Object.keys(S.team||{}).length+'|'+(S.log?S.log.length:0);if(_rkL&&_rkL.k===k)return _rkL;
+  const org=new Map(),sys=new Map(),cnt={};for(const r of MX.own.rows.slice().sort((a,b)=>a[7]-b[7])){const id=(r[15]&&P[r[15]]?r[15]:null)||midToId(r[0]),o=id?owner(id):r[3],c=D.teams[o]?o:(id?'FA':r[3]);org.set(r,c);if(D.teams[c]){cnt[c]=(cnt[c]||0)+1;sys.set(r,cnt[c])}}
+  return _rkL={k,org,sys}}
+function ownHTML(id){const r=ownOf(id);if(!r)return '';const LV=rkLive(),lo=LV.org.get(r),ls=LV.sys.get(r);const kv=(l,v)=>`<div class="kv"><span>${l}</span><b style="text-align:right">${v}</b></div>`,pl=r[10],fg=r[11];
+  return kv('In all of the minors',`No. ${r[7]} <span class="hint" style="font-weight:400">of ${MX.own.n.toLocaleString()}</span>`)+(D.teams[lo]?kv(`In the ${esc(tnm(lo)||lo)} system`,`No. ${ls}`):kv('Organization','Free agent'))+
     `<p class="hint" style="margin:8px 0 2px"><b>What goes into it</b></p>`+
     kv('MLB Pipeline',pl[0]?`No. ${pl[0]} overall${pl[1]?' · No. '+pl[1]+' in system':''}`:pl[1]?`No. ${pl[1]} in system`:'not listed')+
     kv('FanGraphs',fg[0]?`No. ${fg[0]} overall${fg[1]?' · '+esc(fg[1])+' FV':''}`:fg[1]?`${esc(fg[1])} FV${fg[2]?' · No. '+fg[2]+' in system':''}`:'not listed')+
@@ -3385,7 +3391,7 @@ function ownHTML(id){const r=ownOf(id);if(!r)return '';const kv=(l,v)=>`<div cla
     `${r[12].length?`<p class="hint" style="margin:6px 0 0">${esc(r[12].filter(x=>!/^(MLB Pipeline|FanGraphs|No\. \d+ in the system|our data|on neither|no full-season)/.test(x)).join(' · '))}</p>`:''}<p class="hint" style="margin:6px 0 0">Our ranking puts MLB Pipeline's list, FanGraphs' list and our own read of his record and measurements together (40% / 25% / 35%).${r[13]>=2?` His measured tools are the best average of ${r[13]} sources.`:''}</p>`}
 function renderRank(){if(!MX||!MX.own)return `<div><h2 style="margin-top:0">Our Prospect Rankings</h2><p class="hint">Loading…</p></div>`;
   const U=UI.rk=UI.rk||{org:'ALL',k:'all',q:''},orgs=Object.keys(D.teams).sort((a,b)=>tnm(a).localeCompare(tnm(b)));
-  let L=MX.own.rows.filter(r=>(U.org==='ALL'||r[3]===U.org)&&(U.k==='all'||(U.k==='p')===!!r[9])&&(!U.q||r[1].toLowerCase().includes(U.q.toLowerCase())));
+  const LV=rkLive();let L=MX.own.rows.filter(r=>(U.org==='ALL'||LV.org.get(r)===U.org)&&(U.k==='all'||(U.k==='p')===!!r[9])&&(!U.q||r[1].toLowerCase().includes(U.q.toLowerCase())));
   L=L.slice().sort((a,b)=>a[7]-b[7]).slice(0,U.org==='ALL'?300:60);
   return `<div><h2 style="margin-top:0">Our Prospect Rankings</h2>
   <p class="hint" style="margin:0 0 8px">Our own ranking: MLB Pipeline's list, FanGraphs' list and our read of each player's record and measured tools, put together (40% / 25% / 35%). ${MX.own.n.toLocaleString()} minor leaguers are ranked.</p>
@@ -3393,7 +3399,7 @@ function renderRank(){if(!MX||!MX.own)return `<div><h2 style="margin-top:0">Our 
     <div class="chips" role="group" aria-label="Type">${[['all','All'],['h','Hitters'],['p','Pitchers']].map(([k,l])=>`<button type="button" data-rkk="${k}" aria-pressed="${U.k===k}">${l}</button>`).join('')}</div>
     <input type="search" id="rkQ" placeholder="Search…" value="${esc(U.q)}" aria-label="Search the rankings"></div>
   <div class="scroll"><table class="list"><thead><tr><th class="r">${U.org==='ALL'?'Rank':'In system'}</th><th>Player</th><th>Pos</th>${U.org==='ALL'?'<th>Org</th>':'<th class="r">Overall</th>'}<th class="r">Age</th><th>Level</th><th class="r">Score</th><th class="r" title="MLB Pipeline: overall rank, or rank in his system">MLB</th><th class="r" title="FanGraphs: overall rank, or future value">FG</th><th class="r" title="His rank on our data alone">Data</th><th>Record</th></tr></thead>
-  <tbody>${L.map(r=>{const id=midToId(r[0]);return `<tr><td class="r">${U.org==='ALL'?r[7]:r[8]}</td><td>${id?`<span class="nmb" data-open="${id}" style="cursor:pointer">${esc(r[1])}</span>`:esc(r[1])}</td><td>${esc(r[2])}</td>${U.org==='ALL'?`<td>${r[3]}</td>`:`<td class="r">${r[7]}</td>`}<td class="r">${Math.floor(r[4])}</td><td>${r[5]}</td><td class="r">${r[6].toFixed(1)}</td><td class="r">${r[10][0]?r[10][0]:r[10][1]?'<span class="hint">sys '+r[10][1]+'</span>':'–'}</td><td class="r">${r[11][0]?r[11][0]:r[11][1]?'<span class="hint">'+esc(r[11][1])+'</span>':'–'}</td><td class="r">${r[14]||'–'}</td><td class="hint" style="min-width:200px">${esc(r[12].filter(x=>!/^(MLB Pipeline|FanGraphs|No\. \d+ in the system|our data|on neither)/.test(x)).join(' · '))}</td></tr>`}).join('')}</tbody></table></div>
+  <tbody>${L.map(r=>{const id=midToId(r[0]);return `<tr><td class="r">${U.org==='ALL'?r[7]:LV.sys.get(r)}</td><td>${id?`<span class="nmb" data-open="${id}" style="cursor:pointer">${esc(r[1])}</span>`:esc(r[1])}</td><td>${esc(r[2])}</td>${U.org==='ALL'?`<td>${LV.org.get(r)}</td>`:`<td class="r">${r[7]}</td>`}<td class="r">${Math.floor(r[4])}</td><td>${r[5]}</td><td class="r">${r[6].toFixed(1)}</td><td class="r">${r[10][0]?r[10][0]:r[10][1]?'<span class="hint">sys '+r[10][1]+'</span>':'–'}</td><td class="r">${r[11][0]?r[11][0]:r[11][1]?'<span class="hint">'+esc(r[11][1])+'</span>':'–'}</td><td class="r">${r[14]||'–'}</td><td class="hint" style="min-width:200px">${esc(r[12].filter(x=>!/^(MLB Pipeline|FanGraphs|No\. \d+ in the system|our data|on neither)/.test(x)).join(' · '))}</td></tr>`}).join('')}</tbody></table></div>
   <p class="hint" style="margin:8px 0 0">Score is 0 to 100. MLB = his MLB Pipeline rank (overall, or in his system). FG = his FanGraphs rank, or its future-value grade. Data = where our own read of his record puts him among players with a full-season record. A player on neither list is ranked on our data, counted as unlisted on the other two.</p></div>`}
 /* ---- How a hitter swings and misses (owner uploads, 11/29: Savant bat-tracking swing timing, whiffs only) ----
    MX.wm[mlb id][season][group] = [whiffs, miss distance, early %, on time %, late %, over %, lined up %, under %, flailed %, tied up %];
@@ -4643,7 +4649,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261212005355';
+const BUILD='20261212125412';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
