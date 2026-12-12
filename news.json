@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Atlanta Braves signed free agent C Anthony Calderon to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-12T05:47:51Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
+   "title": "Brooklyn Cyclones released RHP Josh Blum.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-12T05:47:51Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent Jeremi Raymond to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-12T05:47:51Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "Jon Daniels Withdraws From Angels’ Front Office Search",
    "blurb": "Former Rangers president of baseball operations Jon Daniels interviewed with the Angels about their front office vacancy, according to The Athletic&#8217;s Ken Rosenthal. However, Daniels has now pulled out of the search due to personal reasons, and will remain in his role as a senior advisor within",
    "link": "https://www.mlbtraderumors.com/2026/12/jon-daniels-withdraws-from-angels-front-office-search.html",
@@ -3098,38 +3131,7 @@
    "teams": [
     "KCR"
    ]
-  },
-  {
-   "title": "Rays Sign Matthew Boyd",
-   "blurb": "Today: The Rays announced Boyd&#8217;s one-year contract this afternoon. November 30: The Rays and left-hander Matthew Boyd have reportedly agreed to a one-year deal worth $13MM. Jon Heyman of The New York Post first reported the guarantee. Jeff Passan of ESPN specified it was a one-year deal for th",
-   "link": "https://www.mlbtraderumors.com/2026/12/rays-to-sign-matthew-boyd.html",
-   "time": "2026-12-01T21:20:16Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "TBR"
-   ]
-  },
-  {
-   "title": "Rays Sign Jeffrey Springs",
-   "blurb": "Today: The Rays announced their one-year agreement with Springs this afternoon. November 30: The Rays are bringing back free agent left-hander Jeffrey Springs on a one-year, $4MM deal, report Will Sammon and Ken Rosenthal of The Athletic. There are an additional $4MM in performance bonuses for the A",
-   "link": "https://www.mlbtraderumors.com/2026/12/rays-to-sign-jeffrey-springs.html",
-   "time": "2026-12-01T21:19:23Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "TBR"
-   ]
-  },
-  {
-   "title": "Multiple Teams Interested In Sean Newcomb",
-   "blurb": "All four left-handed relief pitchers (and five of the six righties) on MLBTR&#8217;s Top 50 Free Agents list have come off the board. That leaves Sean Newcomb as arguably the best southpaw reliever still available, though he has company in the likes of Gregory Soto, José Alvarado, A.J. Minter, and B",
-   "link": "https://www.mlbtraderumors.com/2026/12/multiple-teams-interested-in-sean-newcomb.html",
-   "time": "2026-12-01T21:15:44Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-12T03:17:16Z"
+ "updated": "2026-12-12T05:47:51Z"
 }

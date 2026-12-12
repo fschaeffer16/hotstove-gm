@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -8508,9 +8508,42 @@
    ],
    "src": "https://www.mlbtraderumors.com/2026/12/red-sox-acquire-danny-serretti-as-ptbnl-in-johan-oviedo-trade.html",
    "status": "reported"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Anthony Calderon",
+   "team": "ATL",
+   "pos": "C",
+   "date": "2026-12-09",
+   "summary": "Atlanta Braves signed free agent C Anthony Calderon to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952490,
+   "status": "official"
+  },
+  {
+   "type": "release",
+   "name": "Josh Blum",
+   "team": "NYM",
+   "pos": "RHP",
+   "date": "2026-12-11",
+   "summary": "Brooklyn Cyclones released RHP Josh Blum.",
+   "src": "MLB Stats API",
+   "sid": 952506,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jeremi Raymond",
+   "team": "ATL",
+   "pos": "?",
+   "date": "2026-12-11",
+   "summary": "Atlanta Braves signed free agent Jeremi Raymond to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952496,
+   "status": "official"
   }
  ],
- "live": "2026-12-10T15:39:49Z",
+ "live": "2026-12-12T05:47:51Z",
  "seen_sids": [
   950119,
   950220,
@@ -9078,6 +9111,20 @@
   952418,
   952419,
   952420,
-  952446
+  952446,
+  952490,
+  952492,
+  952493,
+  952494,
+  952495,
+  952496,
+  952498,
+  952499,
+  952501,
+  952503,
+  952504,
+  952505,
+  952506,
+  952507
  ]
 }
