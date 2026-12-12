@@ -3919,26 +3919,32 @@ function seMnCatch(){if(!SE||!SE.team||SE.team!==ME)return;if(!SE.mn){SE.mn={};S
 function seMnCardHTML(id){if(!SE||!SE.mn||!SE.mn[id])return '';const p=P[id];return SE.mn[id].filter(L=>p.p?L[3]:L[2]).map(L=>{if(!p.p)return `<div class="kv"><span>${SE_LNM[L[0]]} · ${L[1]} G, ${L[2]} PA</span><b>${seMnSlash(L)}, ${L[7]} HR, ${L[10]} SB</b></div><div class="kv"><span>Strikeouts / walks</span><b>${(100*L[9]/(L[2]||1)).toFixed(1)}% / ${(100*L[8]/(L[2]||1)).toFixed(1)}%</b></div>`;
     const bf=L[3]+L[4]+L[7]||1;return `<div class="kv"><span>${SE_LNM[L[0]]} · ${L[1]} G${L[2]?', '+L[2]+' GS':''}, ${ipf(L[3])} IP</span><b>${seMnERA(L).toFixed(2)} ERA, ${((L[4]+L[7])*3/(L[3]||1)).toFixed(2)} WHIP</b></div><div class="kv"><span>Strikeouts / walks</span><b>${(100*L[8]/bf).toFixed(1)}% / ${(100*L[7]/bf).toFixed(1)}%</b></div>`}).join('')}
 function seLvSel(id){const cur=seMnLvl(id);return `<select data-fmlv="${id}" aria-label="Level for ${esc(P[id].n)}" style="font-size:13px;padding:3px 4px;margin-top:3px">${SE_LORD.slice().reverse().map(l=>`<option value="${l}"${l===cur?' selected':''}>${l==='Rk'?'Rookie ball':SE_LNM[l]}</option>`).join('')}</select>${SE.mlock&&SE.mlock[id]?' <span class="hint" title="You placed him here">placed by you</span>':''}`}
-function seFarmHTML(){seMnCatch();const k=UI.fmK||'bat',lv=UI.fmLv||'all',org=seMnOrg().filter(id=>SE.mn[id]&&(k==='pit')===!!P[id].p),day=Math.max(1,SE.mnDay-SE.d0);
-  const last=id=>SE.mn[id][SE.mn[id].length-1],rows=org.filter(id=>lv==='all'||last(id)[0]===lv).filter(id=>k==='bat'?last(id)[2]>0:last(id)[3]>0);
-  const H={bat:[['pa','PA'],['avg','AVG'],['obp','OBP'],['slg','SLG'],['ops','OPS'],['hr','HR'],['sb','SB'],['k','K%'],['bb','BB%'],['g','G'],['age','Age']],pit:[['ip','IP'],['h','H'],['bbn','BB'],['so','K'],['era','ERA'],['whip','WHIP'],['k','K%'],['bb','BB%'],['hr','HR'],['wl','W-L'],['g','G'],['gs','GS'],['age','Age']]}[k];
-  const val=id=>{const L=last(id),p=P[id];if(k==='bat'){const ab=L[3]||1,pa=L[2]||1,b1=L[4]-L[5]-L[6]-L[7];return {pa:L[2],avg:L[4]/ab,obp:(L[4]+L[8])/pa,slg:(b1+2*L[5]+3*L[6]+4*L[7])/ab,ops:seMnOPS(L),hr:L[7],sb:L[10],k:L[9]/pa,bb:L[8]/pa,g:L[1],age:p.age||0}}
-    const bf=L[3]+L[4]+L[7]||1;return {ip:L[3],h:L[4],bbn:L[7],so:L[8],era:seMnERA(L),whip:(L[4]+L[7])*3/(L[3]||1),k:L[8]/bf,bb:L[7]/bf,hr:L[9],wl:L[10]-L[11],g:L[1],gs:L[2],age:p.age||0}};
-  const srt=UI.fmS&&H.some(h=>h[0]===UI.fmS)?UI.fmS:k==='bat'?'ops':'era',low={era:1,whip:1,age:1,h:1,bbn:1,bb:k==='pit'?1:0,k:k==='bat'?1:0},dir=(UI.fmD||0)||(low[srt]?1:-1);
-  const V={};rows.forEach(id=>V[id]=val(id));const minQ=id=>k==='bat'?V[id].pa>=day*1.6:V[id].ip/3>=(isSPp(id)?day*.42:day*.13);
-  rows.sort((a,b)=>(minQ(b)-minQ(a))||dir*(V[a][srt]-V[b][srt]));
+function seFarmHTML(){seMnCatch();const kk=UI.fmK||'all',lv=UI.fmLv||'all',day=Math.max(1,SE.mnDay-SE.d0);
+  const last=id=>SE.mn[id][SE.mn[id].length-1];
   const fm=(c,v,id)=>c==='avg'||c==='obp'||c==='slg'||c==='ops'?f3(v):c==='k'||c==='bb'?(v*100).toFixed(1)+'%':c==='era'||c==='whip'?(v>=99?'-':v.toFixed(2)):c==='ip'?ipf(v):c==='wl'?`${last(id)[10]}-${last(id)[11]}`:c==='age'?(v?v.toFixed(1):''):v;
   const tag=id=>`${forty.has(id)?' <span class="tag" title="On the 40-man">40</span>':''}${seDevTag(id)}${seOut(id)?'<span class="tag inj">IL</span>':''}${SE.mn[id].length>1?' <span class="tag" title="Promoted this season">↑</span>':''}`;
   const nmr=id=>`<td><span class="nmb" data-open="${id}" style="cursor:pointer">${esc(P[id].n)}</span>${tag(id)}<br><span class="hint">${esc(P[id].pos||'')}${P[id].mlbp?' · #'+P[id].mlbp+' in system':''}</span><br>${seLvSel(id)}</td>`;
-  const tbl=rows.length?`<div class="scroll"><table class="list frz"><thead><tr><th>Player</th>${H.map(([c,l])=>`<th class="r" data-act="se-fsort" data-id="${c}" role="button" style="cursor:pointer;white-space:nowrap">${l}${c===srt?(dir<0?' ▼':' ▲'):''}</th>`).join('')}</tr></thead><tbody>${rows.map(id=>`<tr${minQ(id)?'':' style="opacity:.62"'}>${nmr(id)}${H.map(([c])=>`<td class="r"${c===srt?' style="font-weight:700"':''}>${fm(c,V[id][c],id)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'<p class="hint">Nobody at this level has played yet.</p>';
-  /* knocking on the door: the best lines in Triple-A and Double-A, with enough playing time to mean something */
-  const all=seMnOrg().filter(id=>SE.mn[id]&&!seOut(id)&&['AAA','AA'].includes(last(id)[0])),kh=all.filter(id=>!P[id].p&&last(id)[2]>=day*2.2).sort((a,b)=>seMnOPS(last(b))-seMnOPS(last(a))).slice(0,3),kp=all.filter(id=>P[id].p&&last(id)[3]/3>=(isSPp(id)?day*.5:day*.15)).sort((a,b)=>seMnERA(last(a))-seMnERA(last(b))).slice(0,3);
-  const kn=day>=14&&(kh.length||kp.length)?`<div class="card" style="margin:8px 0;padding:10px 12px"><div class="subh" style="margin-top:0">Knocking on the door</div>${kh.map(id=>{const L=last(id);return `<div class="kv"><span><span class="nmb" data-open="${id}" style="cursor:pointer">${esc(P[id].n)}</span> <span class="hint">${esc(P[id].pos)} · ${L[0]}</span></span><b>${seMnSlash(L)}, ${L[7]} HR</b></div>`}).join('')}${kp.map(id=>{const L=last(id);return `<div class="kv"><span><span class="nmb" data-open="${id}" style="cursor:pointer">${esc(P[id].n)}</span> <span class="hint">${esc(P[id].pos)} · ${L[0]}</span></span><b>${seMnERA(L).toFixed(2)} ERA, ${L[8]} K in ${ipf(L[3])} IP</b></div>`}).join('')}</div>`:'';
   const chip=(act,v,l,on)=>`<button class="btn sm${on?' primary':''}" type="button" data-act="${act}" data-id="${v}" aria-pressed="${on}">${l}</button>`;
+  /* one table for hitters or pitchers; `cap` = show only the first N rows (the view with both) */
+  const tblFor=(k,cap)=>{const org=seMnOrg().filter(id=>SE.mn[id]&&(k==='pit')===!!P[id].p),rows=org.filter(id=>lv==='all'||last(id)[0]===lv).filter(id=>k==='bat'?last(id)[2]>0:last(id)[3]>0);
+    const H={bat:[['pa','PA'],['avg','AVG'],['obp','OBP'],['slg','SLG'],['ops','OPS'],['hr','HR'],['sb','SB'],['k','K%'],['bb','BB%'],['g','G'],['age','Age']],pit:[['ip','IP'],['h','H'],['bbn','BB'],['so','K'],['era','ERA'],['whip','WHIP'],['k','K%'],['bb','BB%'],['hr','HR'],['wl','W-L'],['g','G'],['gs','GS'],['age','Age']]}[k];
+    const val=id=>{const L=last(id),p=P[id];if(k==='bat'){const ab=L[3]||1,pa=L[2]||1,b1=L[4]-L[5]-L[6]-L[7];return {pa:L[2],avg:L[4]/ab,obp:(L[4]+L[8])/pa,slg:(b1+2*L[5]+3*L[6]+4*L[7])/ab,ops:seMnOPS(L),hr:L[7],sb:L[10],k:L[9]/pa,bb:L[8]/pa,g:L[1],age:p.age||0}}
+      const bf=L[3]+L[4]+L[7]||1;return {ip:L[3],h:L[4],bbn:L[7],so:L[8],era:seMnERA(L),whip:(L[4]+L[7])*3/(L[3]||1),k:L[8]/bf,bb:L[7]/bf,hr:L[9],wl:L[10]-L[11],g:L[1],gs:L[2],age:p.age||0}};
+    const mine=!UI.fmSK||UI.fmSK===k,srt=mine&&UI.fmS&&H.some(h=>h[0]===UI.fmS)?UI.fmS:k==='bat'?'ops':'era',low={era:1,whip:1,age:1,h:1,bbn:1,bb:k==='pit'?1:0,k:k==='bat'?1:0},dir=(mine&&UI.fmS===srt&&UI.fmD||0)||(low[srt]?1:-1);
+    const V={};rows.forEach(id=>V[id]=val(id));const minQ=id=>k==='bat'?V[id].pa>=day*1.6:V[id].ip/3>=(isSPp(id)?day*.42:day*.13);
+    rows.sort((a,b)=>(minQ(b)-minQ(a))||dir*(V[a][srt]-V[b][srt]));const n=rows.length,show=cap&&n>cap?rows.slice(0,cap):rows,nm=k==='bat'?'hitters':'pitchers';
+    return `<div class="subh">${k==='bat'?'Hitters':'Pitchers'}${cap&&n>cap?` <span class="hint">top ${cap} of ${n}</span>`:''}</div>`+(n?`<div class="scroll"><table class="list frz"><thead><tr><th>Player</th>${H.map(([c,l])=>`<th class="r" data-act="se-fsort" data-id="${k}:${c}" role="button" style="cursor:pointer;white-space:nowrap">${l}${c===srt?(dir<0?' ▼':' ▲'):''}</th>`).join('')}</tr></thead><tbody>${show.map(id=>`<tr${minQ(id)?'':' style="opacity:.62"'}>${nmr(id)}${H.map(([c])=>`<td class="r"${c===srt?' style="font-weight:700"':''}>${fm(c,V[id][c],id)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${cap&&n>cap?`<p style="margin:6px 0 10px">${chip('se-fk',k,'Show all '+n+' '+nm,false)}</p>`:''}`:`<p class="hint">No ${nm} at this level have played yet.</p>`)};
+  /* knocking on the door: the best lines in Triple-A and Double-A, with enough playing time to mean something: bats, starters and relievers each get their own list */
+  const all=seMnOrg().filter(id=>SE.mn[id]&&!seOut(id)&&['AAA','AA'].includes(last(id)[0])),kh=all.filter(id=>!P[id].p&&last(id)[2]>=day*2.2).sort((a,b)=>seMnOPS(last(b))-seMnOPS(last(a))).slice(0,3);
+  const byERA=(a,b)=>seMnERA(last(a))-seMnERA(last(b)),ks=all.filter(id=>P[id].p&&isSPp(id)&&last(id)[3]/3>=day*.5).sort(byERA).slice(0,3),kr=all.filter(id=>P[id].p&&!isSPp(id)&&last(id)[3]/3>=day*.15).sort(byERA).slice(0,2);
+  const kl=(id,t)=>{const L=last(id);return `<div class="kv"><span><span class="nmb" data-open="${id}" style="cursor:pointer">${esc(P[id].n)}</span> <span class="hint">${esc(P[id].pos)} · ${L[0]}</span></span><b>${t(L)}</b></div>`};
+  const kg=(h,ids,t)=>ids.length?`<div class="hint" style="margin:6px 0 2px;font-weight:700">${h}</div>${ids.map(id=>kl(id,t)).join('')}`:'',pl=L=>`${seMnERA(L).toFixed(2)} ERA, ${L[8]} K, ${L[7]} BB in ${ipf(L[3])} IP`;
+  const kn=day>=14&&(kh.length||ks.length||kr.length)?`<div class="card" style="margin:8px 0;padding:10px 12px"><div class="subh" style="margin-top:0">Knocking on the door</div>${kg('Bats',kh,L=>`${seMnSlash(L)}, ${L[7]} HR`)}${kg('Starters',ks,pl)}${kg('Relievers',kr,pl)}</div>`:'';
+  const tbl=kk==='all'?tblFor('bat',12)+tblFor('pit',12):tblFor(kk);
   const auto=SE.mauto!==0;
   return `<h3 style="margin:6px 0 2px">Your farm system, ${seYr()}</h3><p class="hint" style="margin:0 0 6px">Everyone in your organization who is not on the active roster plays a minor-league season alongside yours. To call someone up, tap his name and choose "Place in a slot". To move a player between levels, use the level box under his name.</p>
   <p class="hint" style="margin:0 0 6px">Promotions: ${chip('se-fauto','1','Automatic for standouts',auto)}${chip('se-fauto','0','Only when I say',!auto)} <span>Anyone you place yourself stays where you put him.</span></p>${kn}
-  <div class="filters">${chip('se-fk','bat','Hitters',k==='bat')}${chip('se-fk','pit','Pitchers',k==='pit')}<span style="width:8px"></span>${[['all','All levels'],['AAA','AAA'],['AA','AA'],['A+','A+'],['A','A'],['Rk','Rk']].map(([v,l])=>chip('se-flv',v,l,lv===v)).join('')}</div>${tbl}
+  <div class="filters">${chip('se-fk','all','Hitters and pitchers',kk==='all')}${chip('se-fk','bat','Hitters',kk==='bat')}${chip('se-fk','pit','Pitchers',kk==='pit')}<span style="width:8px"></span>${[['all','All levels'],['AAA','AAA'],['AA','AA'],['A+','A+'],['A','A'],['Rk','Rk']].map(([v,l])=>chip('se-flv',v,l,lv===v)).join('')}</div>${tbl}
   <p class="hint">Faded rows have too little playing time to trust. ▲ ▼ mark young players whose real ability is moving this year: it carries over when you call them up. Minor-league numbers run higher than what the same player would do in the majors.</p>`}
 function seAvail(id,day){const u=SE.pu[id];if(!u)return true;const g=day-u[0];return g<=0?false:g===1?u[1]<=28&&u[2]<2:g===2?u[1]<=45:true}
 function sePickSP(code,R,day,po){const rot=R.rot;if(!rot.length)return R.pen.length?R.pen[R.pen.length-1][1]:null;
@@ -4431,10 +4437,10 @@ function seAct(a,id){switch(a){
   case 'se-view':UI.seView=id;seRender();return;
   case 'se-stat':UI.seStat=id;seRender();return;
   case 'se-po':UI.sePo=+id;seRender();return;
-  case 'se-fk':UI.fmK=id;UI.fmS=null;UI.fmD=0;seRender();return;
+  case 'se-fk':UI.fmK=id;UI.fmS=null;UI.fmD=0;UI.fmSK=null;seRender();return;
   case 'se-flv':UI.fmLv=id;seRender();return;
   case 'se-fauto':SE.mauto=+id;seSave();seRender();return;
-  case 'se-fsort':if(UI.fmS===id)UI.fmD=-(UI.fmD||({era:1,whip:1,age:1}[id]?1:-1));else{UI.fmS=id;UI.fmD=0}seRender();return;
+  case 'se-fsort':{const q=String(id).split(':'),fk=q[1]?q[0]:(UI.fmK||'bat'),c=q[1]||q[0],lo={era:1,whip:1,age:1,h:1,bbn:1,bb:fk==='pit'?1:0,k:fk==='bat'?1:0};if(UI.fmS===c&&(UI.fmSK||fk)===fk)UI.fmD=-(UI.fmD||(lo[c]?1:-1));else{UI.fmS=c;UI.fmD=0}UI.fmSK=fk;seRender();return}
   case 'se-stv':UI.seStV=id;seRender();return;
   case 'se-start':seStart(+$('#seLen').value);UI.seView='home';render();toast('Opening Day. Play ball.');try{seInjAlert()}catch(e){}/* who starts the year on the injured list */return;
   case 'se-sim':seSim(id);if(SE.phase==='done')UI.seView='report';else if(sePoNeedSet())UI.seView='post';render();if(sePoNeedSet())window.scrollTo(0,0);try{seInjAlert()}catch(e){}return;
@@ -4634,7 +4640,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261212001350';
+const BUILD='20261212003356';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
