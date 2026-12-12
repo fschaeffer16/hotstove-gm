@@ -4031,7 +4031,7 @@ function seGame(hc,ac,day,po){
   if(!wp||!W.pit.includes(wp))wp=W.pit[W.pit.length-1];if(wp.sp&&wp.o<15){const rl=W.pit.filter(x=>!x.sp).sort((a,b)=>b.o-a.o)[0];if(rl)wp=rl}
   if(!lp||!L.pit.includes(lp))lp=L.pit[0];wp.dec='W';lp.dec='L';
   const fin=W.pit[W.pit.length-1];if(fin!==wp&&((fin.lead!=null&&fin.lead>=1&&fin.lead<=3&&fin.o>=3)||fin.o>=9))fin.dec='S';
-  for(const s of T){for(const p of s.pit){const u=SE.pu[p.id];SE.pu[p.id]=[day,Math.round(p.pc),u&&day-u[0]===1?u[2]+1:1]}
+  for(const s of T){for(const p of s.pit){const u=SE.pu[p.id];p.rest=u?day-u[0]:9;SE.pu[p.id]=[day,Math.round(p.pc),u&&day-u[0]===1?u[2]+1:1]}
     {const BS=po?(SE.pbs=SE.pbs||{}):SE.bs,PS=po?(SE.pps=SE.pps||{}):SE.ps;/* postseason lines are kept apart from the regular season (SE.pbs / SE.pps) */
       for(const x of s.lu){const a=BS[x.id]||(BS[x.id]=[0,0,0,0,0,0,0,0,0,0,0,0,0]),q=x.s;a[0]++;a[1]+=x.pa;a[2]+=q[0];a[3]+=q[2];a[4]+=q[7];a[5]+=q[8];a[6]+=q[6];a[7]+=q[1];a[8]+=q[3];a[9]+=q[4];a[10]+=q[5];a[11]+=q[9];a[12]+=q[10]}
       for(const p of s.pit){const a=PS[p.id]||(PS[p.id]=[0,0,0,0,0,0,0,0,0,0,0,0,0]);a[0]++;a[1]+=p.sp?1:0;a[2]+=p.o;a[3]+=p.h;a[4]+=p.r_;a[5]+=p.er;a[6]+=p.bb;a[7]+=p.k;a[8]+=p.hr;a[9]+=p.dec==='W'?1:0;a[10]+=p.dec==='L'?1:0;a[11]+=p.dec==='S'?1:0;a[12]+=p.bf}}}
@@ -4070,9 +4070,12 @@ function seHurt(id,day,code){const p=P[id],T=p.p?INJP:INJH,h=SN.inj[id],fx=p.p&&
    (inflammation 12 -> 6, forearm strain 9 -> 4.5, flexor strain 4 -> 2, torn UCL 3.5 -> 1.5 in INJP), a past elbow or forearm injury doubles them instead of
    quadrupling them, and the pitchers' rate came down 17% so the other injuries did not rise to fill the gap. */
 /* Injury rates were cut by about 45% on 12/5 (owner: "still too many injuries"): about 9 IL stints a club a season, down from 16-17. */
+function seRestF(r){return r==null||r===5?1:r<=4?1.2:r===6?.78:.7}
 function seInjRoll(T,day){const out=[];for(const s of T){
     for(const x of s.lu)if(seRnd()<.0021*seRisk(x.id))out.push(seHurt(x.id,day,s.code));
-    for(const p of s.pit)if(seRnd()<(p.sp?.0133:.005)*seRisk(p.id))out.push(seHurt(p.id,day,s.code))}
+    /* a starter's risk follows his rest (owner, 12/12: a six-man rotation means fewer starting-pitcher injuries): five days between starts is the base,
+       a sixth day (a six-man rotation, or an off day) is 22% less, a week or more 30% less, short rest 20% more */
+    for(const p of s.pit)if(seRnd()<(p.sp?.0133*seRestF(p.rest):.005)*seRisk(p.id))out.push(seHurt(p.id,day,s.code))}
   return out}
 /* Injury alert (owner, 11/27: "in season mode you need a pop up alert if someone gets injured"). Every new IL stint for one of the user's players is
    shown in a pop-up when the sim hands control back, with how long he is out, when he is due back, and a one-tap move to the 60-day IL when he
@@ -4640,7 +4643,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261212003356';
+const BUILD='20261212005355';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
