@@ -8492,6 +8492,22 @@
    "summary": "Los Angeles Dodgers agreed to a minor league contract with RHP R.J. Dabovich for 2027 (FanGraphs Roster Resource offseason tracker).",
    "src": "FanGraphs Roster Resource offseason tracker",
    "status": "reported"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "trade",
+   "summary": "Arizona Diamondbacks sent IF Danny Serretti (non-40-man) to the Boston Red Sox as the player to be named later, completing the November trade that sent RHP Johan Oviedo to Arizona for LHP Luke Dotson (Gabrielle Starr, Boston Herald, via MLBTR). Allowed during the lockout because Serretti is a minor leaguer.",
+   "players": [
+    {
+     "name": "Danny Serretti",
+     "from": "ARI",
+     "to": "BOS",
+     "forty": false,
+     "pos": "IF"
+    }
+   ],
+   "src": "https://www.mlbtraderumors.com/2026/12/red-sox-acquire-danny-serretti-as-ptbnl-in-johan-oviedo-trade.html",
+   "status": "reported"
   }
  ],
  "live": "2026-12-10T15:39:49Z",
