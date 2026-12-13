@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "MLBTR Live Chat",
+   "blurb": "Click here to submit questions and follow along with this afternoon&#8217;s live baseball chat",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-930.html",
+   "time": "2026-12-13T18:30:34Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Red Sox Sign Alexis Diaz To Minor League Contract",
    "blurb": "The Red Sox have agreed to a minor league deal with right-hander Alexis Diaz, MLB.com&#8217;s Mark Feinsand reports. The contract includes an invitation to Boston&#8217;s big league Spring Training camp. Diaz burst onto the scene in 2022 with a tremendous debut season (1.84 ERA in 63 2/3 innings for",
    "link": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
@@ -3110,18 +3119,7 @@
     "COL",
     "CHW"
    ]
-  },
-  {
-   "title": "Yankees, Victor Robles Agree To Minor League Deal",
-   "blurb": "The Yankees have agreed to a minor league contract with outfielder Victor Robles, Will Sammon of The Athletic reports. The deal comes with a non-roster invitation to big league camp. More to come&#8230;",
-   "link": "https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
-   "time": "2026-12-01T22:32:19Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "NYY"
-   ]
   }
  ],
- "updated": "2026-12-13T18:04:29Z"
+ "updated": "2026-12-13T18:34:46Z"
 }
