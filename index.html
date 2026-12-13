@@ -4649,7 +4649,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261212125412';
+const BUILD='20261213021602';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
@@ -5011,7 +5011,11 @@ function applyTx(T){
       if(id&&P[id].team!==t.team&&P[id].team!=='FA'&&P[id].mlbp&&P[id].kind==='min'&&!D.fa.includes(id))id=null;
       if(!id)id=mkP(t.name,t.team,t.pos);moveP(id,t.team,t.type==='sign'&&t.forty!==false);if(t.type==='sign'&&String(t.date||'')>='2026-10-01')TXSIGN.add(id);
       if(t.type==='sign'&&D.teams[t.team]){TXARMS.push(id);slotIn(t.team==='NYM'?D:D.base[t.team],id)}
-      if(t.contract){Object.assign(P[id],{kind:'guar',aav:t.contract.aav||0,contract:t.contract.desc||'',yrs:t.contract.yrs||{}})}if(t.type==='sign_minor')P[id].lvl=P[id].lvl==='MLB'?'AAA':P[id].lvl}
+      if(t.contract){Object.assign(P[id],{kind:'guar',aav:t.contract.aav||0,contract:t.contract.desc||'',yrs:t.contract.yrs||{}})}if(t.type==='sign_minor')P[id].lvl=P[id].lvl==='MLB'?'AAA':P[id].lvl
+      /* a minor-league deal is not an arbitration contract (Banda: outrighted, then signed to a minor deal, still read "arb") */
+      if(t.type==='sign_minor'&&!t.contract&&(P[id].kind==='arb'||P[id].kind==='pre')){P[id].kind='min';P[id].aav=0}
+      /* the same man was also on the free-agent list under a second record: he has signed, so that copy goes */
+      {const k=nmz(t.name);for(const j of D.fa.slice())if(j!==id&&P[j]&&nmz(P[j].n)===k&&!!P[j].p===!!P[id].p&&(!P[j].age||!P[id].age||Math.abs(P[j].age-P[id].age)<1.2)){P[j].team='DUP';D.fa=D.fa.filter(x=>x!==j)}}}
     else if(t.type==='extend'||t.type==='extension'){const id=findP(t.name,t.team);/* a club extends its own player: new contract, same club, no free-agent rules */
       if(id&&P[id].team===t.team&&t.contract){Object.assign(P[id],{kind:'guar',aav:t.contract.aav||0,contract:t.contract.desc||'',yrs:t.contract.yrs||{}});if(String(t.date||'')>='2026-10-01')TXEXT.set(id,String(t.date))}}
     else if(t.type==='release'||t.type==='nontender'){const id=findP(t.name,t.team);if(id){if(P[id].kind==='guar'&&D.teams[t.team])D.teams[t.team].deadAdd=(D.teams[t.team].deadAdd||0)+(P[id].aav||0);dropFrom(id,t.team);toFA(id,t.team,t.type==='nontender')}}
