@@ -598,25 +598,25 @@
    "status": "official"
   },
   {
+   "sid": 950461,
+   "status": "official",
    "type": "dfa",
    "name": "Yunior Tur",
    "team": "ATH",
    "date": "2026-11-17",
    "summary": "Athletics designated RHP Yunior Tur for assignment.",
    "src": "MLB Stats API",
-   "sid": 950461,
-   "status": "official",
    "pos": "RHP"
   },
   {
+   "sid": 950467,
+   "status": "official",
    "type": "dfa",
    "name": "Christian Cairo",
    "team": "LAD",
    "date": "2026-11-17",
    "summary": "Los Angeles Dodgers designated SS Christian Cairo for assignment.",
    "src": "MLB Stats API",
-   "sid": 950467,
-   "status": "official",
    "pos": "SS"
   },
   {
@@ -640,14 +640,14 @@
    "status": "official"
   },
   {
+   "sid": 950347,
+   "status": "official",
    "type": "dfa",
    "name": "Braden Nett",
    "team": "ATH",
    "date": "2026-11-17",
    "summary": "Athletics designated RHP Braden Nett for assignment.",
    "src": "MLB Stats API",
-   "sid": 950347,
-   "status": "official",
    "pos": "RHP"
   },
   {
