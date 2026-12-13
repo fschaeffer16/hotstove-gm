@@ -47,6 +47,29 @@
    "status": "official"
   },
   {
+   "date": "2026-11-02",
+   "type": "claim",
+   "name": "RJ Petit",
+   "from": "COL",
+   "to": "DET",
+   "team": "DET",
+   "pos": "RHP",
+   "forty": false,
+   "summary": "Rockies returned Rule 5 pick RHP RJ Petit to the Tigers.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "release",
+   "name": "Jagger Haynes",
+   "team": "SDP",
+   "pos": "LHP",
+   "summary": "LHP Jagger Haynes became a minor league free agent after the season (Padres system).",
+   "src": "Roster Resource offseason tracker (12/12): signed with the Rays on 12/11",
+   "status": "official"
+  },
+  {
    "type": "release",
    "name": "Peyton Williams",
    "team": "TOR",
@@ -8508,7 +8531,7 @@
    "type": "sign_minor",
    "name": "Ruddy Perez",
    "team": "NYM",
-   "pos": "?",
+   "pos": "RHP",
    "date": "2026-12-10",
    "summary": "New York Mets signed free agent Ruddy Perez to a minor league contract.",
    "src": "MLB Stats API",
@@ -8557,7 +8580,7 @@
    "type": "sign_minor",
    "name": "Jeremi Raymond",
    "team": "ATL",
-   "pos": "?",
+   "pos": "SS",
    "date": "2026-12-11",
    "summary": "Atlanta Braves signed free agent Jeremi Raymond to a minor league contract.",
    "src": "MLB Stats API",
@@ -8629,6 +8652,56 @@
    "status": "official"
   },
   {
+   "date": "2026-12-11",
+   "type": "sign_minor",
+   "name": "Joey Estes",
+   "team": "DET",
+   "pos": "RHP",
+   "summary": "Detroit Tigers agreed to a minor league contract with RHP Joey Estes.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "sign_minor",
+   "name": "Ryan Borucki",
+   "team": "TBR",
+   "pos": "LHP",
+   "summary": "Tampa Bay Rays agreed to a minor league contract with LHP Ryan Borucki.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "sign_minor",
+   "name": "Adam Kloffenstein",
+   "team": "COL",
+   "pos": "RHP",
+   "summary": "Colorado Rockies agreed to a minor league contract with RHP Adam Kloffenstein.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "sign_minor",
+   "name": "Isaias Uribe",
+   "team": "PIT",
+   "pos": "RHP",
+   "summary": "Pittsburgh Pirates agreed to a minor league contract with RHP Isaias Uribe.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "sign_minor",
+   "name": "Jagger Haynes",
+   "team": "TBR",
+   "pos": "LHP",
+   "summary": "Tampa Bay Rays agreed to a minor league contract with LHP Jagger Haynes.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
+  },
+  {
    "date": "2026-12-12",
    "type": "sign_minor",
    "summary": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
@@ -8637,6 +8710,26 @@
    "pos": "2B/SS/3B",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
    "status": "reported"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "sign_minor",
+   "name": "Rafael Montero",
+   "team": "NYM",
+   "pos": "RHP",
+   "summary": "New York Mets agreed to a minor league contract with RHP Rafael Montero.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "sign_minor",
+   "name": "Matt O'Neill",
+   "team": "CHC",
+   "pos": "C",
+   "summary": "Chicago Cubs agreed to a minor league contract with C Matt O'Neill.",
+   "src": "Roster Resource offseason tracker (12/12)",
+   "status": "official"
   }
  ],
  "live": "2026-12-12T15:29:26Z",
