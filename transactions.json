@@ -605,7 +605,8 @@
    "summary": "Athletics designated RHP Yunior Tur for assignment.",
    "src": "MLB Stats API",
    "sid": 950461,
-   "status": "official"
+   "status": "official",
+   "pos": "RHP"
   },
   {
    "type": "dfa",
@@ -615,7 +616,8 @@
    "summary": "Los Angeles Dodgers designated SS Christian Cairo for assignment.",
    "src": "MLB Stats API",
    "sid": 950467,
-   "status": "official"
+   "status": "official",
+   "pos": "SS"
   },
   {
    "type": "dfa",
@@ -645,7 +647,8 @@
    "summary": "Athletics designated RHP Braden Nett for assignment.",
    "src": "MLB Stats API",
    "sid": 950347,
-   "status": "official"
+   "status": "official",
+   "pos": "RHP"
   },
   {
    "type": "dfa",
@@ -8528,15 +8531,15 @@
    "status": "reported"
   },
   {
+   "sid": 952509,
+   "status": "official",
    "type": "sign_minor",
    "name": "Ruddy Perez",
    "team": "NYM",
    "pos": "RHP",
    "date": "2026-12-10",
    "summary": "New York Mets signed free agent Ruddy Perez to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952509,
-   "status": "official"
+   "src": "MLB Stats API"
   },
   {
    "type": "sign_minor",
@@ -8577,15 +8580,15 @@
    "status": "official"
   },
   {
+   "sid": 952496,
+   "status": "official",
    "type": "sign_minor",
    "name": "Jeremi Raymond",
    "team": "ATL",
    "pos": "SS",
    "date": "2026-12-11",
    "summary": "Atlanta Braves signed free agent Jeremi Raymond to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952496,
-   "status": "official"
+   "src": "MLB Stats API"
   },
   {
    "type": "release",
@@ -8654,16 +8657,6 @@
   {
    "date": "2026-12-11",
    "type": "sign_minor",
-   "name": "Joey Estes",
-   "team": "DET",
-   "pos": "RHP",
-   "summary": "Detroit Tigers agreed to a minor league contract with RHP Joey Estes.",
-   "src": "Roster Resource offseason tracker (12/12)",
-   "status": "official"
-  },
-  {
-   "date": "2026-12-11",
-   "type": "sign_minor",
    "name": "Ryan Borucki",
    "team": "TBR",
    "pos": "LHP",
@@ -8702,24 +8695,34 @@
    "status": "official"
   },
   {
+   "status": "reported",
    "date": "2026-12-12",
    "type": "sign_minor",
-   "summary": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
+   "name": "Joey Estes",
+   "team": "DET",
+   "pos": "RHP",
+   "summary": "Detroit Tigers agreed to a minor league deal with RHP Joey Estes (25), outrighted off the Athletics' 40-man in October; 5.77 ERA in 156 MLB innings since 2023 (Robert Murray, FanSided, via MLBTR).",
+   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
+  },
+  {
+   "status": "reported",
+   "date": "2026-12-12",
+   "type": "sign_minor",
    "name": "Dylan Moore",
    "team": "DET",
    "pos": "2B/SS/3B",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
-   "status": "reported"
+   "summary": "Detroit Tigers agreed to a minor league deal with utilityman Dylan Moore (34), presumably assigned to Triple-A Toledo; he went 0-for-15 with Philadelphia in 2026 (Will Sammon, The Athletic, via MLBTR).",
+   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
   },
   {
+   "status": "reported",
    "date": "2026-12-12",
    "type": "sign_minor",
    "name": "Rafael Montero",
    "team": "NYM",
    "pos": "RHP",
-   "summary": "New York Mets agreed to a minor league contract with RHP Rafael Montero.",
-   "src": "Roster Resource offseason tracker (12/12)",
-   "status": "official"
+   "summary": "New York Mets agreed to a minor league deal with RHP Rafael Montero (entering his age-36 season), with an invitation to big league spring training; he debuted with the Mets in 2014 and had a 4.48 ERA in 60 1/3 innings for Houston, Atlanta and Detroit in 2025 (Will Sammon, The Athletic, via MLBTR).",
+   "src": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html"
   },
   {
    "date": "2026-12-12",
@@ -8730,6 +8733,16 @@
    "summary": "Chicago Cubs agreed to a minor league contract with C Matt O'Neill.",
    "src": "Roster Resource offseason tracker (12/12)",
    "status": "official"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "sign_minor",
+   "name": "Ryan Burr",
+   "team": "LAA",
+   "pos": "RHP",
+   "summary": "Los Angeles Angels signed RHP Ryan Burr (32) to a minor league deal; his first contract since rotator cuff surgery and a Blue Jays outright after 2025. He is out of minor league options (MLB Transactions Daily, via MLBTR).",
+   "src": "https://www.mlbtraderumors.com/2026/12/angels-sign-ryan-burr-to-minor-league-contract.html",
+   "status": "reported"
   }
  ],
  "live": "2026-12-12T15:29:26Z",
