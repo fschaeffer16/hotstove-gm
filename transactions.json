@@ -8779,9 +8779,20 @@
    "src": "MLB Stats API",
    "sid": 952585,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Cody Laweryson",
+   "team": "MIL",
+   "pos": "RHP",
+   "date": "2026-12-14",
+   "summary": "Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract and invited him to spring training.",
+   "src": "MLB Stats API",
+   "sid": 952701,
+   "status": "official"
   }
  ],
- "live": "2026-12-14T05:06:28Z",
+ "live": "2026-12-14T17:58:51Z",
  "seen_sids": [
   950119,
   950220,
@@ -9372,6 +9383,7 @@
   952585,
   952694,
   952697,
-  952700
+  952700,
+  952701
  ]
 }
