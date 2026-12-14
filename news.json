@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-14T05:06:28Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "SFG",
+    "NYY"
+   ]
+  },
+  {
    "title": "Braves To Hire Ramón Vázquez As Minor League Coach",
    "blurb": "The Braves are adding Ramón Vázquez to the coaching staff, per Chris Cotillo of MassLive.com. Vázquez will take on a minor league coaching position, as relayed by Jesus Cano of The Athletic. Vázquez had spent the past eight years coaching for the Red Sox heading into this season. He first came aboar",
    "link": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html",
@@ -3108,18 +3120,7 @@
    "teams": [
     "PIT"
    ]
-  },
-  {
-   "title": "Pirates Sign JP Sears",
-   "blurb": "Today: The Pirates have made things official with Sears, announcing his one-year contract. November 30, 12:49pm: Sears is guaranteed $1.75MM on the deal, ESPN&#8217;s Jeff Passan reports. November 30, 12:40pm: The Pirates and left-hander JP Sears are in agreement on a contract, reports Ken Rosenthal",
-   "link": "https://www.mlbtraderumors.com/2026/12/pirates-sign-jp-sears.html",
-   "time": "2026-12-01T22:50:21Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "PIT"
-   ]
   }
  ],
- "updated": "2026-12-14T04:26:22Z"
+ "updated": "2026-12-14T05:06:28Z"
 }
