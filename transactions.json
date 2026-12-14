@@ -8632,7 +8632,8 @@
    "pos": "RHP",
    "summary": "Milwaukee Brewers agreed to a minor league deal with RHP Simeon Woods Richardson (26), with an invitation to big league spring training; he had a 6.68 ERA in 66 innings for Minnesota and Toronto in 2026 (Adam McCalvy, MLB.com, via MLBTR).",
    "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 952694
   },
   {
    "date": "2026-12-11",
@@ -8642,7 +8643,8 @@
    "pos": "RHP",
    "summary": "Milwaukee Brewers agreed to a minor league deal with RHP Sem Robberse (25; formerly in the Blue Jays and Cardinals systems, back from Tommy John surgery), with an invitation to big league spring training (HonkbalSoftbalNL, via MLBTR).",
    "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
-   "status": "reported"
+   "status": "official",
+   "sid": 952697
   },
   {
    "date": "2026-12-11",
@@ -9367,6 +9369,8 @@
   952511,
   952513,
   952514,
-  952585
+  952585,
+  952694,
+  952697
  ]
 }
