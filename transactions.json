@@ -8625,26 +8625,26 @@
    "status": "reported"
   },
   {
+   "status": "reported",
+   "sid": 952694,
    "date": "2026-12-11",
    "type": "sign_minor",
    "name": "Simeon Woods Richardson",
    "team": "MIL",
    "pos": "RHP",
    "summary": "Milwaukee Brewers agreed to a minor league deal with RHP Simeon Woods Richardson (26), with an invitation to big league spring training; he had a 6.68 ERA in 66 innings for Minnesota and Toronto in 2026 (Adam McCalvy, MLB.com, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
-   "status": "official",
-   "sid": 952694
+   "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html"
   },
   {
+   "status": "reported",
+   "sid": 952697,
    "date": "2026-12-11",
    "type": "sign_minor",
    "name": "Sem Robberse",
    "team": "MIL",
    "pos": "RHP",
    "summary": "Milwaukee Brewers agreed to a minor league deal with RHP Sem Robberse (25; formerly in the Blue Jays and Cardinals systems, back from Tommy John surgery), with an invitation to big league spring training (HonkbalSoftbalNL, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
-   "status": "official",
-   "sid": 952697
+   "src": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html"
   },
   {
    "date": "2026-12-11",
@@ -8747,16 +8747,6 @@
    "status": "reported"
   },
   {
-   "date": "2026-12-14",
-   "type": "sign_minor",
-   "summary": "Royals Sign Austin Slater To Minors Contract",
-   "name": "Austin Slater",
-   "team": "KCR",
-   "pos": "RF/LF",
-   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/royals-sign-austin-slater-to-minors-contract.html",
-   "status": "reported"
-  },
-  {
    "type": "trade",
    "players": [
     {
@@ -8781,6 +8771,26 @@
    "status": "official"
   },
   {
+   "date": "2026-12-13",
+   "type": "sign_minor",
+   "summary": "Boston Red Sox agreed to a minor league deal with RHP Alexis Diaz (30), with an invitation to big league spring training (Mark Feinsand, MLB.com, via MLBTR). The former Reds closer (37 saves, 2023 All-Star) was outrighted by Texas in spring 2026 and spent the year at Triple-A Round Rock (2.58 ERA, 28.6% K, 17.6% BB in 45 1/3 IP).",
+   "name": "Alexis Diaz",
+   "team": "BOS",
+   "pos": "RHP",
+   "status": "reported",
+   "src": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "sign_minor",
+   "summary": "Royals Sign Austin Slater To Minors Contract",
+   "name": "Austin Slater",
+   "team": "KCR",
+   "pos": "RF/LF",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/royals-sign-austin-slater-to-minors-contract.html",
+   "status": "reported"
+  },
+  {
    "type": "sign_minor",
    "name": "Cody Laweryson",
    "team": "MIL",
@@ -8790,6 +8800,16 @@
    "src": "MLB Stats API",
    "sid": 952701,
    "status": "official"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "sign_minor",
+   "summary": "Colorado Rockies agreed to a minor league deal with IF/OF Trei Cruz (28), with an invitation to big league spring training (Robert Murray, FanSided, via MLBTR). The switch-hitter debuted with Detroit in 2026 (0-for-5), hit .255/.341/.350 at Triple-A Toledo, and was outrighted in August before electing minor league free agency; he plays mostly SS and CF.",
+   "name": "Trei Cruz",
+   "team": "COL",
+   "pos": "SS/CF",
+   "status": "reported",
+   "src": "https://www.mlbtraderumors.com/2026/12/rockies-sign-trei-cruz-minors.html"
   }
  ],
  "live": "2026-12-14T17:58:51Z",
