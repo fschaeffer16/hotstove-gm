@@ -8707,14 +8707,15 @@
    "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-12",
    "type": "sign_minor",
    "name": "Dylan Moore",
    "team": "DET",
    "pos": "2B/SS/3B",
    "summary": "Detroit Tigers agreed to a minor league deal with utilityman Dylan Moore (34), presumably assigned to Triple-A Toledo; he went 0-for-15 with Philadelphia in 2026 (Will Sammon, The Athletic, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
+   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
+   "sid": 952748
   },
   {
    "status": "reported",
@@ -8835,9 +8836,42 @@
    "src": "MLB Stats API",
    "sid": 952745,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Joan Adon",
+   "team": "KCR",
+   "pos": "RHP",
+   "date": "2026-12-12",
+   "summary": "Kansas City Royals signed free agent RHP Joan Adon to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952755,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Cam Devanney",
+   "team": "KCR",
+   "pos": "SS",
+   "date": "2026-12-13",
+   "summary": "Kansas City Royals signed free agent SS Cam Devanney to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952757,
+   "status": "official"
+  },
+  {
+   "type": "retire",
+   "name": "Luke Taggart",
+   "team": "DET",
+   "pos": "RHP",
+   "date": "2026-12-14",
+   "summary": "RHP Luke Taggart retired.",
+   "src": "MLB Stats API",
+   "sid": 952754,
+   "status": "official"
   }
  ],
- "live": "2026-12-15T23:14:30Z",
+ "live": "2026-12-15T23:24:34Z",
  "seen_sids": [
   950119,
   950220,
@@ -9434,6 +9468,10 @@
   952735,
   952736,
   952741,
-  952745
+  952745,
+  952748,
+  952754,
+  952755,
+  952757
  ]
 }
