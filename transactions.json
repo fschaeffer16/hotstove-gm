@@ -8869,9 +8869,42 @@
    "src": "MLB Stats API",
    "sid": 952754,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Stephen Jones",
+   "team": "MIA",
+   "pos": "RHP",
+   "date": "2026-12-11",
+   "summary": "Miami Marlins signed free agent RHP Stephen Jones to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952769,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Lucas Knowles",
+   "team": "LAA",
+   "pos": "LHP",
+   "date": "2026-12-11",
+   "summary": "Los Angeles Angels signed free agent LHP Lucas Knowles to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952765,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Justin Topa",
+   "team": "KCR",
+   "pos": "RHP",
+   "date": "2026-12-12",
+   "summary": "Kansas City Royals signed free agent RHP Justin Topa to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952761,
+   "status": "official"
   }
  ],
- "live": "2026-12-15T23:24:34Z",
+ "live": "2026-12-15T23:34:38Z",
  "seen_sids": [
   950119,
   950220,
@@ -9472,6 +9505,9 @@
   952748,
   952754,
   952755,
-  952757
+  952757,
+  952761,
+  952765,
+  952769
  ]
 }

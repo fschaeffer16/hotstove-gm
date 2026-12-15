@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Miami Marlins signed free agent RHP Stephen Jones to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-15T23:34:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "MIA"
+   ]
+  },
+  {
+   "title": "Los Angeles Angels signed free agent LHP Lucas Knowles to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-15T23:34:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "LAA"
+   ]
+  },
+  {
+   "title": "Kansas City Royals signed free agent RHP Justin Topa to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-15T23:34:38Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "KCR"
+   ]
+  },
+  {
    "title": "Kansas City Royals signed free agent RHP Joan Adon to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3061,39 +3094,7 @@
    "teams": [
     "NYM"
    ]
-  },
-  {
-   "title": "Emmanuel Clase's attorneys make closing arguments in betting trial",
-   "blurb": "Defense attorneys for Emmanuel Clase argued Tuesday that the Guardians closer was a victim of a conman, not a knowing participant in a betting conspiracy.",
-   "link": "https://www.espn.com/mlb/story/_/id/50658190/emmanuel-clase-defense-closing-arguments-trial",
-   "time": "2026-12-02T01:37:36Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Sources: Red Sox to trade Jarren Duran to Padres for trio of prospects",
-   "blurb": "The Padres are acquiring outfielder Jarren Duran in a trade with the Red Sox, with three players going to Boston in return, sources said.",
-   "link": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
-   "time": "2026-12-02T01:11:56Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "BOS",
-    "SDP"
-   ]
-  },
-  {
-   "title": "Sources: Brewers agree to 1-year, $16.5M deal with RHP Michael Soroka",
-   "blurb": "The Milwaukee Brewers and right-hander Michael Soroka are in agreement on a one-year, $16.5 million contract, sources told ESPN's Jeff Passan on Tuesday.",
-   "link": "https://www.espn.com/mlb/story/_/id/50658353/sources-brewers-agree-1-year-165m-deal-soroka",
-   "time": "2026-12-02T01:11:15Z",
-   "source": "ESPN",
-   "kind": "report",
-   "teams": [
-    "MIL"
-   ]
   }
  ],
- "updated": "2026-12-15T23:24:34Z"
+ "updated": "2026-12-15T23:34:38Z"
 }
