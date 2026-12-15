@@ -8734,7 +8734,8 @@
    "pos": "C",
    "summary": "Chicago Cubs agreed to a minor league contract with C Matt O'Neill.",
    "src": "Roster Resource offseason tracker (12/12)",
-   "status": "official"
+   "status": "official",
+   "sid": 952736
   },
   {
    "date": "2026-12-12",
@@ -8777,8 +8778,9 @@
    "name": "Alexis Diaz",
    "team": "BOS",
    "pos": "RHP",
-   "status": "reported",
-   "src": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html"
+   "status": "official",
+   "src": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
+   "sid": 952735
   },
   {
    "date": "2026-12-14",
@@ -8808,8 +8810,9 @@
    "name": "Trei Cruz",
    "team": "COL",
    "pos": "SS/CF",
-   "status": "reported",
-   "src": "https://www.mlbtraderumors.com/2026/12/rockies-sign-trei-cruz-minors.html"
+   "status": "official",
+   "src": "https://www.mlbtraderumors.com/2026/12/rockies-sign-trei-cruz-minors.html",
+   "sid": 952741
   },
   {
    "type": "sign_minor",
@@ -8821,9 +8824,20 @@
    "src": "MLB Stats API",
    "sid": 952714,
    "status": "official"
+  },
+  {
+   "type": "release",
+   "name": "Davison Palermo",
+   "team": "COL",
+   "pos": "RHP",
+   "date": "2026-12-14",
+   "summary": "Hartford Yard Goats released RHP Davison Palermo.",
+   "src": "MLB Stats API",
+   "sid": 952745,
+   "status": "official"
   }
  ],
- "live": "2026-12-15T19:43:33Z",
+ "live": "2026-12-15T23:14:30Z",
  "seen_sids": [
   950119,
   950220,
@@ -9416,6 +9430,10 @@
   952697,
   952700,
   952701,
-  952714
+  952714,
+  952735,
+  952736,
+  952741,
+  952745
  ]
 }
