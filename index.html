@@ -548,7 +548,7 @@ textarea.out{width:100%;min-height:320px;font:12px/1.4 var(--mono);border:1px so
   .slot{grid-template-columns:26px 44px minmax(0,1fr) auto;gap:6px}.slot .lbl{font-size:14px}
   .tab{padding:7px 9px;font-size:15px}.panel{padding:10px}.card{padding:12px}
   .form{grid-template-columns:1fr}.big{font-size:28px}
-  .loglist li{grid-template-columns:24px minmax(0,1fr);}.loglist .ty{grid-column:2}.loglist li>span:nth-child(3),.loglist .cb{grid-column:2}
+  .loglist li{grid-template-columns:24px minmax(0,1fr);}.loglist li>span{grid-column:2}
 }
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:6px;font-size:13px;z-index:50;display:none;max-width:calc(100% - 32px)}
 .toast.on{display:block}
@@ -3097,6 +3097,33 @@ function verdictHTML(E){
     </details>
   </div>`}
 function defaultAdd40(id){const p=P[id];return p.lvl==='MLB'||p.lvl==='IL'||p.kind!=='min'}
+/* ---------- trades the user forced (owner, 12/15: "Can you track trades that I force through? ... a good way for you to learn from it") ----------
+   A record only: what he sent, what he got, and what the other GM had said and why. It changes nothing about the trade and carries no cost. Kept on the device for every club (hs-forced-v1). */
+const FXK='hs-forced-v1';
+function fxList(){try{const a=JSON.parse(localStorage.getItem(FXK)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}}
+function fxSave(a){try{localStorage.setItem(FXK,JSON.stringify(a.slice(-150)))}catch(e){}}
+function fxAdd(code,E){const pc=x=>{const p=P[x.id]||{};return {n:p.n||'?',pos:p.pos||'',age:p.age||null,g:x.g!=null?+(+x.g).toFixed(1):null,lab:x.label||'',why:(x.notes||[]).slice(0,2).map(String)}};
+  const X=E.X||{},ask=E.add?[E.add.id]:E.add2?[E.add2.a.id,E.add2.b.id]:[];
+  const r={d:today(),b:BUILD,yr:(S&&S.yr)||0,me:ME,to:code,win:E.ctx&&E.ctx.win||'',out:(E.rec||[]).map(pc),inn:(E.giv||[]).map(pc),cash:UI.tCash||0,
+    xo:(X.picksOut||[]).map(p=>'pick #'+p.no).concat(X.ifa>0?[M1(X.ifa)+' international pool']:[]),xi:(X.picksIn||[]).map(p=>'pick #'+p.no).concat(X.ifa<0?[M1(-X.ifa)+' international pool']:[]),
+    v:E.verdict,ratio:E.ratio!=null&&isFinite(E.ratio)?+(+E.ratio).toFixed(2):null,fail:(E.checks||[]).filter(c=>!c[1]).map(c=>c[0]),rules:(E.ruleErrs||[]).slice(0,4),lock:(E.locked||[]).slice(0,4),
+    unt:(E.untouch||[]).map(u=>(P[u.x.id]||{}).n+' ('+u.why+')'),needMLB:E.needMLB?1:0,head:E.headOK===false?0:1,ask:ask.filter(id=>P[id]).map(id=>P[id].n),q:E.quote||'',dl:SE&&SE.dlDone?1:0};
+  const a=fxList();a.push(r);fxSave(a)}
+const FXV={accept:'They had said yes',counter:'They had said close, not yet',reject:'They had said no',locked:'Not allowed by the rules'};
+function fxLine(r){const nm=c=>D.teams[c]?D.teams[c].name:c,pl=a=>a.map(x=>x.n+(x.g!=null?' ('+x.g.toFixed(0)+')':'')).join(', ');
+  return {t:`${nm(r.me)} get ${pl(r.inn).concat(r.xi&&r.xi.length?(r.inn.length?', ':'')+r.xi.join(', '):'')||'nothing'} from the ${nm(r.to)} for ${pl(r.out).concat(r.xo&&r.xo.length?(r.out.length?', ':'')+r.xo.join(', '):'')||'nothing'}${r.cash?` (${r.cash>0?'you send':'you receive'} $${Math.abs(r.cash)}M)`:''}`,
+    w:[FXV[r.v]||r.v,...(r.unt||[]).map(u=>u+' was off the table'),...(r.needMLB?['they wanted big-league help back']:[]),...(r.fail||[]).slice(0,3).map(f=>'failed: '+f),...(r.rules||[]),...(r.lock&&r.lock.length?[r.lock.join(', ')+' signed this offseason']:[]),...(r.ask&&r.ask.length?['they asked for '+r.ask.join(' and ')]:[]),...(r.dl?['after the deadline']:[])].join(' · ')}}
+function fxText(){const a=fxList(),L=['FORCED TRADES ('+a.length+') from Virtual Hot Stove GM. Numbers in brackets are the grade the other club gave each player (20-80).',''];
+  a.forEach((r,i)=>{const x=fxLine(r);L.push(`${i+1}. ${r.d}${r.yr?' (season +'+r.yr+')':''} · build ${r.b} · other club: ${r.to} (${r.win})`);L.push('   '+x.t);L.push('   Machine: '+x.w+(r.ratio!=null?' · return was '+Math.round(r.ratio*100)+'% of what they gave up':''));
+    const det=(lab,arr)=>arr.forEach(p=>L.push(`   ${lab} ${p.n}, ${p.pos}${p.age?', '+p.age:''}: ${p.g!=null?p.g:'?'} ${p.lab}${p.why&&p.why.length?' | '+p.why.join(' | '):''}`));det('they give',r.inn);det('they get',r.out);
+    if(r.q)L.push('   GM: "'+r.q+'"');L.push('   My reason: ');L.push('')});return L.join('\n')}
+function fxHTML(){const a=fxList();if(!a.length)return '';
+  return `<details class="txhist" ${UI.fxOpen?'open':''}><summary>Trades you forced (${a.length})</summary><p class="hint" style="margin:6px 0">A record only: nothing here costs you anything. Each one shows what the other club had answered. Tap "Copy for Claude", paste it into our chat, and add a line on why you made the deal: that is how the trade logic gets corrected.</p>
+  <div class="dact" style="justify-content:flex-start;margin:6px 0"><button class="btn" type="button" data-fx="copy">Copy for Claude</button><button class="btn" type="button" data-fx="clear">Clear this list</button></div>
+  <ol class="loglist">${a.slice().reverse().map(r=>{const x=fxLine(r);return `<li><span class="ty">${esc(r.d)}</span><span>${esc(x.t)}<br><span class="hint">${esc(x.w)}</span></span><span class="cb"></span></li>`}).join('')}</ol></details>`}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-fx]');if(!t)return;e.preventDefault();
+  if(t.dataset.fx==='copy')copy(fxText(),'Forced trades copied. Paste them into the chat.');
+  else confirmBox('Clear the list of forced trades?','This only empties the record. Your trades and rosters stay as they are.','Clear',()=>{fxSave([]);render()})});
 function execTrade(force){
   if(!force&&SE&&SE.dlDone){toast('The trade deadline has passed. No more trades this season.');return}
   const code=UI.tTeam;const outSel=[...UI.tOut].filter(isMets),inSel=[...UI.tIn].filter(id=>owner(id)===code);
@@ -3106,6 +3133,7 @@ function execTrade(force){
   if(!force&&E0.ruleErrs&&E0.ruleErrs.length){toast('MLB rules block this: '+E0.ruleErrs[0]+'. Force approve overrides it.');return}
   if(!force&&E0.verdict!=='accept'){toast('They have not agreed. Use Force approve to push it through.');return}
   const n40=count40()-out40+add40.length;/* a 40-man over 40 never holds up a trade (owner, 11/23): make the deal, then clean up the roster */
+  if(force)try{fxAdd(code,E0)}catch(e){}
   snap();
   const outV=outSel.reduce((s,id)=>s+cbtOf(id),0),inV=inSel.reduce((s,id)=>s+partnerCount(id),0),cash=UI.tCash*1e6;
   const pOut=outSel.reduce((s,id)=>s+partnerCount(id),0);
@@ -4649,7 +4677,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261213021602';
+const BUILD='20261215002408';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
@@ -4675,8 +4703,8 @@ function wireHTML(){const m=(D.tx&&D.tx.moves)||[];if(!m.length)return '';
   return `<h3 style="margin-top:16px">Real-world moves applied (updated ${esc(D.tx.updated||'')})</h3><table class="list"><tbody>${m.slice().sort((a,b)=>a.date<b.date?1:-1).map(t=>`<tr><td class="r">${esc(t.date.slice(5))}</td><td style="white-space:normal">${t.status==='reported'?'<span class="tag rep">reported</span> ':t.status==='official'?'<span class="tag off">official</span> ':''}${esc(t.summary||'')}</td></tr>`).join('')}</tbody></table>`}
 function renderLog(){
   const wire=wireHTML();const hist=wire?`<details class="txhist"><summary>Real-world moves already applied this offseason (${(D.tx.moves||[]).length})</summary>${wire.replace(/<h3[^>]*>.*?<\/h3>/,'')}</details>`:'';
-  if(!S.log.length)return '<h3 style="margin-top:0">Your moves</h3><p class="hint" style="margin:0">No moves yet. Sign a free agent, make a trade, or open a player to release, outright or extend him.</p>'+hist;
-  return `<h3 style="margin-top:0">Your moves</h3><ol class="loglist">${S.log.map(l=>`<li><span class="ty">${esc(l.type)}</span><span>${esc(l.text)}</span><span class="cb">${l.inc?'<span class="plus">+'+M1(l.inc)+'</span> ':''}${l.out?'<span class="minus">−'+M1(l.out)+'</span>':''}</span></li>`).join('')}</ol>`+hist;
+  if(!S.log.length)return '<h3 style="margin-top:0">Your moves</h3><p class="hint" style="margin:0">No moves yet. Sign a free agent, make a trade, or open a player to release, outright or extend him.</p>'+fxHTML()+hist;
+  return `<h3 style="margin-top:0">Your moves</h3><ol class="loglist">${S.log.map(l=>`<li><span class="ty">${esc(l.type)}</span><span>${esc(l.text)}</span><span class="cb">${l.inc?'<span class="plus">+'+M1(l.inc)+'</span> ':''}${l.out?'<span class="minus">−'+M1(l.out)+'</span>':''}</span></li>`).join('')}</ol>`+fxHTML()+hist;
 }
 /* ---------- Today's Moves (home screen): the day's real signings, trades and roster moves ---------- */
 let TXL=null; /* latest transactions.json for display (refreshed with the news feed; the roster overlay D.tx is applied once at load) */
