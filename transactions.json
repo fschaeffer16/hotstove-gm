@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -8810,9 +8810,20 @@
    "pos": "SS/CF",
    "status": "reported",
    "src": "https://www.mlbtraderumors.com/2026/12/rockies-sign-trei-cruz-minors.html"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Breizhlander Aristigueta",
+   "team": "ATL",
+   "pos": "SS",
+   "date": "2026-12-12",
+   "summary": "Atlanta Braves signed free agent SS Breizhlander Aristigueta to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952714,
+   "status": "official"
   }
  ],
- "live": "2026-12-14T17:58:51Z",
+ "live": "2026-12-15T19:43:33Z",
  "seen_sids": [
   950119,
   950220,
@@ -9404,6 +9415,7 @@
   952694,
   952697,
   952700,
-  952701
+  952701,
+  952714
  ]
 }

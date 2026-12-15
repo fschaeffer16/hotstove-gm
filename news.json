@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Atlanta Braves signed free agent SS Breizhlander Aristigueta to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-15T19:43:33Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
    "title": "MLBTR Demographic Poll: Age",
    "blurb": "Throughout the lockout, we&#8217;ll be running daily polls at MLBTR. Perhaps fittingly, we started yesterday with a straightforward question of whether readers are in favor of or against the implementation of a salary cap/floor system. This wave of daily weekday polls at MLBTR will include primarily",
    "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-demographic-poll-age.html",
@@ -3089,18 +3100,7 @@
    "teams": [
     "MIA"
    ]
-  },
-  {
-   "title": "Athletics Designate Carlos Cortes",
-   "blurb": "The A&#8217;s annnounced that outfielder Carlos Cortes has been designated for assignment. Isiah Kiner-Falefa&#8217;s one-year, $6MM guarantee is now official, and the Athletics had to create room on their 40-man roster. More to come&#8230;.",
-   "link": "https://www.mlbtraderumors.com/2026/12/athletics-designate-carlos-cortes.html",
-   "time": "2026-12-02T00:25:57Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "ATH"
-   ]
   }
  ],
- "updated": "2026-12-15T18:43:24Z"
+ "updated": "2026-12-15T19:43:33Z"
 }
