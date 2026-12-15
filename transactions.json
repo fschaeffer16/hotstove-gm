@@ -8718,14 +8718,15 @@
    "sid": 952748
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-12",
    "type": "sign_minor",
    "name": "Rafael Montero",
    "team": "NYM",
    "pos": "RHP",
    "summary": "New York Mets agreed to a minor league deal with RHP Rafael Montero (entering his age-36 season), with an invitation to big league spring training; he debuted with the Mets in 2014 and had a 4.48 ERA in 60 1/3 innings for Houston, Atlanta and Detroit in 2025 (Will Sammon, The Athletic, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html"
+   "src": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html",
+   "sid": 952783
   },
   {
    "date": "2026-12-12",
@@ -8902,9 +8903,31 @@
    "src": "MLB Stats API",
    "sid": 952761,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Griffin Lockwood-Powell",
+   "team": "NYM",
+   "pos": "C",
+   "date": "2026-12-11",
+   "summary": "New York Mets signed free agent C Griffin Lockwood-Powell to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952781,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Christian Suarez",
+   "team": "MIA",
+   "pos": "LHP",
+   "date": "2026-12-11",
+   "summary": "Miami Marlins signed free agent LHP Christian Suarez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952773,
+   "status": "official"
   }
  ],
- "live": "2026-12-15T23:34:38Z",
+ "live": "2026-12-15T23:44:42Z",
  "seen_sids": [
   950119,
   950220,
@@ -9508,6 +9531,10 @@
   952757,
   952761,
   952765,
-  952769
+  952769,
+  952773,
+  952775,
+  952781,
+  952783
  ]
 }
