@@ -8925,9 +8925,42 @@
    "src": "MLB Stats API",
    "sid": 952773,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Eli Morgan",
+   "team": "NYY",
+   "pos": "RHP",
+   "date": "2026-12-12",
+   "summary": "New York Yankees signed free agent RHP Eli Morgan to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952791,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Evan Fitterer",
+   "team": "NYY",
+   "pos": "RHP",
+   "date": "2026-12-13",
+   "summary": "New York Yankees signed free agent RHP Evan Fitterer to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952787,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Dayan Frias",
+   "team": "NYY",
+   "pos": "3B",
+   "date": "2026-12-14",
+   "summary": "New York Yankees signed free agent 3B Dayan Frias to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952789,
+   "status": "official"
   }
  ],
- "live": "2026-12-15T23:44:42Z",
+ "live": "2026-12-15T23:54:46Z",
  "seen_sids": [
   950119,
   950220,
@@ -9535,6 +9568,9 @@
   952773,
   952775,
   952781,
-  952783
+  952783,
+  952787,
+  952789,
+  952791
  ]
 }
