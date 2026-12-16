@@ -8664,7 +8664,8 @@
    "pos": "LHP",
    "summary": "Tampa Bay Rays agreed to a minor league contract with LHP Ryan Borucki.",
    "src": "Roster Resource offseason tracker (12/12)",
-   "status": "official"
+   "status": "official",
+   "sid": 952807
   },
   {
    "date": "2026-12-11",
@@ -8694,7 +8695,8 @@
    "pos": "LHP",
    "summary": "Tampa Bay Rays agreed to a minor league contract with LHP Jagger Haynes.",
    "src": "Roster Resource offseason tracker (12/12)",
-   "status": "official"
+   "status": "official",
+   "sid": 952809
   },
   {
    "status": "reported",
@@ -9596,6 +9598,8 @@
   952791,
   952799,
   952802,
-  952806
+  952806,
+  952807,
+  952809
  ]
 }
