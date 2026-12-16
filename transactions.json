@@ -8958,9 +8958,20 @@
    "src": "MLB Stats API",
    "sid": 952789,
    "status": "official"
+  },
+  {
+   "type": "release",
+   "name": "Camden Troyer",
+   "team": "NYY",
+   "pos": "OF",
+   "date": "2026-12-14",
+   "summary": "Hudson Valley Renegades released OF Camden Troyer.",
+   "src": "MLB Stats API",
+   "sid": 952799,
+   "status": "official"
   }
  ],
- "live": "2026-12-15T23:54:46Z",
+ "live": "2026-12-16T00:04:49Z",
  "seen_sids": [
   950119,
   950220,
@@ -9571,6 +9582,7 @@
   952783,
   952787,
   952789,
-  952791
+  952791,
+  952799
  ]
 }
