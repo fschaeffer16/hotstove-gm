@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Poll: Most baseball fans think salary caps are important for level playing field",
+   "blurb": "Major League Baseball owners aren't the only ones who believe their sport needs to get its finances in order. A significant chunk of the game's fanbase does too, according to a new poll.",
+   "link": "https://www.espn.com/mlb/story/_/id/50797691/poll-most-mlb-fans-think-salary-cap-important-level-playing-field",
+   "time": "2026-12-16T11:31:39Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Padres To Promote Scott Mitchell To Bullpen Coach",
    "blurb": "The Padres are adding minor league pitching coach Scott Mitchell to the big-league staff, per Dennis Lin of The Athletic. Mitchell will serve as bullpen coach in 2027. San Diego needed a replacement for Ben Fritz, who left to become the Diamondbacks&#8217; pitching coach. The club will stay within t",
    "link": "https://www.mlbtraderumors.com/2026/12/padres-to-promote-scott-mitchell-to-bullpen-coach.html",
@@ -3082,19 +3091,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Rockies Trade Jeff Criswell To Astros",
-   "blurb": "The Rockies announced they&#8217;ve traded righty Jeff Criswell to the Astros for minor league pitcher Charlie Weber. Colorado designated Criswell for assignment over the weekend when they finalized the Patrick Sandoval signing. Houston has a couple openings on their 40-man roster, so no additional ",
-   "link": "https://www.mlbtraderumors.com/2026/12/rockies-trade-jeff-criswell-to-astros.html",
-   "time": "2026-12-02T03:04:18Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "COL",
-    "HOU"
-   ]
   }
  ],
- "updated": "2026-12-16T03:35:38Z"
+ "updated": "2026-12-16T11:36:52Z"
 }
