@@ -8969,9 +8969,20 @@
    "src": "MLB Stats API",
    "sid": 952799,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Brian Metoyer",
+   "team": "PHI",
+   "pos": "RHP",
+   "date": "2026-12-11",
+   "summary": "Philadelphia Phillies signed free agent RHP Brian Metoyer to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952802,
+   "status": "official"
   }
  ],
- "live": "2026-12-16T00:04:49Z",
+ "live": "2026-12-16T00:14:53Z",
  "seen_sids": [
   950119,
   950220,
@@ -9583,6 +9594,8 @@
   952787,
   952789,
   952791,
-  952799
+  952799,
+  952802,
+  952806
  ]
 }

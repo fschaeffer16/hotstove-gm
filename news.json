@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Philadelphia Phillies signed free agent RHP Brian Metoyer to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-16T00:14:53Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
    "title": "Hudson Valley Renegades released OF Camden Troyer.",
    "blurb": "",
    "link": "",
@@ -3083,18 +3094,7 @@
    "teams": [
     "CHC"
    ]
-  },
-  {
-   "title": "Cubs Sign Ryan Yarbrough",
-   "blurb": "December 1: The Cubs have officially announced the Yarbrough signing. Outfielder Justin Dean has been designated for assignment as the corresponding move. November 28: Yarbrough will earn $2.5MM in 2027, and the contract includes a $3.5MM club option for 2028, according to the New York Post&#8217;s ",
-   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-ryan-yarbrough.html",
-   "time": "2026-12-02T02:35:55Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "CHC"
-   ]
   }
  ],
- "updated": "2026-12-16T00:04:49Z"
+ "updated": "2026-12-16T00:14:53Z"
 }
