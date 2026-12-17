@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Baltimore Orioles signed free agent LHP Diego Cruz to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:27:21Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "BAL"
+   ]
+  },
+  {
+   "title": "Is A Nolan McLean Extension Next For The Mets?",
+   "blurb": "The next generation of New York Mets burst onto the scene in 2026. Carson Benge flaunted all five tools on his way to a 20-20 season, the first by a rookie in franchise history. His outfield-mate A.J. Ewing was an excellent defender in center. Meanwhile, rookie pitchers gave the team almost 400 inni",
+   "link": "https://www.mlbtraderumors.com/2026/12/is-a-nolan-mclean-extension-next-for-the-mets.html",
+   "time": "2026-12-17T22:23:50Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
    "title": "Colorado Rockies signed free agent RHP Jack Little to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3065,29 +3087,7 @@
    "teams": [
     "BOS"
    ]
-  },
-  {
-   "title": "Atlanta Braves signed free agent LHP Juan Sanchez to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:30:18Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATL"
-   ]
-  },
-  {
-   "title": "Atlanta Braves signed free agent LHP Luis Peralta to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:30:18Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATL"
-   ]
   }
  ],
- "updated": "2026-12-17T22:17:17Z"
+ "updated": "2026-12-17T22:27:21Z"
 }
