@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "title": "Skenes: “Nothing Is Off The Table” Regarding Possible Extension With Pirates",
+   "blurb": "Transaction news around Major League Baseball may be on an indefinite hold &#8212; save for minor league free agency &#8212; but there&#8217;s still plenty of drama even looking beyond the steady dose of pointed barbs exchanged by the league and the MLB Players Association. Pirates ace Paul Skenes h",
+   "link": "https://www.mlbtraderumors.com/2026/12/paul-skenes-rumors-pirates-extension-free-agency.html",
+   "time": "2026-12-17T20:15:08Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "PIT"
+   ]
+  },
+  {
+   "title": "MLB lockout news: Updates on where CBA negotiations stand",
+   "blurb": "Are the two sides talking? When will they meet again? Here's what you need to know during baseball's labor war.",
+   "link": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
+   "time": "2026-12-17T20:07:53Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "MLB, MLBPA hold final CBA talks of year as lockout heads into 2027",
    "blurb": "No movement toward a deal to end the MLB lockout was made as the league and players' union held their final talks of the year.",
    "link": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
@@ -3067,29 +3087,7 @@
    "source": "MLB Trade Rumors",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Los Angeles Dodgers signed free agent RHP Darwin Rivas to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T17:50:03Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "LAD"
-   ]
-  },
-  {
-   "title": "Cincinnati Reds signed free agent RHP Noel Belen to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T17:50:03Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CIN"
-   ]
   }
  ],
- "updated": "2026-12-17T20:06:19Z"
+ "updated": "2026-12-17T20:16:23Z"
 }
