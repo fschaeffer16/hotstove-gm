@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Toronto Blue Jays signed free agent C Alex Jackson to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:47:29Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "TOR"
+   ]
+  },
+  {
+   "title": "Philadelphia Phillies signed free agent RF Johnathan Rodríguez to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:47:29Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
    "title": "Miami Marlins signed free agent LHP Tucker Davidson to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3063,29 +3085,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Chicago White Sox signed free agent 3B Oliver Dunn to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:50:27Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CHW"
-   ]
-  },
-  {
-   "title": "Detroit Tigers signed free agent RHP Julian Fernández to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:50:27Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "DET"
-   ]
   }
  ],
- "updated": "2026-12-17T22:37:25Z"
+ "updated": "2026-12-17T22:47:29Z"
 }

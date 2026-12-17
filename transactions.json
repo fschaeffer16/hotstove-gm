@@ -9060,9 +9060,31 @@
    "src": "MLB Stats API",
    "sid": 952945,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Alex Jackson",
+   "team": "TOR",
+   "pos": "C",
+   "date": "2026-12-14",
+   "summary": "Toronto Blue Jays signed free agent C Alex Jackson to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952951,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Johnathan Rodríguez",
+   "team": "PHI",
+   "pos": "RF",
+   "date": "2026-12-15",
+   "summary": "Philadelphia Phillies signed free agent RF Johnathan Rodríguez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952947,
+   "status": "official"
   }
  ],
- "live": "2026-12-17T22:37:25Z",
+ "live": "2026-12-17T22:47:29Z",
  "seen_sids": [
   950119,
   950220,
@@ -9687,6 +9709,8 @@
   952936,
   952939,
   952942,
-  952945
+  952945,
+  952947,
+  952951
  ]
 }
