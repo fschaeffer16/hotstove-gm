@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Colorado Rockies signed free agent RHP Jack Little to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:17:17Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "COL"
+   ]
+  },
+  {
+   "title": "Atlanta Braves signed free agent C J.J. D'Orazio to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:17:17Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "ATL"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent LF Will Brennan to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:17:17Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
    "title": "MLBPA Rejects Free Agent Signing Window",
    "blurb": "The negotiations for a new collective bargaining agreement continued today. This was the second meeting since the league implemented a lockout, with the first taking place December 10. Alden González of ESPN was among those to report on the proceedings. The two sides did not discuss core economics t",
    "link": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-free-agent-signing-window.html",
@@ -3054,40 +3087,7 @@
    "teams": [
     "ATL"
    ]
-  },
-  {
-   "title": "Arizona Diamondbacks signed free agent RHP Wyatt Mills to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:20:13Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ARI"
-   ]
-  },
-  {
-   "title": "Arizona Diamondbacks signed free agent 3B Miles Mastrobuoni to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:20:13Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ARI"
-   ]
-  },
-  {
-   "title": "Athletics signed free agent OF George Valera to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:20:13Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATH"
-   ]
   }
  ],
- "updated": "2026-12-17T22:07:13Z"
+ "updated": "2026-12-17T22:17:17Z"
 }

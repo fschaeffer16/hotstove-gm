@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -8675,7 +8675,8 @@
    "pos": "RHP",
    "summary": "Colorado Rockies agreed to a minor league contract with RHP Adam Kloffenstein.",
    "src": "Roster Resource offseason tracker (12/12)",
-   "status": "official"
+   "status": "official",
+   "sid": 952929
   },
   {
    "date": "2026-12-11",
@@ -8982,9 +8983,42 @@
    "src": "MLB Stats API",
    "sid": 952802,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Jack Little",
+   "team": "COL",
+   "pos": "RHP",
+   "date": "2026-12-13",
+   "summary": "Colorado Rockies signed free agent RHP Jack Little to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952931,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "J.J. D'Orazio",
+   "team": "ATL",
+   "pos": "C",
+   "date": "2026-12-15",
+   "summary": "Atlanta Braves signed free agent C J.J. D'Orazio to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952923,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Will Brennan",
+   "team": "CIN",
+   "pos": "LF",
+   "date": "2026-12-16",
+   "summary": "Cincinnati Reds signed free agent LF Will Brennan to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952927,
+   "status": "official"
   }
  ],
- "live": "2026-12-16T00:14:53Z",
+ "live": "2026-12-17T22:17:17Z",
  "seen_sids": [
   950119,
   950220,
@@ -9600,6 +9634,10 @@
   952802,
   952806,
   952807,
-  952809
+  952809,
+  952923,
+  952927,
+  952929,
+  952931
  ]
 }
