@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "title": "Miami Marlins signed free agent LHP Tucker Davidson to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:37:25Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "MIA"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent RHP Frandy Almonte to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:37:25Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
+   "title": "New York Mets signed free agent RHP Juandi Nunez to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-17T22:37:25Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "Justin Turner Planning To Return To Mexican League In 2027",
+   "blurb": "Infielder Justin Turner spent 2026, his age-41 season, with the Tijuana Toros of the Mexican League. He hit .295/.395/.469 and the Toros won the championship. He turned 42 last month but isn&#8217;t done. He recently told Jack Harris of The California Post that he plans to play in Mexico again next ",
+   "link": "https://www.mlbtraderumors.com/2026/12/justin-turner-planning-to-return-to-mexican-league-in-2027.html",
+   "time": "2026-12-17T22:32:54Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Baltimore Orioles signed free agent LHP Diego Cruz to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3043,51 +3085,7 @@
    "teams": [
     "DET"
    ]
-  },
-  {
-   "title": "Cincinnati Reds signed free agent C P.J. Higgins to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:40:22Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CIN"
-   ]
-  },
-  {
-   "title": "Chicago Cubs signed free agent 3B Buddy Kennedy to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:40:22Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CHC"
-   ]
-  },
-  {
-   "title": "Chicago Cubs signed free agent 2B Owen Miller to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:40:22Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "CHC"
-   ]
-  },
-  {
-   "title": "Boston Red Sox signed free agent OF Duke Ellis to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T18:30:18Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "BOS"
-   ]
   }
  ],
- "updated": "2026-12-17T22:27:21Z"
+ "updated": "2026-12-17T22:37:25Z"
 }

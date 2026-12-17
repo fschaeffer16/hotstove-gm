@@ -9027,9 +9027,42 @@
    "src": "MLB Stats API",
    "sid": 952936,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Tucker Davidson",
+   "team": "MIA",
+   "pos": "LHP",
+   "date": "2026-12-14",
+   "summary": "Miami Marlins signed free agent LHP Tucker Davidson to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952942,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Frandy Almonte",
+   "team": "CIN",
+   "pos": "RHP",
+   "date": "2026-12-17",
+   "summary": "Cincinnati Reds signed free agent RHP Frandy Almonte to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952939,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Juandi Nunez",
+   "team": "NYM",
+   "pos": "RHP",
+   "date": "2026-12-17",
+   "summary": "New York Mets signed free agent RHP Juandi Nunez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952945,
+   "status": "official"
   }
  ],
- "live": "2026-12-17T22:27:21Z",
+ "live": "2026-12-17T22:37:25Z",
  "seen_sids": [
   950119,
   950220,
@@ -9651,6 +9684,9 @@
   952929,
   952931,
   952933,
-  952936
+  952936,
+  952939,
+  952942,
+  952945
  ]
 }
