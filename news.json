@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Poll: Approximately How Long Have You Been Reading MLB Trade Rumors?",
+   "blurb": "Cast your vote below!",
+   "link": "https://www.mlbtraderumors.com/2026/12/poll-approximately-how-long-have-you-been-reading-mlb-trade-rumors.html",
+   "time": "2026-12-18T20:25:05Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Baltimore Orioles signed free agent 1B Ernesto Martinez Jr. to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3062,18 +3071,7 @@
    "teams": [
     "SEA"
    ]
-  },
-  {
-   "title": "Seattle Mariners signed free agent RHP Eiberson Castellano to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T19:50:56Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SEA"
-   ]
   }
  ],
- "updated": "2026-12-18T20:04:04Z"
+ "updated": "2026-12-18T20:34:26Z"
 }
