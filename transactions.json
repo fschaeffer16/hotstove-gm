@@ -9155,9 +9155,20 @@
    "src": "MLB Stats API",
    "sid": 952933,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ernesto Martinez Jr.",
+   "team": "BAL",
+   "pos": "1B",
+   "date": "2026-12-18",
+   "summary": "Baltimore Orioles signed free agent 1B Ernesto Martinez Jr. to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952982,
+   "status": "official"
   }
  ],
- "live": "2026-12-17T22:47:29Z",
+ "live": "2026-12-18T20:04:04Z",
  "seen_sids": [
   950119,
   950220,
@@ -9785,6 +9796,7 @@
   952942,
   952945,
   952947,
-  952951
+  952951,
+  952982
  ]
 }

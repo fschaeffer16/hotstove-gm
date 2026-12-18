@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Baltimore Orioles signed free agent 1B Ernesto Martinez Jr. to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T20:04:04Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "BAL"
+   ]
+  },
+  {
    "title": "Live Chat With Former MLB Catcher Tucker Barnhart",
    "blurb": "Tucker Barnhart spent over a decade as a major league catcher, known largely for his defensive acumen as the primary backstop for the Reds. A native of Indiana, he was drafted by Cincinnati in 2009. He had a commitment to Georgia Tech but the Reds were able to get him to sign. He climbed the [&#8230",
    "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-catcher-tucker-barnhart.html",
@@ -3062,18 +3073,7 @@
    "teams": [
     "SEA"
    ]
-  },
-  {
-   "title": "Seattle Mariners signed free agent C Korey Lee to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T19:50:56Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SEA"
-   ]
   }
  ],
- "updated": "2026-12-18T19:03:40Z"
+ "updated": "2026-12-18T20:04:04Z"
 }
