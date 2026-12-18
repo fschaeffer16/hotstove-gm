@@ -2164,12 +2164,24 @@ function tNoOf(code){S.tNo=S.tNo||{};return S.tNo[code]=S.tNo[code]||{}}
    offer on the table, front: the user's prospects it will not ask for}. $60M+: not his top three, a top-100 prospect or anyone graded 55+.
    $150M+: not his top five or anyone graded 50+. $100M+: it asks for one player at most, never a pair. Set by evalTrade for the offer being judged. */
 let _dumpAsk=null;
+/* The last piece is never a bigger player than the ones already in the deal (owner, 12/18: "the other GM cannot just keep running through every
+   top player on the roster during the we are close just add this guy. In most cases they are asking for superstars who are better than the people
+   who are in the trade already for the final piece"). _askCap = {code, g}: the highest grade a GM may ask for on top of the offer being judged.
+   When the top of the user's offer already measures up, the cap is his own best piece in it; when it does not, the cap is the best player the
+   club is giving up. Read by noAsk, so the verdict's ask, gmSuggest, gmPaths and the typed "I'll add a ..." answers all follow it. */
+let _askCap=null;
+/* ...and he does not keep going down the roster: _noR = {code, ik: the players asked of him, n: rounds of names the user has turned down}. After two
+   rounds no GM names another of the user's players for that deal; it starts again when the user asks that club for different players. */
+let _noR=null;
+function noRound(code,inSel){const ik=JSON.stringify([...inSel].sort());if(!_noR||_noR.code!==code||_noR.ik!==ik)_noR={code,ik,n:0};return _noR}
 function dumpFront(net){const O=orgPros(ME),f=new Set();if(net<60)return f;const n=net>=150?5:3,g0=net>=150?50:55;
   O.forEach((id,i)=>{if(i<n||hsGrade(id)>=g0||(top100(id)&&top100(id)<=100))f.add(id)});return f}
 function noAsk(id,code){const p=P[id],it=intelOf(id),k=S.contract[id];if(!p)return '';
   if(code&&S.tNo&&S.tNo[code]&&S.tNo[code][id])return 'no';
   if(code&&_dumpAsk&&_dumpAsk.code===code&&_dumpAsk.front.has(id))return 'dump';
   if(code&&askPay(id,code))return 'pay';
+  if(code&&_noR&&_noR.code===code&&_noR.n>=2)return 'stop';/* he has turned down two rounds of names: the GM stops going down his roster */
+  if(code&&_askCap&&_askCap.code===code&&!_askCap.off&&gradeTo(id,code,true).g>_askCap.g)return 'top';
   if(it&&it.ntc)return 'ntc';
   if(it&&(it.noask||it.status==='untouchable')&&intelOn(it))return 'ext';
   if(extFresh(id))return 'ext';/* the user's club has him off the table (owner, 11/23: Ewing, just extended): no GM asks for him, whatever the save holds */
@@ -2391,10 +2403,13 @@ function gmReply1(text,code,outSel,inSel,cashM){
   if(/^\s*(no|nope|pass|no thanks|no thank you|not happening|not doing that|no deal|no way|hard pass|forget it)\b[\s.!]*$/.test(tx.trim())||/\bno thanks\b|\bnot doing that\b|\bnot happening\b/.test(tx)){
     /* a plain no to a player he just asked for takes that player off the table with this club for good (owner, 11/29) */
     {const prev=T.log.length?String(T.log[T.log.length-1].gm||''):'',mine=roster(ME).filter(id=>!outSel.includes(id)&&!T.off[id]);
-      let no=E0.add?[E0.add.id]:E0.add2?[E0.add2.a.id,E0.add2.b.id]:[];const said=mine.filter(id=>sn(id).length>=4&&prev.includes(sn(id)));
+      let no=E0.add?[E0.add.id]:E0.add2?[E0.add2.a.id,E0.add2.b.id]:[];const inOffer=new Set(outSel.map(sn)),said=mine.filter(id=>sn(id).length>=4&&!inOffer.has(sn(id))&&prev.includes(sn(id))&&(mine.filter(x=>sn(x)===sn(id)).length===1||no.includes(id)));
       if(prev&&said.length&&said.length<=3)no=said;else if(prev&&no.length&&!no.some(id=>prev.includes(sn(id))))no=T.log.length?[]:no;
       no=no.filter(id=>!T.off[id]);
-      if(no.length&&!T._noing){no.forEach(id=>T.off[id]=1);save();T._noing=1;let r;try{r=gmReply('who else would you take',code,outSel,inSel,cashM)}finally{T._noing=0}
+      if(no.length&&!T._noing){no.forEach(id=>T.off[id]=1);const NR=noRound(code,inSel);NR.n++;save();
+        /* two rounds of names turned down: he stops asking for players and works with what is on the table (owner, 12/18) */
+        if(NR.n>=2){const q=gmSay([],`Understood. ${no.map(nm).join(' and ')} ${no.length>1?'are':'is'} off the table too. I am not going to keep going down your roster asking for one more player. `,['drop','solo','eat']);T.log.push({me:text,gm:q,q:1});return q}
+        T._noing=1;let r;try{r=gmReply('who do you want instead',code,outSel,inSel,cashM)}finally{T._noing=0}
         const q=`Understood. ${no.map(nm).join(' and ')} ${no.length>1?'are':'is'} off the table and I will not ask again. `+r;const L=UI.tTalk.log;if(L.length){L[L.length-1].me=text;L[L.length-1].gm=q}return q}}
     const q=gmSay([],'Fair enough. ',['fewer','solo','drop','eat','pair']);T.log.push({me:text,gm:q,q:1});return q}
   /* a question: who do you want, what would it take. He looks at the user's system and at what is already on the table and names players. */
@@ -2692,8 +2707,13 @@ function evalTrade(code,outSel,inSel,cashM){
     const V=i=>{const l0=_lite,x0=_liteX;_lite=true;_liteX=null;try{return evalTrade(code,outSel,i,cashM).verdict==='accept'}catch(e){return false}finally{_lite=l0;_liteX=x0}};
     const pick=L=>L.slice().sort((a,b)=>hsValue(b)-hsValue(a)).find(x=>V(inSel.concat([x])));
     const a=pick(deep),b=a?null:pick(rest),id=a||b;if(id){const L=logjam(id,code);R.sweet={id,deep:!!a,why:L?L.why:''}}}
+  if(!_lite)_askCap=null;
+  if(!_lite&&_noR&&_noR.code===code&&_noR.ik!==JSON.stringify([...inSel].sort()))_noR=null;
   /* what would get it done: name players from your system, the way a GM asks */
   if(!_lite&&(R.verdict==='counter'||(R.verdict==='reject'&&!R.budget&&!R.bigK&&!R.untouch.length))){const _na=NEED_AFTER;NEED_AFTER={code,ids:afterIds(code,outSel,inSel)};try{
+    /* first nobody better than the user's own best piece (when the top of his offer already measures up), then nobody better than the best player they give up */
+    const caps=hOut.g>0?[...new Set([(R.headOK&&hIn.g>0?Math.min(hIn.g,hOut.g):hOut.g)+1,hOut.g+1])]:[0];
+    for(const cg of caps){_askCap=cg?{code,g:cg}:null;R.add=null;R.add2=null;
     const pool=metsIds().filter(id=>!outSel.includes(id)&&!lockedFA(id)&&!noAsk(id,code)).map(id=>({id,...gradeTo(id,code,true)})).filter(x=>x.pts>0);
     const mlbPool=metsIds().filter(id=>!outSel.includes(id)&&!lockedFA(id)&&!noAsk(id,code)&&established(id)&&P[id].proj.war>=1.5).map(id=>({id,...gradeTo(id,code,true)})).filter(x=>x.pts>0);
     const works=extra=>{const r2=pkg([...all,...extra],PW);const h=Math.max(hIn.g,...extra.map(e=>e.g));return r2>=R.need&&h>=hOut.g-(R.walk?10:slack)};
@@ -2707,6 +2727,7 @@ function evalTrade(code,outSel,inSel,cashM){
       const fit=_eatProbe?null:top.map(x=>askFit(x,code));
       for(let i=0;i<top.length;i++)for(let j=i+1;j<top.length;j++){const e=[top[j],top[i]];if(works(e)){const fs=fit?Math.max(-4,Math.min(6,fit[i].s+fit[j].s)):0,t=(top[j].pts+top[i].pts)*(1-.05*fs);if(!best||t<best.t)best={a:top[j],b:top[i],t,why:fit?(fit[j].s>=fit[i].s?[top[j].id,fit[j].why]:[top[i].id,fit[i].why]):null}}}
       R.add2=_dumpAsk&&_dumpAsk.code===code&&_dumpAsk.net>=100?null:best}
+      if(R.add||R.add2)break}
     /* or take a piece off their side (not their headliner if that's the problem) */
     const tryDrop=giv.length<2?undefined:giv.filter(x=>x!==hOut).sort((a,b)=>a.pts-b.pts).find(x=>{const rest=allG.filter(y=>y!==x);const h=rest.reduce((m,y)=>Math.max(m,y.g),0);return R.recv>=pkg(rest)*(1+prem)&&hIn.g>=h-slack});
     R.drop=tryDrop||null}finally{NEED_AFTER=_na}}
@@ -3057,7 +3078,7 @@ const xl=(E,side)=>((E.X&&E.X.lines)||[]).filter(l=>l.side===side).map(l=>`<div 
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-gmact]');if(!b)return;e.preventDefault();e.stopPropagation();
   const code=UI.tTeam,T=talkClub(code),a=T&&T.acts&&T.acts[+b.dataset.gmact];if(!a)return;gmApply(code,a);gmReact(code,a.l);render();const el=document.querySelector('.gmtalk');if(el)el.scrollIntoView({block:'center'})},true);
 document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-nothim],[data-nothimx]');if(!t)return;e.preventDefault();e.stopPropagation();
-  const [code,id]=(t.dataset.nothim||t.dataset.nothimx).split('|');if(t.dataset.nothim)tNoOf(code)[id]=1;else delete tNoOf(code)[id];UI.tTalk=null;save();render()},true);
+  const [code,id]=(t.dataset.nothim||t.dataset.nothimx).split('|');if(t.dataset.nothim){tNoOf(code)[id]=1;if(UI.tTeam===code){const NR=noRound(code,[...UI.tIn].filter(x=>owner(x)===code));if(!NR.t||Date.now()-NR.t>1500)NR.n++;NR.t=Date.now()}}else{delete tNoOf(code)[id];_noR=null}UI.tTalk=null;save();render()},true);
 function verdictHTML(E){
   const T=D.teams[E.code],V={accept:['ACCEPTED','good'],counter:['CLOSE: THEY WANT MORE','warn'],reject:['REJECTED','bad'],locked:['NOT ALLOWED','bad']}[E.verdict];
   const nm=x=>`<b>${esc(P[x.id].n)}</b>`;
@@ -3088,7 +3109,7 @@ function verdictHTML(E){
     ${prof(E.code).note?`<p class="hint" style="margin:4px 0 0">Front office: ${esc(prof(E.code).note)}</p>`:''}
     <p style="margin:6px 0">${msg}</p>${E.verdict!=='locked'&&E.consent&&E.consent.length?`<p class="hint" style="margin:0 0 6px">${E.consent.map(esc).join(' ')}</p>`:''}
     ${chk&&E.verdict!=='locked'?`<div class="tchks">${chk}</div>`:''}
-    ${(()=>{const N=Object.keys((S.tNo&&S.tNo[E.code])||{}).filter(id=>P[id]&&isMets(id));return N.length?`<p class="hint" style="margin:6px 0 0">You told the ${esc(T.name)} no on: ${N.map(id=>`<b>${esc(P[id].n)}</b> <a href="#" data-nothimx="${E.code}|${id}">put back</a>`).join(' · ')}. They will not ask for ${N.length>1?'them':'him'} again.</p>`:''})()}
+    ${(()=>{const N=Object.keys((S.tNo&&S.tNo[E.code])||{}).filter(id=>P[id]&&isMets(id));return N.length?`<p class="hint" style="margin:6px 0 0">You told the ${esc(T.name)} no on: ${N.map(id=>`<b>${esc(P[id].n)}</b> <a href="#" data-nothimx="${E.code}|${id}">put back</a>`).join(' · ')}. They will not ask for ${N.length>1?'them':'him'} again.${_noR&&_noR.code===E.code&&_noR.n>=2?' They have stopped naming players for this deal: take one of theirs out, or change what you are asking for.':''}</p>`:''})()}
     ${E.sel?gmTalkHTML(E,E.code,E.sel[0],E.sel[1],E.sel[2]):''}
     <details><summary>How the ${esc(T.name)} see each player</summary>
       <div class="subh">They get</div>${E.rec.map(line).join('')}${xl(E,'rec')}${E.rec.length||xl(E,'rec')?'':'<span class="hint">nothing</span>'}
@@ -4677,7 +4698,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261215002408';
+const BUILD='20261218201139';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
