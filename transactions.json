@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -8777,14 +8777,14 @@
   },
   {
    "status": "official",
+   "sid": 952748,
    "date": "2026-12-12",
    "type": "sign_minor",
    "name": "Dylan Moore",
    "team": "DET",
    "pos": "2B/SS/3B",
-   "summary": "Detroit Tigers agreed to a minor league deal with utilityman Dylan Moore (34), presumably assigned to Triple-A Toledo; he went 0-for-15 with Philadelphia in 2026 (Will Sammon, The Athletic, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
-   "sid": 952748
+   "summary": "Detroit Tigers agreed to a minor league deal with utilityman Dylan Moore (34), presumably assigned to Triple-A Toledo; he went 0-for-15 with Philadelphia in 2026 (Will Sammon, The Athletic, via MLBTR); he would earn $1.5M if he makes the big league club (Evan Petzold, Detroit Free Press, via MLBTR, 12/17).",
+   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
   },
   {
    "status": "official",
@@ -9144,6 +9144,17 @@
    "team": "TEX",
    "pos": "IF",
    "src": "https://www.mlbtraderumors.com/2026/12/rangers-michael-stefanic-agree-to-minor-league-deal.html"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "release",
+   "summary": "ACL Rockies released RHP Alison Zacarias.",
+   "name": "Alison Zacarias",
+   "team": "COL",
+   "pos": "RHP",
+   "src": "MLB Stats API",
+   "sid": 952933,
+   "status": "official"
   }
  ],
  "live": "2026-12-17T22:47:29Z",
