@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "State of AL Central: Best move, biggest need, who's on the rise and more",
+   "blurb": "We look at a division with all five of its teams trying to win -- which hasn't always been the case.",
+   "link": "https://www.espn.com/mlb/story/_/id/50809736/al-central-guardians-tigers-royals-twins-white-sox",
+   "time": "2026-12-18T11:43:01Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Japanese teen pitcher Shoki Oda heads to NPB's Yomiuri Giants with MLB in sights",
    "blurb": "Shoki Oda is taking his near-100 mph fastball next season to Tokyo's Yomiuri Giants of Nippon Professional Baseball.",
    "link": "https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants",
@@ -3072,18 +3081,7 @@
    "teams": [
     "NYM"
    ]
-  },
-  {
-   "title": "Minnesota Twins signed free agent RHP Ricky Vanasco to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T19:20:42Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "MIN"
-   ]
   }
  ],
- "updated": "2026-12-18T06:41:03Z"
+ "updated": "2026-12-18T12:02:21Z"
 }
