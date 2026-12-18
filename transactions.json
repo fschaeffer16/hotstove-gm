@@ -9088,9 +9088,10 @@
    "name": "Rodolfo Castro",
    "team": "TOR",
    "pos": "SS/3B/2B",
-   "status": "reported",
+   "status": "official",
    "summary": "Toronto Blue Jays agreed to a minor league deal with IF Rodolfo Castro (27), with an invitation to big league spring training (Ari Alexander, 7News, via MLBTR). Castro hit .219/.292/.380 with 22 HR in 627 PA over three MLB seasons (129 wRC+ vs. LHP); he was with Toronto on a minor league deal in Nov. 2025, was released for NPB's Nippon-Ham (.215/.279/.365, 8 HR in 222 PA in 2026), and fits as a right-handed bench bat.",
-   "src": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-rodolfo-castro-infielder.html"
+   "src": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-rodolfo-castro-infielder.html",
+   "sid": 953003
   },
   {
    "date": "2026-12-16",
@@ -9210,9 +9211,42 @@
    "src": "MLB Stats API",
    "sid": 952991,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Logan Driscoll",
+   "team": "MIA",
+   "pos": "C",
+   "date": "2026-12-14",
+   "summary": "Miami Marlins signed free agent C Logan Driscoll to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952997,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Cristian Pache",
+   "team": "NYM",
+   "pos": "OF",
+   "date": "2026-12-15",
+   "summary": "New York Mets signed free agent OF Cristian Pache to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952999,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Bryse Wilson",
+   "team": "CIN",
+   "pos": "RHP",
+   "date": "2026-12-16",
+   "summary": "Cincinnati Reds signed free agent RHP Bryse Wilson to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952993,
+   "status": "official"
   }
  ],
- "live": "2026-12-18T22:34:48Z",
+ "live": "2026-12-18T22:44:54Z",
  "seen_sids": [
   950119,
   950220,
@@ -9845,6 +9879,10 @@
   952984,
   952986,
   952989,
-  952991
+  952991,
+  952993,
+  952997,
+  952999,
+  953003
  ]
 }

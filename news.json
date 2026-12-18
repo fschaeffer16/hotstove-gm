@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "title": "Miami Marlins signed free agent C Logan Driscoll to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T22:44:54Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "MIA"
+   ]
+  },
+  {
+   "title": "New York Mets signed free agent OF Cristian Pache to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T22:44:54Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "NYM"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent RHP Bryse Wilson to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T22:44:54Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
    "title": "Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract.",
    "blurb": "",
    "link": "",
@@ -3039,40 +3072,7 @@
    "teams": [
     "HOU"
    ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent RHP Javy Guerra to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T20:01:00Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent 2B Chad Stevens to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T20:01:00Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent RHP Rowan Wick to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T20:01:00Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
   }
  ],
- "updated": "2026-12-18T22:34:48Z"
+ "updated": "2026-12-18T22:44:54Z"
 }
