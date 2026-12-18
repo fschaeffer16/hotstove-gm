@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Phillies Sign Johnathan Rodriguez To Minor League Deal",
+   "blurb": "The Phillies signed outfielder Johnathan Rodriguez to a minor league contract, according to the club&#8217;s official transactions page. While not specified on the wire, it can be assumed that Rodriguez&#8217;s deal includes an invitation to Philadelphia&#8217;s Major League spring camp. Rodriguez h",
+   "link": "https://www.mlbtraderumors.com/2026/12/phillies-sign-johnathan-rodriguez-to-minor-league-deal.html",
+   "time": "2026-12-18T01:27:45Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
    "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
    "blurb": "The KT Wiz of the Korea Baseball Organization re-signed outfielder Sam Hilliard and right-hander Davis Daniel to new contracts earlier in December. Hilliard&#8217;s deal will pay him a $1.15MM salary in 2027 plus a $300K signing bonus for a total guarantee of $1.45MM, plus another $50K is available ",
    "link": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html",
@@ -3074,18 +3085,7 @@
    "teams": [
     "KCR"
    ]
-  },
-  {
-   "title": "Houston Astros signed free agent RHP Austin Roberts to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T19:00:31Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "HOU"
-   ]
   }
  ],
- "updated": "2026-12-18T01:18:30Z"
+ "updated": "2026-12-18T01:28:34Z"
 }
