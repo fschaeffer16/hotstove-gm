@@ -1,0 +1,129 @@
+{
+ "about": "Trade-intel edits made in the repo that the artifact's copy does not have yet. sync_artifact_data.py takes the artifact's intel.json, then re-applies these (each only if its marker text is missing), so a note written here is not lost. Safe to leave: once the artifact has the text, the entry does nothing.",
+ "teams": [
+  {
+   "code": "SDP",
+   "marker": "Five agreements late 11/29",
+   "append": " Five agreements late 11/29: OF Seiya Suzuki (5 yrs/$110M), RHP Michael King back (4 yrs/$108M, opt-out after 2028, limited no-trade), RHP Bryan Abreu (3 yrs/$37.5M), RHP Shane Bieber and 1B Ty France back (terms not reported) (Passan, ESPN; Feinsand and Cassavell, MLB.com, 11/29). The outfield and first base are settled; they could still add a starter and may trade a catcher (Fermin or Campusano) for pitching (Cassavell).",
+   "wants_remove": [
+    "OF"
+   ],
+   "src": "https://www.mlb.com/news/padres-multiple-free-agency-contracts"
+  },
+  {
+   "code": "SFG",
+   "marker": "Kenley Jansen",
+   "append": " Agreed with closer Kenley Jansen, 1 yr/$9M, pending a physical (MLB.com, Maguire, 11/29); he closes ahead of Randy Rodríguez and Camilo Doval.",
+   "src": "https://www.mlb.com/news/kenley-jansen-giants-contract"
+  },
+  {
+   "code": "STL",
+   "marker": "Burleson signed a 4-year",
+   "append": " Burleson signed a 4-year, $55M extension through 2030 with a 2031 club option (Feinsand, MLB.com, 11/29); he and JJ Wetherholt are the only Cardinals signed beyond 2027.",
+   "src": "https://www.mlb.com/news/alec-burleson-st-louis-cardinals-extension"
+  },
+  {
+   "code": "NYM",
+   "marker": "Joel Payamps",
+   "append": " Added RHP Joel Payamps on a minor league deal ($2.5M in the majors) (Heyman, via MLB.com, 11/29).",
+   "src": "https://www.mlb.com/news/joel-payamps-mets-minor-league-contract"
+  },
+  {
+   "code": "LAD",
+   "marker": "Clay Holmes",
+   "append": " Agreed with RHP Clay Holmes, 2 yrs/$34M (Feinsand, MLB.com, 11/30).",
+   "src": "https://www.mlb.com/news/clay-holmes-dodgers-contract"
+  },
+  {
+   "code": "TOR",
+   "marker": "still in play for Randy Arozarena as of 11/29",
+   "append": " Still in play for Randy Arozarena as of 11/29, and could instead take an outfielder on a short deal, with Trent Grisham one name (Nicholson-Smith, Sportsnet, via MLB.com, 11/30).",
+   "src": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
+  },
+  {
+   "code": "NYY",
+   "marker": "With Arraez at second",
+   "append": " With Arraez at second, Anthony Volpe and Luis García Jr. have no set role; one of Will Warren, Clarke Schmidt and Ryan Weathers has a rotation spot, so a starter could be dealt; still want a right-handed-hitting catcher and are open to a third-base upgrade (MLB.com, 11/30).",
+   "src": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
+  },
+  {
+   "code": "SDP",
+   "marker": "Michael Soroka is a target",
+   "append": " Michael Soroka is a target for the rotation, and Jake Cronenworth is a trade candidate, with Tatis possibly moving back to shortstop and Bogaerts to second (The Athletic, via MLB.com, 11/30).",
+   "src": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
+  },
+  {
+   "code": "PHI",
+   "marker": "Daulton Varsho, 1 yr/$12M",
+   "append": " Signed OF Daulton Varsho, 1 yr/$12M (11/30); still engaged on Arozarena and Brandon Lowe (Morosi) but has been unwilling to meet free-agent prices: Sato was the top target, and Toronto outbid them for Chisholm (The Athletic, via MLB.com, 11/30).",
+   "src": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
+  },
+  {
+   "code": "TBR",
+   "marker": "Rasmussen signed a 3-year",
+   "append": " Rasmussen signed a 3-year, $60M extension through 2029 with full no-trade protection (Passan, ESPN, 11/30); agreed with LHP Matthew Boyd, 1 yr/$13M.",
+   "src": "https://www.espn.co.uk/mlb/story/_/id/50646804/rays-give-drew-rasmussen-3-year-60m-extension-sources-say"
+  },
+  {
+   "code": "MIA",
+   "marker": "Javier Sanoja agreed to a 7-year",
+   "append": " Javier Sanoja agreed to a 7-year, $65M extension (MLB.com, 11/30), the club's largest deal since Stanton.",
+   "src": "https://www.mlb.com/news/javier-sanoja-marlins-extension"
+  },
+  {
+   "code": "MIN",
+   "marker": "Bradley agreed to a five-year extension that buys out",
+   "append": " Taj Bradley agreed to a five-year extension that buys out his first two free-agent years, pending a physical; MLB.com has it running through 2030, MLBTR through 2031, and the money has not been reported (11/30). Also added LHP Steven Okert.",
+   "src": "https://www.mlb.com/news/taj-bradley-extension-with-twins"
+  },
+  {
+   "code": "NYY",
+   "marker": "Paul Blackburn back",
+   "append": " Brought RHP Paul Blackburn back, 2 yrs/$12M (Feinsand, MLB.com, 11/30).",
+   "src": "https://www.mlb.com/news/paul-blackburn-yankees-free-agent-contract"
+  }
+ ],
+ "players": [
+  {
+   "name": "Drew Rasmussen",
+   "marker": "$17M, $16M and $24M",
+   "set": {
+    "team": "TBR",
+    "status": "untouchable",
+    "ntc": true,
+    "note": "Signed a 3-year, $60M extension through 2029 with a full no-trade clause ($3M bonus, then $17M, $16M and $24M); the club announced it (MLB.com, 11/30). He would have to approve any trade.",
+    "src": "https://www.mlb.com/news/drew-rasmussen-rays-extension"
+   },
+   "drop": [
+    "price",
+    "denied"
+   ],
+   "add": true
+  },
+  {
+   "name": "Jake Cronenworth",
+   "marker": "trade candidate",
+   "set": {
+    "team": "SDP",
+    "status": "listening",
+    "note": "Named as a trade candidate after the Suzuki signing; Tatis could move to shortstop and Bogaerts to second (The Athletic, via MLB.com, 11/30).",
+    "src": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
+   },
+   "add": true
+  },
+  {
+   "name": "Taj Bradley",
+   "marker": "buys out his first two free-agent years",
+   "set": {
+    "team": "MIN",
+    "status": "listening",
+    "price": "high",
+    "noask": true,
+    "until": "2027-11-30",
+    "note": "Agreed to a five-year extension that buys out his first two free-agent years, pending a physical; through 2030 per MLB.com, 2031 per MLBTR; money not reported (11/30). A club does not trade a player right after extending him.",
+    "src": "https://www.mlb.com/news/taj-bradley-extension-with-twins"
+   },
+   "add": true
+  }
+ ]
+}
