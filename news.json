@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "title": "Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T22:34:48Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
+   "title": "Chicago Cubs signed free agent RHP Kasen McCawley to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T22:34:48Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
+   "title": "Chicago Cubs signed free agent SS Francisco Acuna to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T22:34:48Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CHC"
+   ]
+  },
+  {
+   "title": "Cincinnati Reds signed free agent 2B Alejo Lopez to a minor league contract.",
+   "blurb": "",
+   "link": "",
+   "time": "2026-12-18T22:34:48Z",
+   "source": "MLB transactions",
+   "kind": "official",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
    "title": "MLB Mailbag: Detmers, Orioles, Braves, Jax, McClanahan",
    "blurb": "This week&#8217;s MLBTR Mailbag gets into possible Orioles trade scenarios for Reid Detmers, the Braves&#8217; catching corps (and potential Sean Murphy trades), and the possibility of the Rays trading impending free agents like Griffin Jax and Shane McClanahan. (Note: questions have been lightly ed",
    "link": "https://www.mlbtraderumors.com/2026/12/mlb-mailbag-detmers-orioles-braves-jax-mcclanahan.html",
@@ -3028,51 +3072,7 @@
    "teams": [
     "SFG"
    ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent RHP Nick Mears to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T20:01:00Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent LHP Anthony Gose to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T20:01:00Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent SS Leo Jiménez to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T20:01:00Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
-  },
-  {
-   "title": "San Francisco Giants signed free agent C Jason Delay to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T19:50:56Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "SFG"
-   ]
   }
  ],
- "updated": "2026-12-18T21:54:39Z"
+ "updated": "2026-12-18T22:34:48Z"
 }

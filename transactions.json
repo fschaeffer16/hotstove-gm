@@ -9166,9 +9166,53 @@
    "src": "MLB Stats API",
    "sid": 952982,
    "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Cody Bolton",
+   "team": "CHC",
+   "pos": "RHP",
+   "date": "2026-12-14",
+   "summary": "Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952986,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Kasen McCawley",
+   "team": "CHC",
+   "pos": "RHP",
+   "date": "2026-12-14",
+   "summary": "Chicago Cubs signed free agent RHP Kasen McCawley to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952989,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Francisco Acuna",
+   "team": "CHC",
+   "pos": "SS",
+   "date": "2026-12-16",
+   "summary": "Chicago Cubs signed free agent SS Francisco Acuna to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952984,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Alejo Lopez",
+   "team": "CIN",
+   "pos": "2B",
+   "date": "2026-12-16",
+   "summary": "Cincinnati Reds signed free agent 2B Alejo Lopez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952991,
+   "status": "official"
   }
  ],
- "live": "2026-12-18T20:04:04Z",
+ "live": "2026-12-18T22:34:48Z",
  "seen_sids": [
   950119,
   950220,
@@ -9797,6 +9841,10 @@
   952945,
   952947,
   952951,
-  952982
+  952982,
+  952984,
+  952986,
+  952989,
+  952991
  ]
 }
