@@ -3294,7 +3294,7 @@ const tjDate=s=>{const a=String(s).split('-');return new Date(+a[0],a[1]?+a[1]-1
 const tjTxt=s=>{const a=String(s).split('-');return a.length===1?a[0]:a.length===2?TJ_MON[+a[1]-1]+' '+a[0]:TJ_MON[+a[1]-1]+' '+(+a[2])+', '+a[0]};
 function tjOf(id){const p=P[id];if(!p||!MX||!MX.tj)return null;const mid=p.mx||((metaOf(id)||{}).id);return (mid&&MX.tj[mid])||null}
 /* the surgery he is still coming back from, if any: {x, back (expected date), ret (days after Opening Day 2027), mo} */
-function tjOpen(id){const L=tjOf(id);if(!L)return null;const x=L.find(e=>e[1]!=='x');if(!x||x[2])return null;const p=P[id],mo=x[1]==='b'?(p.p?11:6):(p.p?15:7),back=tjDate(x[0]);back.setMonth(back.getMonth()+mo);
+function tjOpen(id){const L=tjOf(id);if(!L)return null;const x=L.find(e=>e[1]!=='x');if(!x||x[2]||+String(x[0]).slice(0,4)<=2025)return null;const p=P[id],mo=x[1]==='b'?(p.p?11:6):(p.p?15:7),back=tjDate(x[0]);back.setMonth(back.getMonth()+mo);
   const ret=Math.round((back-new Date(2027,2,25))/864e5);return ret>0?{x,back,ret,mo}:null}
 const tjCount=id=>(tjOf(id)||[]).filter(e=>e[1]==='t').length;
 /* Opening Day status: a player still rehabbing who is not on the Roster Resource report (mostly minor leaguers) is out until his expected return */
@@ -4171,8 +4171,13 @@ function seLoad(){SE=null;SX={box:{}};try{const s=JSON.parse(localStorage.getIte
    season.json (110-120 innings for anyone with elbow surgery on his record, bone-spur and loose-body clean-ups included) are no longer read as
    limits. All that is left: a starter who is coming back DURING 2027 from elbow surgery (he is on the Opening Day report, misses time, and was operated on in September 2025 or later) is held
    to about 85 pitches a start; a man who was back and pitching in 2026 has nothing on him. seUncap puts back anyone an older build shut down. */
-function seCaps(){const o={};if(!SN||!SN.inj)return o;for(const id in SN.inj){const od=SN.od&&SN.od[id];const m=od&&/(\d+)\/(\d+)\/(\d\d)\)/.exec(od.what||''),recent=m&&(+m[3]*100+ +m[1])>=2509;/* operated on since Sept. 2025: this is his first year back */if(SN.inj[id].cap&&od&&od.ret>0&&recent&&/tommy john|internal brace|ucl/i.test(od.what||''))o[id]=1}return o}
-function seUncap(){if(!SE)return 0;let n=0;SE.cap=seCaps();for(const id of Object.keys(SE.il||{})){const x=SE.il[id];if(x&&/^shut down \(innings limit/.test(x.what||'')){delete SE.il[id];n++;if(P[id])try{seNews(x.t||owner(id),'ret',`${P[id].n} is cleared to pitch again: no innings limit`)}catch(e){}}}return n}
+/* Owner, 12/19: "If I am simulating the 2027 season stop IL'ing guys who had TJS in 2025". An elbow rebuilt in 2025 or earlier (Tommy John, internal
+   brace, UCL repair) is ready for Opening Day 2027, whatever the injury report's "questionable" line says. The entry stays (ret 0, back 1) so the
+   card and the first-year-back pitch count still know about it. tjReady runs when season.json loads; seUncap puts back anyone a save already held out. */
+const tjOld=w=>{if(!/tommy john|internal brace|ucl/i.test(w||''))return false;const m=/(\d+)\/(\d+)\/(\d\d)\)/.exec(w);return !!m&&+m[3]<=25};
+function tjReady(){if(!SN)return 0;let n=0;for(const O of [SN.od,SN.od0])if(O)for(const id in O){const x=O[id];if(x&&x.ret>0&&tjOld(x.what)){x.ret=0;x.back=1;n++}}if(n)_vw={};return n}
+function seCaps(){const o={};if(!SN||!SN.inj)return o;for(const id in SN.inj){const od=SN.od&&SN.od[id];const m=od&&/(\d+)\/(\d+)\/(\d\d)\)/.exec(od.what||''),recent=m&&(+m[3]*100+ +m[1])>=2509;/* operated on since Sept. 2025: this is his first year back */if(SN.inj[id].cap&&od&&(od.ret>0||od.back)&&recent&&/tommy john|internal brace|ucl/i.test(od.what||''))o[id]=1}return o}
+function seUncap(){if(!SE)return 0;let n=0;SE.cap=seCaps();for(const id of Object.keys(SE.il||{})){const x=SE.il[id];if(x&&x.od&&(tjOld(x.what)||/TJ\s+\d+\/\d+\/(\d\d)/.test(x.what||'')&&+RegExp.$1<=25)){delete SE.il[id];n++;if(P[id])try{seNews(x.t||owner(id),'ret',`${P[id].n} is ready to pitch: his elbow surgery was in 2025`)}catch(e){}continue}if(x&&/^shut down \(innings limit/.test(x.what||'')){delete SE.il[id];n++;if(P[id])try{seNews(x.t||owner(id),'ret',`${P[id].n} is cleared to pitch again: no innings limit`)}catch(e){}}}return n}
 function seScrub(all){if(!SE||!P)return 0;const miss=id=>!P[id]&&(all||!/^mx/.test(id));let n=0;
   for(const k of ['il','mn','mlv','mlock'])for(const id of Object.keys(SE[k]||{}))if(miss(id)){delete SE[k][id];n++}
   for(const k of ['bs','ps','pbs','pps'])for(const id of Object.keys(SE[k]||{}))if(miss(id)){P[id]={n:'Former player',pos:k==='ps'||k==='pps'?'RP':'?',team:'DUP',p:k==='ps'||k==='pps',age:0,gone:1};n++}
@@ -4276,7 +4281,7 @@ function seOpenIL(){const tj=s=>{const m=/TJ\s+(\d+)\/(\d+)\/(\d+)/.exec(s);if(!
   for(const id in OD){const x=OD[id];if(P[id]&&x.ret>SE.d0)SE.il[id]={ret:x.ret,what:x.what,t:P[id].team,d0:SE.d0,od:1}}
   if(!(S.yr>0))for(const id in P){const p=P[id];if(p.team==='DUP'||p.team==='FA'||OD[id])continue;const nt=(D.notes||{})[id]||'';if(!(p.lvl==='IL'||p.lvl==='Inj'||nt))continue;
     const pj=p.proj;let ret;const sh=pj?(pj.t==='p'?(isSPp(id)?pj.ip/165:pj.ip/58):pj.pa/450):.5,byPT=sh>=.8?0:sh<.03?999:Math.min(165,Math.round((1-sh)*SE_DAYS*.85));
-    if(/questionable/i.test(nt))ret=/TJ/.test(nt)?26:12;else if(nt&&tj(nt)!=null)ret=Math.max(tj(nt),p.lvl==='IL'?byPT:0);else ret=byPT;
+    if(/TJ\s+\d+\/\d+\/(\d\d)/.test(nt)&&+RegExp.$1<=25)ret=0;else if(/questionable/i.test(nt))ret=/TJ/.test(nt)?26:12;else if(nt&&tj(nt)!=null)ret=Math.max(tj(nt),p.lvl==='IL'?byPT:0);else ret=byPT;
     if(ret>SE.d0)SE.il[id]={ret,what:nt?nt.replace(/,? ?questionable for OD/i,'').trim()||'recovering':'recovering (on the IL since 2026)',t:p.team,d0:SE.d0,od:1}}
   SE.cap=seCaps()}
 /* ===== Next season (owner, 12/6: "Season mode should give the option to reset or to go to the next season and you carry over all the moves
@@ -4698,7 +4703,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261218201139';
+const BUILD='20261219035623';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
@@ -5095,6 +5100,7 @@ fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status
   try{const r=await fetch('defense.json',{cache:'no-cache'});if(r.ok){DEF=await r.json();_vw={}}}catch(e){DEF=null}
   try{const r=await fetch('draft.json',{cache:'no-cache'});if(r.ok)drInit(await r.json())}catch(e){DR=null}
   try{const r=await fetch('season.json',{cache:'no-cache'});if(r.ok)SN=await r.json()}catch(e){SN=null}
+  try{tjReady()}catch(e){}
   try{if(seUncap())seSave()}catch(e){}
   const imported=await importFromHash();
   let last='NYM';try{last=localStorage.getItem('gm-last-team')||'NYM'}catch(e){}
