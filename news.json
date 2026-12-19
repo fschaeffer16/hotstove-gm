@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "title": "Reds Sign Three Players To Minor League Deals",
+   "blurb": "The Reds have added right-handed Bryse Wilson, outfielder Will Brennan, and infielder Alejo Lopez on minor league deals, per the club&#8217;s transaction tracker on MLB.com. Lopez has previous experience in Cincinnati&#8217;s system. It&#8217;s the first time in the organization for Wilson and Brenn",
+   "link": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html",
+   "time": "2026-12-19T03:13:07Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
+   "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
+   "blurb": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023.",
+   "link": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+   "time": "2026-12-19T03:13:00Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "MLBPA's Meyer rips owners' 'offensive' view Latino players may break union ranks",
    "blurb": "MLBPA chief Bruce Meyer told ESPN on Friday he finds it \"offensive\" that owners believe Latino players could break union ranks amid the sport's labor dispute.",
    "link": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
@@ -3050,27 +3070,7 @@
    "teams": [
     "MIN"
    ]
-  },
-  {
-   "title": "Veterans of '94 MLB strike impart wisdom to current players",
-   "blurb": "Bobby Bonilla, Cecil Fielder and Tom Glavine talked to a group of 40 current MLB players, recounting their experiences from the strike-shortened 1994 season.",
-   "link": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players",
-   "time": "2026-12-02T20:50:47Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
-  },
-  {
-   "title": "Washington Nationals signed free agent LHP Ken Waldichuk to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-02T20:21:09Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "WSN"
-   ]
   }
  ],
- "updated": "2026-12-19T01:55:58Z"
+ "updated": "2026-12-19T03:16:11Z"
 }
