@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -9244,6 +9244,16 @@
    "src": "MLB Stats API",
    "sid": 952982,
    "status": "official"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Atlanta Braves signed RHP Nick Sandlin (30) to a minor league contract with an invitation to big league spring training (Jesús Cano, The Athletic; listed on FanGraphs Roster Resource offseason tracker). Terms not reported.",
+   "name": "Nick Sandlin",
+   "team": "ATL",
+   "pos": "RHP",
+   "src": "https://bytewire.news/braves-sign-reliever-nick-sandlin-to-minor-league-deal-with-spring-training-invite/"
   }
  ],
  "live": "2026-12-18T22:44:54Z",
