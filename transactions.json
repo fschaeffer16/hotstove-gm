@@ -9030,6 +9030,39 @@
   },
   {
    "type": "sign_minor",
+   "name": "Cody Bolton",
+   "team": "CHC",
+   "pos": "RHP",
+   "date": "2026-12-14",
+   "summary": "Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952986,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Kasen McCawley",
+   "team": "CHC",
+   "pos": "RHP",
+   "date": "2026-12-14",
+   "summary": "Chicago Cubs signed free agent RHP Kasen McCawley to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952989,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Logan Driscoll",
+   "team": "MIA",
+   "pos": "C",
+   "date": "2026-12-14",
+   "summary": "Miami Marlins signed free agent C Logan Driscoll to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952997,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
    "name": "J.J. D'Orazio",
    "team": "ATL",
    "pos": "C",
@@ -9073,6 +9106,17 @@
   },
   {
    "type": "sign_minor",
+   "name": "Cristian Pache",
+   "team": "NYM",
+   "pos": "OF",
+   "date": "2026-12-15",
+   "summary": "New York Mets signed free agent OF Cristian Pache to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952999,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
    "name": "Will Brennan",
    "team": "CIN",
    "pos": "LF",
@@ -9083,15 +9127,15 @@
    "status": "official"
   },
   {
+   "status": "reported",
+   "sid": 953003,
    "date": "2026-12-16",
    "type": "sign_minor",
    "name": "Rodolfo Castro",
    "team": "TOR",
    "pos": "SS/3B/2B",
-   "status": "official",
    "summary": "Toronto Blue Jays agreed to a minor league deal with IF Rodolfo Castro (27), with an invitation to big league spring training (Ari Alexander, 7News, via MLBTR). Castro hit .219/.292/.380 with 22 HR in 627 PA over three MLB seasons (129 wRC+ vs. LHP); he was with Toronto on a minor league deal in Nov. 2025, was released for NPB's Nippon-Ham (.215/.279/.365, 8 HR in 222 PA in 2026), and fits as a right-handed bench bat.",
-   "src": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-rodolfo-castro-infielder.html",
-   "sid": 953003
+   "src": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-rodolfo-castro-infielder.html"
   },
   {
    "date": "2026-12-16",
@@ -9102,6 +9146,39 @@
    "status": "reported",
    "summary": "Detroit Tigers agreed to a minor league deal with LHP John Rooney (29) (Evan Woodbery, MLive, via MLBTR). Rooney spent 2026 at Triple-A Durham in the Rays system (4.38 ERA, 23.2% K, 18.8% BB, 50%+ grounders in 22 games); his only MLB outing came with Houston in Aug. 2025.",
    "src": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-john-rooney-to-minor-league-deal.html"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Francisco Acuna",
+   "team": "CHC",
+   "pos": "SS",
+   "date": "2026-12-16",
+   "summary": "Chicago Cubs signed free agent SS Francisco Acuna to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952984,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Alejo Lopez",
+   "team": "CIN",
+   "pos": "2B",
+   "date": "2026-12-16",
+   "summary": "Cincinnati Reds signed free agent 2B Alejo Lopez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952991,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Bryse Wilson",
+   "team": "CIN",
+   "pos": "RHP",
+   "date": "2026-12-16",
+   "summary": "Cincinnati Reds signed free agent RHP Bryse Wilson to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 952993,
+   "status": "official"
   },
   {
    "type": "sign_minor",
@@ -9166,83 +9243,6 @@
    "summary": "Baltimore Orioles signed free agent 1B Ernesto Martinez Jr. to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 952982,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Cody Bolton",
-   "team": "CHC",
-   "pos": "RHP",
-   "date": "2026-12-14",
-   "summary": "Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952986,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Kasen McCawley",
-   "team": "CHC",
-   "pos": "RHP",
-   "date": "2026-12-14",
-   "summary": "Chicago Cubs signed free agent RHP Kasen McCawley to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952989,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Francisco Acuna",
-   "team": "CHC",
-   "pos": "SS",
-   "date": "2026-12-16",
-   "summary": "Chicago Cubs signed free agent SS Francisco Acuna to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952984,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Alejo Lopez",
-   "team": "CIN",
-   "pos": "2B",
-   "date": "2026-12-16",
-   "summary": "Cincinnati Reds signed free agent 2B Alejo Lopez to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952991,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Logan Driscoll",
-   "team": "MIA",
-   "pos": "C",
-   "date": "2026-12-14",
-   "summary": "Miami Marlins signed free agent C Logan Driscoll to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952997,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Cristian Pache",
-   "team": "NYM",
-   "pos": "OF",
-   "date": "2026-12-15",
-   "summary": "New York Mets signed free agent OF Cristian Pache to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952999,
-   "status": "official"
-  },
-  {
-   "type": "sign_minor",
-   "name": "Bryse Wilson",
-   "team": "CIN",
-   "pos": "RHP",
-   "date": "2026-12-16",
-   "summary": "Cincinnati Reds signed free agent RHP Bryse Wilson to a minor league contract.",
-   "src": "MLB Stats API",
-   "sid": 952993,
    "status": "official"
   }
  ],
