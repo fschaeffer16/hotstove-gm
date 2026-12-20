@@ -8501,6 +8501,28 @@
   },
   {
    "type": "sign_minor",
+   "name": "Yosber Sanchez",
+   "team": "DET",
+   "pos": "RHP",
+   "date": "2026-12-09",
+   "summary": "Detroit Tigers signed free agent RHP Yosber Sanchez to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952752,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Taylor Rashi",
+   "team": "NYY",
+   "pos": "RHP",
+   "date": "2026-12-09",
+   "summary": "New York Yankees signed free agent RHP Taylor Rashi to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 953001,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
    "name": "Jose Galarraga",
    "team": "ATL",
    "pos": "RHP",
@@ -8511,6 +8533,7 @@
    "status": "official"
   },
   {
+   "status": "official",
    "date": "2026-12-10",
    "type": "sign_minor",
    "name": "Cade Marlowe",
@@ -8518,9 +8541,10 @@
    "pos": "OF",
    "summary": "Colorado Rockies agreed to a minor league deal with OF Cade Marlowe, with an invitation to major league spring training (Ari Alexander, 7News Boston, via MLB Trade Rumors).",
    "src": "MLB Trade Rumors (Ari Alexander, 7News Boston)",
-   "status": "reported"
+   "sid": 952743
   },
   {
+   "status": "official",
    "date": "2026-12-10",
    "type": "sign_minor",
    "name": "R.J. Dabovich",
@@ -8528,7 +8552,7 @@
    "pos": "RHP",
    "summary": "Los Angeles Dodgers agreed to a minor league contract with RHP R.J. Dabovich for 2027 (FanGraphs Roster Resource offseason tracker).",
    "src": "FanGraphs Roster Resource offseason tracker",
-   "status": "reported"
+   "sid": 952763
   },
   {
    "sid": 952509,
@@ -8562,6 +8586,127 @@
    "src": "MLB Stats API; https://www.mlbtraderumors.com/2026/12/royals-announce-several-minor-league-deals.html",
    "status": "official",
    "sid": 952759
+  },
+  {
+   "type": "sign_minor",
+   "name": "Joshua Cornielly",
+   "team": "CLE",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "Cleveland Guardians signed free agent RHP Joshua Cornielly to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952739,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Josbel Garcia",
+   "team": "MIA",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "Miami Marlins signed free agent RHP Josbel Garcia to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952767,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Reidis Sena",
+   "team": "MIA",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "Miami Marlins signed free agent RHP Reidis Sena to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952771,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Alex Binelas",
+   "team": "MIN",
+   "pos": "1B",
+   "date": "2026-12-10",
+   "summary": "Minnesota Twins signed free agent 1B Alex Binelas to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952779,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Luis Durango",
+   "team": "NYY",
+   "pos": "OF",
+   "date": "2026-12-10",
+   "summary": "New York Yankees signed free agent OF Luis Durango to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952785,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ramón Rodríguez",
+   "team": "NYY",
+   "pos": "C",
+   "date": "2026-12-10",
+   "summary": "New York Yankees signed free agent C Ramón Rodríguez to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952795,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Ronald Rosario",
+   "team": "NYY",
+   "pos": "C",
+   "date": "2026-12-10",
+   "summary": "New York Yankees signed free agent C Ronald Rosario to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952797,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Erick Brito",
+   "team": "PHI",
+   "pos": "SS",
+   "date": "2026-12-10",
+   "summary": "Philadelphia Phillies signed free agent SS Erick Brito to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952800,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Darlin Saladin",
+   "team": "PHI",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "Philadelphia Phillies signed free agent RHP Darlin Saladin to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952804,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Lael Lockhart",
+   "team": "TEX",
+   "pos": "LHP",
+   "date": "2026-12-10",
+   "summary": "Texas Rangers signed free agent LHP Lael Lockhart to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952811,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Trey Supak",
+   "team": "TEX",
+   "pos": "RHP",
+   "date": "2026-12-10",
+   "summary": "Texas Rangers signed free agent RHP Trey Supak to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 952813,
+   "status": "official"
   },
   {
    "date": "2026-12-11",
@@ -8636,7 +8781,7 @@
    "status": "reported"
   },
   {
-   "status": "reported",
+   "status": "official",
    "sid": 952694,
    "date": "2026-12-11",
    "type": "sign_minor",
@@ -8766,14 +8911,15 @@
    "status": "official"
   },
   {
-   "status": "reported",
+   "status": "official",
    "date": "2026-12-12",
    "type": "sign_minor",
    "name": "Joey Estes",
    "team": "DET",
    "pos": "RHP",
    "summary": "Detroit Tigers agreed to a minor league deal with RHP Joey Estes (25), outrighted off the Athletics' 40-man in October; 5.77 ERA in 156 MLB innings since 2023 (Robert Murray, FanSided, via MLBTR).",
-   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
+   "src": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
+   "sid": 952746
   },
   {
    "status": "official",
@@ -8860,6 +9006,17 @@
    "summary": "New York Yankees signed free agent RHP Eli Morgan to a minor league contract.",
    "src": "MLB Stats API",
    "sid": 952791,
+   "status": "official"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Yorlan Hechavarria",
+   "team": "SDP",
+   "pos": "RHP",
+   "date": "2026-12-12",
+   "summary": "San Diego Padres signed free agent RHP Yorlan Hechavarria to a minor league contract. (MLB logged it late.)",
+   "src": "MLB Stats API",
+   "sid": 953031,
    "status": "official"
   },
   {
@@ -9138,14 +9295,15 @@
    "src": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-rodolfo-castro-infielder.html"
   },
   {
+   "status": "official",
    "date": "2026-12-16",
    "type": "sign_minor",
    "name": "John Rooney",
    "team": "DET",
    "pos": "LHP",
-   "status": "reported",
    "summary": "Detroit Tigers agreed to a minor league deal with LHP John Rooney (29) (Evan Woodbery, MLive, via MLBTR). Rooney spent 2026 at Triple-A Durham in the Rays system (4.38 ERA, 23.2% K, 18.8% BB, 50%+ grounders in 22 games); his only MLB outing came with Houston in Aug. 2025.",
-   "src": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-john-rooney-to-minor-league-deal.html"
+   "src": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-john-rooney-to-minor-league-deal.html",
+   "sid": 952750
   },
   {
    "type": "sign_minor",
@@ -9254,6 +9412,16 @@
    "team": "ATL",
    "pos": "RHP",
    "src": "https://bytewire.news/braves-sign-reliever-nick-sandlin-to-minor-league-deal-with-spring-training-invite/"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Baltimore Orioles signed LHP Zach Penrod (29) to a minor league contract; he earns $900K if he reaches the majors, and Baltimore plans to use him as a starter (Will Sammon, The Athletic, via MLBTR). He had a 4.27 ERA and 16% walk rate in 46 1/3 Triple-A innings for Washington's Rochester affiliate in 2026; his only MLB time is 4 relief innings for Boston in 2024.",
+   "name": "Zach Penrod",
+   "team": "BAL",
+   "pos": "LHP",
+   "src": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html"
   }
  ],
  "live": "2026-12-18T22:44:54Z",
