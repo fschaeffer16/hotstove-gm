@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Poll: Does MLB Have A Competitive Balance Problem?",
+   "blurb": "Cast your vote below!",
+   "link": "https://www.mlbtraderumors.com/2026/12/poll-does-mlb-have-competitive-balance-problem.html",
+   "time": "2026-12-21T17:53:33Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "KBO’s NC Dinos Sign Edouard Julien, Jason Alexander",
    "blurb": "The NC Dinos of the Korea Baseball Organization have signed infielder Edouard Julien and right-hander Jason Alexander, the team announced (link via Jee-ho Yoo of South Korea&#8217;s Yonhap News Agency). Julien, a client of ISE Baseball, is guaranteed $1MM on his one-year deal. Alexander, represented",
    "link": "https://www.mlbtraderumors.com/2026/12/edouard-julien-jason-alexander-sign-korea-kbo-nc-dinos.html",
@@ -3069,18 +3078,7 @@
    "teams": [
     "BAL"
    ]
-  },
-  {
-   "title": "Boston Red Sox signed free agent RHP Nash Walters to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-04T17:20:46Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "BOS"
-   ]
   }
  ],
- "updated": "2026-12-21T17:44:42Z"
+ "updated": "2026-12-21T17:54:46Z"
 }
