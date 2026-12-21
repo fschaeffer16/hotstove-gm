@@ -9416,12 +9416,13 @@
   {
    "date": "2026-12-19",
    "type": "sign_minor",
-   "status": "reported",
+   "status": "official",
    "summary": "Baltimore Orioles signed LHP Zach Penrod (29) to a minor league contract; he earns $900K if he reaches the majors, and Baltimore plans to use him as a starter (Will Sammon, The Athletic, via MLBTR). He had a 4.27 ERA and 16% walk rate in 46 1/3 Triple-A innings for Washington's Rochester affiliate in 2026; his only MLB time is 4 relief innings for Boston in 2024.",
    "name": "Zach Penrod",
    "team": "BAL",
    "pos": "LHP",
-   "src": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html"
+   "src": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html",
+   "sid": 953082
   }
  ],
  "live": "2026-12-18T22:44:54Z",
@@ -10080,6 +10081,7 @@
   953001,
   953003,
   953005,
-  953031
+  953031,
+  953082
  ]
 }
