@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "MLBTR Live Chat",
+   "blurb": "Click here to submit questions and follow along with tonight&#8217;s live baseball chat",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-931.html",
+   "time": "2026-12-21T01:05:10Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Braves Re-Sign Elieser Hernandez",
    "blurb": "The Braves re-signed right-hander Elieser Hernandez to a minor league contract earlier this offseason, Baseball America&#8217;s Matt Eddy reports. Atlanta designated Hernandez for assignment just before the start of the playoffs, and Hernandez then chose to become a free agent rather than accept an ",
    "link": "https://www.mlbtraderumors.com/2026/12/braves-re-sign-elieser-hernandez.html",
@@ -3072,16 +3081,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Sources: MLBPA to start stipend payments amid lockout",
-   "blurb": "The MLBPA will pay players $225,000 if they opt in to its stipend program and told them there are funds to last through the end of the '28 season, sources said.",
-   "link": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
-   "time": "2026-12-04T07:13:56Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-21T00:57:35Z"
+ "updated": "2026-12-21T01:07:38Z"
 }
