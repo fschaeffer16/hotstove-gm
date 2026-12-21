@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "California files lawsuit against DraftKings over daily fantasy sports contests",
+   "blurb": "California attorney general Rob Bonta on Monday announced a lawsuit against DraftKings, accusing the company of offering daily fantasy sports contests, options that constitute \"unlawful bookmaking, pool setting, and other gambling related activities.\"",
+   "link": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+   "time": "2026-12-21T23:01:49Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Chris Bassitt On Pace Of MLB/MLBPA Negotiations",
    "blurb": "We&#8217;re about three weeks into the lockout that MLB implemented upon the expiration of the 2022-26 collective bargaining agreement. The league and the MLBPA met last Thursday in what&#8217;s expected to be their final sitdown of the calendar year. Reportedly, that meeting focused primarily on no",
    "link": "https://www.mlbtraderumors.com/2026/12/chris-bassitt-mlbpa-negotiate-daily-spring-training.html",
@@ -3063,18 +3072,7 @@
    "source": "MLB Trade Rumors",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Reds Agree To Minor League Deal With Orlando Arcia",
-   "blurb": "The Reds and veteran infielder Orlando Arcia agreed to a minor league contract yesterday, per their transaction log at MLB.com. Cincinnati also signed catcher/first baseman P.J. Higgins and right-hander CJ Van Eyk to minor league contracts just prior to the lockout. Arcia appeared briefly in the Red",
-   "link": "https://www.mlbtraderumors.com/2026/12/reds-sign-orlando-arcia-pj-higgins-cj-van-eyk.html",
-   "time": "2026-12-04T17:48:42Z",
-   "source": "MLB Trade Rumors",
-   "kind": "report",
-   "teams": [
-    "CIN"
-   ]
   }
  ],
- "updated": "2026-12-21T22:57:02Z"
+ "updated": "2026-12-21T23:07:06Z"
 }
