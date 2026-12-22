@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "MLB aggrieved fan index: The 10 most frustrated fanbases of 2026",
+   "blurb": "Who has reason for jeer this holiday season? We break down which teams' fans have the most right to be mad.",
+   "link": "https://www.espn.com/mlb/story/_/id/50819529/frustrated-fanbases-yankees-phillies-mets-giants",
+   "time": "2026-12-22T12:28:29Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "This Date In Transactions History: Dodgers Trade Matt Kemp To Reds",
    "blurb": "It&#8217;s been eight years since the Dodgers sent Matt Kemp, Yasiel Puig, Alex Wood, Kyle Farmer, and cash to the Reds for Homer Bailey, Josiah Gray, and Jeter Downs. Los Angeles moved two everyday outfielders and a reliable starter to save some cash and bring down its luxury tax bill. Cincinnati g",
    "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-dodgers-trade-matt-kemp-to-reds.html",
@@ -3058,18 +3067,7 @@
    "teams": [
     "BAL"
    ]
-  },
-  {
-   "title": "Padres to pay deferred payments to Seiya Suzuki until 2050",
-   "blurb": "Seiya Suzuki's $110 million, 5-year contract with the Padres includes $21 million in deferred money that won't be fully paid until December 2050, when he's 56.",
-   "link": "https://www.espn.com/mlb/story/_/id/50687535/padres-pay-deferred-payments-seiya-suzuki-2050",
-   "time": "2026-12-04T23:39:17Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": [
-    "SDP"
-   ]
   }
  ],
- "updated": "2026-12-22T12:23:30Z"
+ "updated": "2026-12-22T12:33:34Z"
 }
