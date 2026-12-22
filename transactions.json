@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -9414,15 +9414,65 @@
    "src": "https://bytewire.news/braves-sign-reliever-nick-sandlin-to-minor-league-deal-with-spring-training-invite/"
   },
   {
+   "status": "official",
+   "sid": 953082,
    "date": "2026-12-19",
    "type": "sign_minor",
-   "status": "official",
    "summary": "Baltimore Orioles signed LHP Zach Penrod (29) to a minor league contract; he earns $900K if he reaches the majors, and Baltimore plans to use him as a starter (Will Sammon, The Athletic, via MLBTR). He had a 4.27 ERA and 16% walk rate in 46 1/3 Triple-A innings for Washington's Rochester affiliate in 2026; his only MLB time is 4 relief innings for Boston in 2024.",
    "name": "Zach Penrod",
    "team": "BAL",
    "pos": "LHP",
-   "src": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html",
-   "sid": 953082
+   "src": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Kazuto Taguchi",
+   "team": "TEX",
+   "pos": "LHP",
+   "summary": "Texas Rangers signed LHP Kazuto Taguchi (entering his age-31 season) to a minor league contract, per multiple reports out of Japan (via MLBTR); terms not reported. A full NPB free agent (not posted), he spent six seasons with Yakult after seven with Yomiuri and had a 3.14 ERA in 14 1/3 innings in 2026 after losing his top bullpen role. Groundball lefty with good control.",
+   "src": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Chicago Cubs signed OF/1B Cooper Hummel (32) to a minor league contract with an invitation to big league spring training (Will Sammon, The Athletic, via MLBTR; FanGraphs Roster Resource offseason tracker). He hit .209 with 5 HR in NPB in 2026 and has a .163 career MLB average; terms not reported.",
+   "name": "Cooper Hummel",
+   "team": "CHC",
+   "pos": "OF",
+   "src": "https://www.mlbtraderumors.com/"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Detroit Tigers agreed to a minor league deal with utility player Pablo Reyes (33), with an invitation to big league spring training (Mike Rodriguez, Rompiendo Sports, via MLBTR). Reyes elected minor league free agency from the Angels in November; he has a 76 wRC+ in 606 career MLB PA and has played 2B, 3B, SS, LF and RF. Terms not reported.",
+   "name": "Pablo Reyes",
+   "team": "DET",
+   "pos": "UT",
+   "src": "https://www.mlbtraderumors.com/2026/12/tigers-pablo-reyes-agree-to-minor-league-deal.html"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Atlanta Braves re-signed RHP Elieser Hernandez (31) to a minor league contract (Matt Eddy, Baseball America, via MLBTR). Reported Dec. 20; it was signed earlier this offseason, exact date and terms not reported. He had a 2.25 ERA in 12 innings over five games for Atlanta in 2026 and a 4.64 ERA in 85 1/3 innings at Triple-A Gwinnett.",
+   "name": "Elieser Hernandez",
+   "team": "ATL",
+   "pos": "RHP",
+   "src": "https://www.mlbtraderumors.com/2026/12/braves-re-sign-elieser-hernandez.html"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Philadelphia Phillies agreed to re-sign RHP Brian Keller (32) to a minor league contract (Robert Murray, FanSided, via MLBTR). Terms not reported. He debuted with the Phillies in 2026 (1 run in 3 innings), was outrighted in August and elected free agency Nov. 2; he had a 6.39 ERA in 19 starts at Triple-A Lehigh Valley.",
+   "name": "Brian Keller",
+   "team": "PHI",
+   "pos": "RHP",
+   "src": "https://www.mlbtraderumors.com/2026/12/phillies-brian-keller-agree-to-minor-league-deal.html"
   }
  ],
  "live": "2026-12-18T22:44:54Z",
