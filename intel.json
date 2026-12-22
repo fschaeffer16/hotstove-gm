@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "about": "Trade intel the opposing GMs use: who is on the block, what each club is looking for, who is shedding salary, and each club's posture. status: available = shopping him or clearly available; listening = open to offers (price high = they want an overpay); untouchable = ONLY for an entry the owner wrote (owner: true) or a player with a full no-trade clause (ntc: true). A club saying publicly that a player is not available is NOT untouchable: record it as listening with price high and \"denied\": true (owner, 11/24: clubs say things they do not mean). dump = the club is reported to want out of the contract or to move a problem player (the trade engine then treats the deal as a salary dump); ntc = full no-trade clause. Team 'win' overrides the window when reporting shows the baseline is wrong. Master copy lives in the public repo; the daily task refreshes it. OWNER NOTES: an entry with \"owner\": true is the owner's own read of a situation. Never change its status, note or src, and never remove it, because of public reporting or a club's public comments (clubs say things they do not mean). Only a completed move (he is traded, signed elsewhere or retires) takes it off. If new reporting disagrees with an owner entry, leave the entry alone and mention the disagreement in your summary. An entry may carry \"until\": \"YYYY-MM-DD\"; it stops applying after that date, and a task may remove it then.",
  "teams": {
   "LAD": {
@@ -1172,8 +1172,8 @@
   {
    "name": "Pedro Pagés",
    "team": "STL",
-   "status": "available",
-   "note": "Seen as third-string; one of two catchers St. Louis is looking to move before the lockout to free 40-man space (Rosenthal/Sammon/Woo, The Athletic, 11/27); Goold (Post-Dispatch, via MLBTR, 12/19): less likely to be moved than Crooks because of his experience and rapport with the pitchers",
+   "status": "listening",
+   "note": "St. Louis would rather keep him than Crooks for his experience and rapport with the pitchers, so he is no longer the one being shopped (Goold, Post-Dispatch, 12/19-20); was named with Crooks as catchers STL looked to move (Rosenthal/Sammon/Woo, The Athletic, 11/27)",
    "src": "https://www.mlbtraderumors.com/2026/11/cardinals-reportedly-turned-away-trade-interest-in-burleson-winn.html"
   },
   {
@@ -1822,6 +1822,7 @@
   "ESPN: Sources: Angels significantly pare down candidate list for head of baseball ops (Alden González and Jeff Passan; 12/20) https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops",
   "MLBTR: Twins Notes: Bauers, Lowe, France (Hayes, The Athletic; 12/20) https://www.mlbtraderumors.com/2026/12/twins-notes-bauers-lowe-france.html",
   "MLBTR: Angels Interested In Dodgers AGM Billy Gasparino For Front Office Vacancy (Fletcher, OC Register; Rosenthal, The Athletic; 12/20) https://www.mlbtraderumors.com/2026/12/angels-interested-in-dodgers-agm-billy-gasparino-for-front-office-vacancy.html",
-  "ESPN: What MLB teams are doing as the lockout continues (Buster Olney; 12/21) https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers"
+  "ESPN: What MLB teams are doing as the lockout continues (Buster Olney; 12/21) https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers",
+  "RotoWire: Cardinals prefer to keep Pedro Pagés over Jimmy Crooks (Derrick Goold, St. Louis Post-Dispatch; 12/20) https://www.rotowire.com/baseball/rumors.php"
  ]
 }
