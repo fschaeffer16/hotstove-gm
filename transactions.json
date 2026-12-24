@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -9473,9 +9473,20 @@
    "team": "PHI",
    "pos": "RHP",
    "src": "https://www.mlbtraderumors.com/2026/12/phillies-brian-keller-agree-to-minor-league-deal.html"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "sign",
+   "summary": "Tomoyuki Sugano Signs With NPB’s Yomiuri Giants",
+   "name": "Tomoyuki Sugano",
+   "team": "SFG",
+   "pos": "SP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tomoyuki-sugano-signs-with-npbs-yomiuri-giants.html",
+   "status": "reported",
+   "forty": true
   }
  ],
- "live": "2026-12-18T22:44:54Z",
+ "live": "2026-12-24T18:32:26Z",
  "seen_sids": [
   950119,
   950220,
