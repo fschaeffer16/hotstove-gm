@@ -9484,9 +9484,19 @@
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/tomoyuki-sugano-signs-with-npbs-yomiuri-giants.html",
    "status": "reported",
    "forty": true
+  },
+  {
+   "date": "2026-12-24",
+   "type": "sign_minor",
+   "summary": "Phillies Sign Lou Trivino, Josh Simpson To Minors Contracts",
+   "name": "Lou Trivino III",
+   "team": "PHI",
+   "pos": "RP",
+   "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/phillies-sign-lou-trivino-josh-simpson-to-minors-contracts.html",
+   "status": "reported"
   }
  ],
- "live": "2026-12-24T18:32:26Z",
+ "live": "2026-12-24T22:43:20Z",
  "seen_sids": [
   950119,
   950220,
