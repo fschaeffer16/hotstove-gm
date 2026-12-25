@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Poll: What’s Your Favorite Baseball Movie?",
+   "blurb": "Cast your vote below!",
+   "link": "https://www.mlbtraderumors.com/2026/12/poll-whats-your-favorite-baseball-movie.html",
+   "time": "2026-12-25T14:00:25Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "KBO’s Hanwha Eagles Sign Stuart Fairchild",
    "blurb": "The Hanwha Eagles of the Korea Baseball Organization announced that outfielder Stuart Fairchild has been signed to a one-year deal. Fairchild will receive $500K in guaranteed money ($400K salary, $100K signing bonus) and up for $300K more in incentive bonuses. As he enters his age-31 season, Fairchi",
    "link": "https://www.mlbtraderumors.com/2026/12/kbos-hanwha-eagles-sign-stuart-fairchild.html",
@@ -3035,16 +3044,7 @@
    "teams": [
     "MIN"
    ]
-  },
-  {
-   "title": "Why we'll miss winter meetings as MLB lockout continues",
-   "blurb": "MLB's signature offseason event would have started today. Because of the lockout, all we have are our memories.",
-   "link": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout",
-   "time": "2026-12-07T11:46:22Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-25T14:00:19Z"
+ "updated": "2026-12-25T14:10:25Z"
 }
