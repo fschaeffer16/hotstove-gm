@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "The Largest MLB Contracts By AAV",
+   "blurb": "Below is our list of the 46 largest contracts in MLB history by average annual value (AAV). Please note that if a player was already under contract and signed an extension, only the new money counts. For our list of the largest contracts in total dollars, click here. 1. Shohei Ohtani, Dodgers: $70,0",
+   "link": "https://www.mlbtraderumors.com/2026/12/the-largest-mlb-contracts-by-aav.html",
+   "time": "2026-12-25T22:00:28Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Largest Contract In Franchise History For Each MLB Team",
    "blurb": "Here’s our list of the largest contract each of the 30 MLB teams has ever signed. Each contract is linked to its MLBTR post. The amounts denote the amount of new money guaranteed to the player, which is why they might differ from what you&#8217;ve seen in public reports. Angels: Mike Trout &#8211; 1",
    "link": "https://www.mlbtraderumors.com/2026/12/largest-contract-in-franchise-history-for-each-mlb-team-2.html",
@@ -3031,16 +3040,7 @@
    "teams": [
     "MIN"
    ]
-  },
-  {
-   "title": "Report: MLB, union suspend drug testing following lapse of agreement",
-   "blurb": "MLB and the players' association have suspended drug testing following the expiration of their drug program, according to a report.",
-   "link": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report",
-   "time": "2026-12-07T16:29:49Z",
-   "source": "ESPN",
-   "kind": "news",
-   "teams": []
   }
  ],
- "updated": "2026-12-25T21:53:32Z"
+ "updated": "2026-12-25T22:03:36Z"
 }
