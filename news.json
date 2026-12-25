@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "MLBTR Live Chat",
+   "blurb": "Click here to submit questions and follow along with tonight&#8217;s live baseball chat&#8230;..",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-932.html",
+   "time": "2026-12-25T00:44:24Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Shohei Ohtani Discusses 2026 Season, Plans To Remain As Two-Way Player",
    "blurb": "Shohei Ohtani didn&#8217;t pitch after July 3 due to a knee injury and then some biceps inflammation, and these issues also contributed to a severe downturn in the superstar&#8217;s performance down the stretch, as Ohtani had only a .503 OPS in his last 83 plate appearances of the season. The Dodger",
    "link": "https://www.mlbtraderumors.com/2026/12/shohei-ohtani-discusses-2026-season-plans-to-remain-as-two-way-player.html",
@@ -3035,20 +3044,7 @@
    "source": "MLB Trade Rumors",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "AL East Notes: Red Sox, Yankees, Taira, Blue Jays, Grichuk",
-   "blurb": "Aaron Civale was Boston&#8217;s only noteworthy pitching addition before the lockout, and it remains to be seen if the right-hander will end up in the Red Sox rotation or bullpen. Since Civale or one of the other fifth starter candidates could be used in the pen, it could explain why the Sox apparen",
-   "link": "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html",
-   "time": "2026-12-07T03:33:40Z",
-   "source": "MLB Trade Rumors",
-   "kind": "news",
-   "teams": [
-    "BOS",
-    "TOR",
-    "NYY"
-   ]
   }
  ],
- "updated": "2026-12-25T00:43:51Z"
+ "updated": "2026-12-25T00:53:56Z"
 }
