@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Largest Contract In Franchise History For Each MLB Team",
+   "blurb": "Here’s our list of the largest contract each of the 30 MLB teams has ever signed. Each contract is linked to its MLBTR post. The amounts denote the amount of new money guaranteed to the player, which is why they might differ from what you&#8217;ve seen in public reports. Angels: Mike Trout &#8211; 1",
+   "link": "https://www.mlbtraderumors.com/2026/12/largest-contract-in-franchise-history-for-each-mlb-team-2.html",
+   "time": "2026-12-25T20:00:52Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "The Largest Contracts In MLB History",
    "blurb": "Below is our list of the 27 largest contracts in MLB history. Please note that if a player was already under contract and signed an extension, only the new money counts. 1. Juan Soto, Mets: 15 years, $765MM. Free agent contract signed December 2024 2. Shohei Ohtani, Dodgers: 10 years, $700MM. Free a",
    "link": "https://www.mlbtraderumors.com/2026/12/mlb-largest-contracts-2.html",
@@ -3031,18 +3040,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Boston Red Sox signed free agent RHP Jose Atencio to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-07T15:14:38Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "BOS"
-   ]
   }
  ],
- "updated": "2026-12-25T19:52:48Z"
+ "updated": "2026-12-25T20:02:51Z"
 }
