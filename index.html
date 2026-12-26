@@ -3298,7 +3298,7 @@ const tjDate=s=>{const a=String(s).split('-');return new Date(+a[0],a[1]?+a[1]-1
 const tjTxt=s=>{const a=String(s).split('-');return a.length===1?a[0]:a.length===2?TJ_MON[+a[1]-1]+' '+a[0]:TJ_MON[+a[1]-1]+' '+(+a[2])+', '+a[0]};
 function tjOf(id){const p=P[id];if(!p||!MX||!MX.tj)return null;const mid=p.mx||((metaOf(id)||{}).id);return (mid&&MX.tj[mid])||null}
 /* the surgery he is still coming back from, if any: {x, back (expected date), ret (days after Opening Day 2027), mo} */
-function tjOpen(id){const L=tjOf(id);if(!L)return null;const x=L.find(e=>e[1]!=='x');if(!x||x[2]||+String(x[0]).slice(0,4)<=2025)return null;const p=P[id],mo=x[1]==='b'?(p.p?11:6):(p.p?15:7),back=tjDate(x[0]);back.setMonth(back.getMonth()+mo);
+function tjOpen(id){const L=tjOf(id);if(!L)return null;const x=L.find(e=>e[1]!=='x');if(!x||x[2]||+String(x[0]).slice(0,4)<=2025)return null;const p=P[id],mo=x[1]==='b'?(p.p?(isSPp(id)?11:9):6):(p.p?(isSPp(id)?15:13):7),back=tjDate(x[0]);back.setMonth(back.getMonth()+mo);
   const ret=Math.round((back-new Date(2027,2,25))/864e5);return ret>0?{x,back,ret,mo}:null}
 const tjCount=id=>(tjOf(id)||[]).filter(e=>e[1]==='t').length;
 /* Opening Day status: a player still rehabbing who is not on the Roster Resource report (mostly minor leaguers) is out until his expected return */
@@ -3928,13 +3928,14 @@ function seBase(code){if(code===ME){ensureDep();return {lineup:S.lineup,bench:S.
 /* In the playoffs the user's club plays from his playoff plan (SE.po.my): the 26 he chose, in any split of hitters and pitchers, and the starter he
    named for each game. seRoster0 is the everyday roster from the depth chart. */
 function seRoster(code){const R=seRoster0(code),m=code===ME&&SE&&SE.phase==='post'&&SE.po&&SE.po.my;return m&&m.rd===SE.po.rd?sePoApply(R,m):R}
+const poRole=i=>i<4?'HL':i<6?'ML':'FU',PO_RK={CL:0,SU:1,MD:2,RP:2,LG:3,LR:4};
 function sePoApply(R,m){const ok=id=>id&&P[id]&&owner(id)===ME&&!seOut(id)&&!sePoInel(id),ros=new Set((m.ros||[]).filter(ok)),inL=new Set(R.lineup.map(x=>x[1]).filter(Boolean));
   const bench=[...ros].filter(id=>!P[id].p&&!inL.has(id));
   let rot=[];for(const id of m.sp||[])if(ok(id)&&P[id].p&&!rot.includes(id))rot.push(id);if(!rot.length)rot=R.rot.slice(0,3);
-  const role={};for(const x of R.pen)role[x[1]]=x[0];
-  const arms=[...ros].filter(id=>P[id].p&&!rot.includes(id)),pen=R.pen.filter(x=>arms.includes(x[1])).map(x=>[x[0],x[1]]);
-  for(const id of arms)if(!pen.some(x=>x[1]===id))pen.push([isSPp(id)?'LR':'MD',id]);
-  if(pen.length&&!pen.some(x=>x[0]==='CL')){const b=pen.filter(x=>x[0]==='SU')[0]||pen.slice().sort((a,b)=>pQ(a[1])-pQ(b[1]))[0];b[0]='CL'}
+  /* owner, 12/26: a playoff bullpen follows the bullpen depth chart: four high-leverage arms, two middle, the rest first man up; a starter with no game to start works out of it */
+  const arms=[...ros].filter(id=>P[id].p&&!rot.includes(id)),ord=R.pen.map(x=>x[1]).filter(id=>arms.includes(id)&&!isSPp(id));
+  for(const id of arms)if(!ord.includes(id)&&!isSPp(id))ord.push(id);for(const id of arms)if(!ord.includes(id))ord.push(id);
+  const pen=ord.map((id,i)=>[poRole(i),id]);
   return {code:R.code,lineup:R.lineup,bench,rot,pen,subs:R.subs}}
 function seRoster0(code){
   const B=seBase(code),ok=id=>id&&P[id]&&owner(id)===code&&!seOut(id),used=new Set(),subs=[];
@@ -4107,7 +4108,7 @@ function seFarmHTML(){seMnCatch();const kk=UI.fmK||'all',lv=UI.fmLv||'all',day=M
   <p class="hint" style="margin:0 0 6px">Promotions: ${chip('se-fauto','1','Automatic for standouts',auto)}${chip('se-fauto','0','Only when I say',!auto)} <span>Anyone you place yourself stays where you put him.</span></p>${kn}
   <div class="filters">${chip('se-fk','all','Hitters and pitchers',kk==='all')}${chip('se-fk','bat','Hitters',kk==='bat')}${chip('se-fk','pit','Pitchers',kk==='pit')}<span style="width:8px"></span>${[['all','All levels'],['AAA','AAA'],['AA','AA'],['A+','A+'],['A','A'],['Rk','Rk']].map(([v,l])=>chip('se-flv',v,l,lv===v)).join('')}</div>${tbl}
   <p class="hint">Faded rows have too little playing time to trust. ▲ ▼ mark young players whose real ability is moving this year: it carries over when you call them up. Minor-league numbers run higher than what the same player would do in the majors.</p>`}
-function seAvail(id,day){const u=SE.pu[id];if(!u)return true;const g=day-u[0];return g<=0?false:g===1?u[1]<=28&&u[2]<2:g===2?u[1]<=45:true}
+function seAvail(id,day,po){const u=SE.pu[id];if(!u)return true;const g=day-u[0];if(po)return g<=0?false:g===1?u[1]<=35&&u[2]<2:true;/* playoffs (owner, 12/26): back-to-back is fine after 35 pitches or fewer, and a day off resets him */return g<=0?false:g===1?u[1]<=28&&u[2]<2:g===2?u[1]<=45:true}
 function sePickSP(code,R,day,po){const rot=R.rot;if(!rot.length)return R.pen.length?R.pen[R.pen.length-1][1]:null;
   const last=id=>SE.pu[id]?SE.pu[id][0]:-99,rested=id=>day-last(id)>=5;
   if(po&&code===ME&&SE.po){const x=sePoMine(),m=SE.po.my,k=x?x.wa+x.wb:0,pick=m&&m.rd===SE.po.rd&&m.sp&&m.sp[k];
@@ -4147,12 +4148,20 @@ function sePA(b0,c,bh,home,park,dAdj,bd){
 /* ---- one full game. Returns the box score. ---- */
 function seGame(hc,ac,day,po){
   const Rs=[seRoster(ac),seRoster(hc)],sp=[sePickSP(ac,Rs[0],day,po),sePickSP(hc,Rs[1],day,po)],park=PARK[hc]||1;
-  const T=[0,1].map(i=>{const R=Rs[i],lu=seLineup(R,P[sp[1-i]].hand||'R',po),p0=seMkPit(sp[i],true);let d=17.5;lu.forEach(x=>d+=bRate(x.id).def+seDefTool(x.id,x.pos));
+  const T=[0,1].map(i=>{const R=Rs[i],lu=seLineup(R,P[sp[1-i]].hand||'R',po),p0=seMkPit(sp[i],true);if(po&&!(P[sp[i]].proj&&P[sp[i]].proj.war>=4.2))p0.lim=Math.min(p0.lim,82);/* October: only an elite starter is left in much past five innings */let d=17.5;lu.forEach(x=>d+=bRate(x.id).def+seDefTool(x.id,x.pos));
     return {code:R.code,lu:lu.map(x=>({id:x.id,pos:x.pos,pa:0,lob:0,r2:0,gd:0,s:[0,0,0,0,0,0,0,0,0,0,0]})),bi:0,pit:[p0],cur:p0,runs:0,hits:0,ls:[],lob:0,ra:0,rh:0,ev:[],
-      pen:R.pen.filter(x=>x[1]!==sp[i]).map(x=>({role:x[0],id:x[1],ok:seAvail(x[1],day)})),dAdj:Math.max(-.012,Math.min(.012,-d/.8/4300))}});
+      pen:(po?R.pen.filter(x=>x[1]!==sp[i]).map((x,k)=>[x,k]).sort((a,b)=>(PO_RK[a[0][0]]??2)-(PO_RK[b[0][0]]??2)||a[1]-b[1]).map(y=>y[0]):R.pen.filter(x=>x[1]!==sp[i])).map((x,k)=>({role:po?poRole(k):x[0],id:x[1],ok:seAvail(x[1],day,po),long:po&&isSPp(x[1])})),dAdj:Math.max(-.012,Math.min(.012,-d/.8/4300))}});
   let wp=null,lp=null;const lead=i=>T[i].runs-T[1-i].runs;
   function change(f,inn,L){const s=T[f],av=s.pen.filter(x=>!x.used);if(!av.length)return false;
     const okp=av.filter(x=>x.ok),pool=okp.length?okp:av,by=r=>pool.find(x=>x.role===r);let c;
+    if(po){/* by leverage, pitch count and rest: the top arm for the ninth, the other high-leverage arms from the sixth on in a close game, middle arms otherwise, first man up when the starter is out early or the game is out of hand */
+      const pick=A=>{const t=r=>A.filter(x=>x.role===r),hl=t('HL'),ml=t('ML'),fu=t('FU'),close=L>=-1&&L<=3;
+        if(inn>=9&&L>=0&&L<=3)return hl[0]||ml[0]||fu[0];
+        if(inn>=6&&close)return (hl.length>1?hl[hl.length-1]:null)||(inn>=8?hl[0]:null)||ml[0]||hl[0]||fu[0];
+        if(inn<=4||Math.abs(L)>=5)return (inn<=3?fu.find(x=>x.long):null)||fu[0]||ml[ml.length-1];
+        return ml[0]||fu[0]};
+      c=pick(okp)||okp[okp.length-1]||pick(av)||av[av.length-1];
+      c.used=1;const p=seMkPit(c.id,false);p.role=c.role;p.long=c.long&&c.role==='FU';p.lead=L;s.pit.push(p);s.cur=p;return true}
     if(inn>=9&&L>=0&&L<=3)c=by('CL')||by('SU');
     else if(inn===8&&L>=0&&L<=3)c=by('SU');
     else if(inn===7&&L>=0&&L<=2)c=pool.filter(x=>x.role==='SU')[1]||by('MD');
@@ -4160,13 +4169,13 @@ function seGame(hc,ac,day,po){
     if(!c)c=by('MD')||by('RP')||by('LG')||by('LR')||(Math.abs(L)<=3?by('SU'):null)||pool[pool.length-1];
     c.used=1;const p=seMkPit(c.id,false);p.role=c.role;p.lead=L;s.pit.push(p);s.cur=p;return true}
   function half(b,inn){const f=1-b,B=T[b],F=T[f];let outs=0,o0=0,bs=[null,null,null];B.ls[inn-1]=0;const onb=()=>(bs[0]?1:0)+(bs[1]?1:0)+(bs[2]?1:0),left=()=>{B.lob+=onb()};
-    {const c=F.cur,L=lead(f),long=c.role==='LR'||c.role==='LG';
+    {const c=F.cur,L=lead(f),long=c.role==='LR'||c.role==='LG'||c.long;
       if(c.sp?(c.pc>=c.lim-10||c.r_>=5||(c.r_>=4&&c.pc>65)||(inn>=7&&c.pc>=c.lim-22)):(long?c.pc>=40:c.pc>=10))change(f,inn,L)}
     F.cur.ri=0;if(inn>=10)bs[1]={b:B.lu[(B.bi+8)%9],p:null};
     const score=(rn,bat)=>{B.runs++;B.ls[inn-1]++;rn.b.s[1]++;if(bat){bat.s[3]++;if(o0===2)bat.r2++}if(rn.p){rn.p.r_++;rn.p.ri++;if(seRnd()>.07)rn.p.er++}
       const d=B.runs-F.runs;if(d===1){wp=B.cur;lp=rn.p||F.cur}else if(d===0)wp=lp=null};
     while(outs<3){let c=F.cur;
-      if(c.sp?(c.pc>=c.lim+12||c.r_>=7):(c.ri>=3||c.pc>=(c.role==='LR'||c.role==='LG'?55:36))){if(change(f,inn,lead(f))){c=F.cur;c.ri=0}}
+      if(c.sp?(c.pc>=c.lim+12||c.r_>=7):(c.ri>=3||c.pc>=(c.role==='LR'||c.role==='LG'||c.long?55:36))){if(change(f,inn,lead(f))){c=F.cur;c.ri=0}}
       if(bs[0]&&!bs[1]){const rr=bRate(bs[0].b.id);if(seRnd()<rr.sbt*1.1){c.pc+=1;if(seRnd()<rr.sbs){bs[0].b.s[9]++;B.ev.push(['SB',bs[0].b.id,c.id]);bs[1]=bs[0];bs[0]=null}else{bs[0].b.s[10]++;B.ev.push(['CS',bs[0].b.id,c.id]);bs[0]=null;outs++;c.o++;if(outs>=3)break}}}
       const bt=B.lu[B.bi],me={b:bt,p:c};B.bi=(B.bi+1)%9;bt.pa++;c.bf++;const risp=!!(bs[1]||bs[2]),on=onb();o0=outs;let sf=false;
       const o=sePA(bRate(bt.id),c,P[bt.id].hand,b===1,park,F.dAdj,seDevF(bt.id)*seTF(bt.id));
@@ -4216,7 +4225,7 @@ const ipf=o=>Math.floor(o/3)+(o%3?'.'+o%3:'');
 /* ---- injuries: risk from history, age and role; length from the kind of injury ---- */
 const INJH=[['hamstring strain',14,28,16,'hamstring'],['oblique strain',28,42,9,'oblique'],['calf strain',12,25,6,'calf'],['quad strain',12,25,5,'quad'],['groin strain',12,25,4,'groin'],['lower back strain',10,24,7,'back'],['broken hand (hit by pitch)',30,50,5,'wrist'],['wrist sprain',12,30,4,'wrist'],['thumb sprain',15,35,4,'thumb'],['knee sprain',15,60,6,'knee'],['ankle sprain',10,25,6,'ankle'],['shoulder strain',15,45,5,'shoulder'],['concussion',7,14,3,'head'],['hip inflammation',15,35,3,'hip'],['torn ACL',999,999,.6,'knee'],['hamate surgery',40,60,1.5,'wrist'],['foot fracture',25,55,3,'foot'],['elbow inflammation',15,40,2,'elbow']];
 const INJP=[['shoulder inflammation',20,45,14,'shoulder'],['elbow inflammation',18,40,6,'elbow'],['forearm strain',30,75,4.5,'forearm'],['torn UCL (Tommy John surgery)',999,999,1.5,'elbow'],['lat strain',40,80,5,'lat'],['oblique strain',28,42,6,'oblique'],['lower back strain',15,25,6,'back'],['blister',15,15,5,'blister'],['hamstring strain',15,28,3,'hamstring'],['groin strain',15,28,3,'groin'],['calf strain',15,25,2,'calf'],['biceps tendinitis',15,30,5,'shoulder'],['flexor strain',45,90,2,'elbow'],['knee inflammation',15,30,2,'knee'],['rotator cuff strain',45,100,3,'shoulder'],['hip inflammation',15,30,2,'hip'],['neck stiffness',15,20,2,'neck']];
-function seRisk(id){const p=P[id],h=SN.inj[id],a=p.age||28;return (h?h.r:SN.inj0||1)*(a>=36?1.35:a>=33?1.15:a<26?.9:1)*(String(p.pos).split('/')[0]==='C'?1.15:1)}
+function seRisk(id){const p=P[id],h=SN.inj[id],a=p.age||28;return (h?(tjClear(id)?Math.min(h.r,1):h.r):SN.inj0||1)*(a>=36?1.35:a>=33?1.15:a<26?.9:1)*(String(p.pos).split('/')[0]==='C'?1.15:1)}
 /* owner, 12/11: "you had two more of my guys coming off TJS tear their UCL's. That doesn't happen." A pitcher whose elbow was rebuilt since 2023
    (Tommy John or an internal brace: the injury history, the surgery list, the Opening Day report, or a surgery in an earlier sim season) almost never
    tears it again: the tear is 1/25 as likely for him as for anyone else, and his elbow is not treated as a sore spot that keeps coming back. */
@@ -4282,7 +4291,11 @@ function seLoad(){SE=null;SX={box:{}};try{const s=JSON.parse(localStorage.getIte
    card and the first-year-back pitch count still know about it. tjReady runs when season.json loads; seUncap puts back anyone a save already held out. */
 const tjOld=w=>{if(!/tommy john|internal brace|ucl/i.test(w||''))return false;const m=/(\d+)\/(\d+)\/(\d\d)\)/.exec(w);return !!m&&+m[3]<=25};
 function tjReady(){if(!SN)return 0;let n=0;for(const O of [SN.od,SN.od0])if(O)for(const id in O){const x=O[id];if(x&&x.ret>0&&tjOld(x.what)){x.ret=0;x.back=1;n++}}if(n)_vw={};return n}
-function seCaps(){const o={};if(!SN||!SN.inj)return o;for(const id in SN.inj){const od=SN.od&&SN.od[id];const m=od&&/(\d+)\/(\d+)\/(\d\d)\)/.exec(od.what||''),recent=m&&(+m[3]*100+ +m[1])>=2509;/* operated on since Sept. 2025: this is his first year back */if(SN.inj[id].cap&&od&&(od.ret>0||od.back)&&recent&&/tommy john|internal brace|ucl/i.test(od.what||''))o[id]=1}return o}
+/* owner, 12/26: "anyone who had TJS in 2025 and pitched at all in 2026 even in the minor leagues is considered 100 percent healthy for 2027 because they ARE".
+   No pitch count, no extra injury risk. */
+function tjClear(id){try{const L=tjOf(id);if(!L)return 0;const e=L.find(x=>x[1]!=='x');if(!e||+String(e[0]).slice(0,4)>2025)return 0;const g=e[6];if(g&&(g[0]+g[1]>0))return 1;if(e[2])return 1;
+  const p=P[id],v=p.proj&&p.proj.vs&&p.proj.vs[2026];return (v&&v[0]>0)||(p.mp&&p.mp[0]>0)?1:0}catch(e){return 0}}
+function seCaps(){const o={};if(!SN||!SN.inj)return o;for(const id in SN.inj){const od=SN.od&&SN.od[id];const m=od&&/(\d+)\/(\d+)\/(\d\d)\)/.exec(od.what||''),recent=m&&(+m[3]*100+ +m[1])>=2509;/* operated on since Sept. 2025: this is his first year back */if(SN.inj[id].cap&&od&&(od.ret>0||od.back)&&recent&&/tommy john|internal brace|ucl/i.test(od.what||'')&&!tjClear(id))o[id]=1}return o}
 function seUncap(){if(!SE)return 0;let n=0;SE.cap=seCaps();for(const id of Object.keys(SE.il||{})){const x=SE.il[id];if(x&&x.od&&(tjOld(x.what)||/TJ\s+\d+\/\d+\/(\d\d)/.test(x.what||'')&&+RegExp.$1<=25)){delete SE.il[id];n++;if(P[id])try{seNews(x.t||owner(id),'ret',`${P[id].n} is ready to pitch: his elbow surgery was in 2025`)}catch(e){}continue}if(x&&/^shut down \(innings limit/.test(x.what||'')){delete SE.il[id];n++;if(P[id])try{seNews(x.t||owner(id),'ret',`${P[id].n} is cleared to pitch again: no innings limit`)}catch(e){}}}return n}
 function seScrub(all){if(!SE||!P)return 0;const miss=id=>!P[id]&&(all||!/^mx/.test(id));let n=0;
   for(const k of ['il','mn','mlv','mlock'])for(const id of Object.keys(SE[k]||{}))if(miss(id)){delete SE[k][id];n++}
@@ -4382,12 +4395,12 @@ function seOdds(n){n=n||300;const T=SN.teams,tal=T.map(seTalent),avg=tal.reduce(
     for(let i=0;i<30;i++)ws[i]+=w[i]}
   SE.od={};T.forEach((c,i)=>SE.od[c]=[Math.round(po[i]/n*100),Math.round(dv[i]/n*100),Math.round(ws[i]/n)])}
 /* ---- Opening Day injured list from real data: players on the IL now, with a return date read from their projected playing time and any note ---- */
-function seOpenIL(){const tj=s=>{const m=/TJ\s+(\d+)\/(\d+)\/(\d+)/.exec(s);if(!m)return null;const d=new Date(2000+ +m[3],+m[1]-1,+m[2]);d.setMonth(d.getMonth()+14);return Math.round((d-new Date(2027,2,25))/864e5)};
+function seOpenIL(){const tj=(s,rp)=>{const m=/TJ\s+(\d+)\/(\d+)\/(\d+)/.exec(s);if(!m)return null;const d=new Date(2000+ +m[3],+m[1]-1,+m[2]);d.setMonth(d.getMonth()+(rp?12:14));/* a reliever needs fewer rehab innings than a starter (owner, 12/26) */return Math.round((d-new Date(2027,2,25))/864e5)};
   const OD=SN.od||{};/* the current Roster Resource injury report decides first; anyone else flagged IL falls back to projected playing time */
   for(const id in OD){const x=OD[id];if(P[id]&&x.ret>SE.d0)SE.il[id]={ret:x.ret,what:x.what,t:P[id].team,d0:SE.d0,od:1}}
-  if(!(S.yr>0))for(const id in P){const p=P[id];if(p.team==='DUP'||p.team==='FA'||OD[id])continue;const nt=(D.notes||{})[id]||'';if(!(p.lvl==='IL'||p.lvl==='Inj'||nt))continue;
+  if(!(S.yr>0))for(const id in P){const p=P[id];if(p.team==='DUP'||p.team==='FA'||OD[id])continue;const nt=(D.notes||{})[id]||'';if(!(p.il0||nt))continue;
     const pj=p.proj;let ret;const sh=pj?(pj.t==='p'?(isSPp(id)?pj.ip/165:pj.ip/58):pj.pa/450):.5,byPT=sh>=.8?0:sh<.03?999:Math.min(165,Math.round((1-sh)*SE_DAYS*.85));
-    if(/TJ\s+\d+\/\d+\/(\d\d)/.test(nt)&&+RegExp.$1<=25)ret=0;else if(/questionable/i.test(nt))ret=/TJ/.test(nt)?26:12;else if(nt&&tj(nt)!=null)ret=Math.max(tj(nt),p.lvl==='IL'?byPT:0);else ret=byPT;
+    if(/TJ\s+\d+\/\d+\/(\d\d)/.test(nt)&&+RegExp.$1<=25)ret=0;else if(/questionable/i.test(nt))ret=/TJ/.test(nt)?26:12;else if(nt&&tj(nt,0)!=null)ret=Math.max(tj(nt,p.p&&!isSPp(id)),p.il0?byPT:0);else ret=byPT;
     if(ret>SE.d0)SE.il[id]={ret,what:nt?nt.replace(/,? ?questionable for OD/i,'').trim()||'recovering':'recovering (on the IL since 2026)',t:p.team,d0:SE.d0,od:1}}
   SE.cap=seCaps()}
 /* ===== Next season (owner, 12/6: "Season mode should give the option to reset or to go to the next season and you carry over all the moves
@@ -4564,7 +4577,7 @@ const sePoInel=id=>!!(SE&&SE.po&&SE.po.inel&&SE.po.inel[id]!=null&&SE.po.inel[id
 const sePo40=id=>{const st=status(id);return st==='40'||st==='IL60'||st==='IL'};
 const sePoPetN=()=>Object.keys(SE.il).filter(id=>owner(id)===ME&&SE.il[id].ret>SE.day&&P[id]&&sePo40(id)).length;
 function sePoMy(){const x=sePoMine();if(!x||!SE.po)return null;let m=SE.po.my;
-  if(!m||m.rd!==SE.po.rd){const R=seRoster0(ME);m=SE.po.my={rd:SE.po.rd,ros:R.lineup.map(y=>y[1]).filter(Boolean).concat(R.bench,R.rot,R.pen.map(y=>y[1])),sp:sePoProb(x.n)}}
+  if(!m||m.rd!==SE.po.rd){const R=seRoster0(ME);m=SE.po.my={rd:SE.po.rd,ros:R.lineup.map(y=>y[1]).filter(Boolean).concat(R.bench,R.rot,R.pen.map(y=>y[1])),sp:sePoProb(x.n)};try{sePoPreset(14)}catch(e){}}
   /* keep it whole: lineup players and named starters are always on it, nobody hurt or gone stays on it, and it never passes 26 */
   const ok=id=>id&&P[id]&&owner(id)===ME&&!seOut(id)&&!sePoInel(id),R=seRoster0(ME),lock=new Set(R.lineup.map(y=>y[1]).filter(id=>id&&!sePoInel(id)));
   /* hurt during the series: off the roster, out for the rest of this round and the next, and the club may name a replacement of the same kind */
@@ -4574,6 +4587,15 @@ function sePoMy(){const x=sePoMine();if(!x||!SE.po)return null;let m=SE.po.my;
   m.ros=[...new Set(m.ros.filter(ok))];for(const id of lock)if(!m.ros.includes(id))m.ros.push(id);
   while(m.ros.length>PO_MAX){const i=m.ros.map((id,k)=>lock.has(id)?-1:k).filter(k=>k>=0).pop();if(i==null)break;m.ros.splice(i,1)}
   return m}
+/* owner, 12/26: quick rosters. h position players and 26-h pitchers: three starters in a best-of-three, four in a longer series (the Game 1 starter comes back for Game 5),
+   then the bullpen in depth-chart order, then starters with no game to start */
+function sePoPreset(h){const x=sePoMine(),m=SE.po&&SE.po.my;if(!x||!m)return;const R=seRoster0(ME),C=sePoCands(),ok=id=>id&&P[id]&&owner(id)===ME&&!seOut(id)&&!sePoInel(id)&&(sePo40(id)||m.ros.includes(id));
+  const nSP=x.n<=3?3:4,rot=R.rot.filter(ok).slice(0,nSP);if(!rot.length)return;for(let g=x.wa+x.wb;g<x.n;g++)m.sp[g]=rot[g%rot.length];
+  const add=(a,id,n)=>{if(ok(id)&&!a.includes(id)&&a.length<n)a.push(id)},hs=[],np=PO_MAX-h,ps=rot.slice();
+  R.lineup.forEach(y=>add(hs,y[1],99));R.bench.forEach(id=>add(hs,id,h));C.h.forEach(id=>add(hs,id,h));
+  const nr=Math.min(np,nSP+8);R.pen.forEach(y=>{if(!isSPp(y[1]))add(ps,y[1],nr)});C.p.forEach(id=>{if(!isSPp(id))add(ps,id,nr)});
+  R.rot.forEach(id=>add(ps,id,np));R.pen.forEach(y=>add(ps,y[1],np));C.p.forEach(id=>add(ps,id,np));
+  m.ros=hs.concat(ps);m.pre=h}
 function sePoCands(){const ok=id=>id&&P[id]&&owner(id)===ME&&!seOut(id)&&!sePoInel(id),all=roster(ME).filter(id=>ok(id)&&P[id].proj&&(sePo40(id)||P[id].lvl==='MLB'||P[id].lvl==='AAA'||P[id].lvl==='AA'||established(id)));
   const srt=(a,f)=>a.sort((x,y)=>(sePo40(y)?1:0)-(sePo40(x)?1:0)||f(x,y));
   return {h:srt(all.filter(id=>!P[id].p),(a,b)=>hQ(b)-hQ(a)).slice(0,24),p:srt(all.filter(id=>P[id].p),(a,b)=>pQ(a)-pQ(b)).slice(0,26)}}
@@ -4593,7 +4615,8 @@ function sePoSetHTML(){const x=sePoMine();if(!x)return '';const m=sePoMy(),pre=s
     ${repl}
     <div class="subh" style="margin-top:10px">Playoff roster: ${m.ros.length} of ${PO_MAX} · ${hit.length} position players, ${pit.length} pitchers <span class="hint">(13 pitchers at most)</span></div>
     <p class="hint" style="margin:2px 0">${pre?`MLB rules: 26 players, no more than 13 of them pitchers, and you may file a new roster before every round. A short series needs fewer starters, so you can turn a starter's spot into a reliever or carry an extra bat. A starter who is not named for a game works out of the bullpen. Players on your 40-man are eligible; ◇ marks a player who is not, and he can be added only in place of an injured player (${petU} of ${petN} such spot${petN===1?'':'s'} used).`:'The roster is set for this series. It opens up again before the next round.'}${m.ros.length<PO_MAX&&pre?` <b style="color:var(--bad)">${PO_MAX-m.ros.length} open spot${PO_MAX-m.ros.length>1?'s':''}.</b>`:''}</p>
-    ${UI.poRos||!pre?'':`<p class="hint" style="margin:2px 0">Bench: ${R.bench.map(id=>esc(sn(id))).join(', ')||'none'}. Bullpen: ${R.pen.map(y=>y[0]+' '+esc(sn(y[1]))).join(', ')||'none'}.</p>`}
+    ${pre?`<div style="margin:6px 0"><span class="hint">Quick set: </span>${[14,15].map(h=>`<button type="button" class="btn${m.pre===h&&hit.length===h&&pit.length===PO_MAX-h?' primary':''}" style="margin:2px;padding:5px 9px;font-size:13px" data-act="se-popre" data-id="${h}">${h} position players · ${PO_MAX-h} pitchers <span class="hint">(${x.n<=3?3:4} starters, ${PO_MAX-h-(x.n<=3?3:4)} in the bullpen)</span></button>`).join('')}</div>`:''}
+    ${UI.poRos||!pre?'':`<p class="hint" style="margin:2px 0">Bench: ${R.bench.map(id=>esc(sn(id))).join(', ')||'none'}. Bullpen, in your depth-chart order: ${R.pen.map(y=>y[0]+' '+esc(sn(y[1]))).join(', ')||'none'}. HL = high leverage, ML = middle leverage, FU = first man up.</p>`}
     ${UI.poRos&&pre?`<div class="subh" style="margin-top:6px">Position players <span class="hint">(● = in your lineup)</span></div><div>${C.h.map(chip).join('')}</div><div class="subh" style="margin-top:6px">Pitchers <span class="hint">(● = named to start a game)</span></div><div>${C.p.map(chip).join('')}</div>`:''}
     ${!pre?`<p class="hint" style="margin:2px 0">Bench: ${R.bench.map(id=>esc(sn(id))).join(', ')||'none'}. Bullpen: ${R.pen.map(y=>y[0]+' '+esc(sn(y[1]))).join(', ')||'none'}.</p>`:''}
     ${out.length?`<p class="hint" style="margin:2px 0">Not available: ${out.map(id=>esc(P[id].n)+' ('+esc(SE.il[id].what)+')').join(', ')}.</p>`:''}
@@ -4618,6 +4641,7 @@ function seAct(a,id){switch(a){
   case 'se-injmode':{const i=INJ_MODES.findIndex(m=>m[0]===seInjMode());SE.injMode=INJ_MODES[(i+1)%INJ_MODES.length][0];seSave();seRender();return}
   case 'se-poedit':UI.poEdit=!UI.poEdit;render();return;
   case 'se-poset':if(SE.po){const m=sePoMy();if(m&&m.ros.length>PO_MAX){toast(`Your playoff roster has ${m.ros.length}. Take ${m.ros.length-PO_MAX} off first.`);return}if(m&&m.ros.filter(y=>P[y].p).length>PO_PIT){toast(`MLB allows ${PO_PIT} pitchers on a playoff roster. You have ${m.ros.filter(y=>P[y].p).length}.`);return}SE.po.ok=SE.po.rd;SE.po.gs={};UI.poEdit=false;UI.poRos=false;seSave();render();toast('Roster set. Play ball.')}return;
+  case 'se-popre':if(sePoNeedSet()){sePoMy();sePoPreset(+id);seSave();render()}return;
   case 'se-porosed':UI.poRos=!UI.poRos;render();return;
   case 'se-poros':{const m=sePoMy(),x=sePoMine();if(!m||!x||!sePoNeedSet())return;const R=seRoster0(ME),i=m.ros.indexOf(id);
     if(i>=0){if(R.lineup.some(y=>y[1]===id)){toast(`${P[id].n} is in your lineup. Take him out of the lineup first.`);return}if(m.sp.includes(id)){toast(`${P[id].n} is named to start a game. Give that game to someone else first.`);return}m.ros.splice(i,1)}
@@ -4809,7 +4833,7 @@ async function importFromHash(){const m=location.hash.match(/^#save=(.+)$/);if(!
   for(const [k,v] of Object.entries(o))if(k.startsWith(SAVEPFX)||k==='gm-last-team'){try{localStorage.setItem(k,v)}catch(e){}}
   return true}
 /* ---------- self-update: the Home Screen app reloads itself when a new version is published ---------- */
-const BUILD='20261226075035';
+const BUILD='20261226183859';
 function checkVersion(){if(BUILD==='dev')return;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
   if(v&&v.build&&v.build!==BUILD){let tried='';try{tried=sessionStorage.getItem('hs-reload')||''}catch(e){}if(tried===v.build)return;try{sessionStorage.setItem('hs-reload',v.build)}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(v.build))}}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){checkVersion();if(typeof loadNews==='function')loadNews()}});
@@ -5202,6 +5226,8 @@ function switchTeam(code){
 /* ---------- boot ---------- */
 fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(async d=>{
   D=d;P=d.players;
+  /* owner, 12/26: nobody is on the injured list until spring training. The depth charts' IL label becomes his normal level; il0 remembers it for the Opening Day read */
+  for(const id in P){const p=P[id];if(p.lvl==='IL'){p.il0=1;p.lvl='MLB'}else if(p.lvl==='Inj'){p.il0=1;p.lvl=(p.ml&&p.ml[0])||'AAA'}}
   /* profiles first: an estimate has to be on a newly signed pitcher before the real moves put him on a depth chart */
   try{const r=await fetch('profiles.json',{cache:'no-store'});if(r.ok){PROFILES=await r.json();_vw={};for(const id in P)estProj(P[id])}}catch(e){PROFILES=null}
   try{const r=await fetch('transactions.json',{cache:'no-store'});if(r.ok){D.tx=await r.json();applyTx(D.tx)}}catch(e){D.tx=null}
