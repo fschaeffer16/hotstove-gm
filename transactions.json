@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -6197,7 +6197,7 @@
    "team": "BOS",
    "pos": "SP",
    "forty": true,
-   "summary": "Red Sox sign RHP Aaron Civale: 1 yr, $4M with a 2028 club option (Jon Heyman, NY Post, the agreement; Chris Cotillo, MassLive, the terms; via MLBTR). Option value and buyout not reported. He split 2026 between the A's and Cubs (1.72 ERA in relief for Chicago) and fits as rotation depth/swingman; Boston had an open 40-man spot. Official Dec. 1 (MLB transaction log).",
+   "summary": "Red Sox sign RHP Aaron Civale: 1 yr, $4M with a 2028 club option (Jon Heyman, NY Post, the agreement; Chris Cotillo, MassLive, the terms; via MLBTR). Option value and buyout not reported; incentives of $100K at 80 innings plus $500K each at 100, 120, 140 and 160 innings, about $2.1M a year, and a max value over $15M with the option (Chris Cotillo, MassLive, via MLBTR, Dec. 23). He split 2026 between the A's and Cubs (1.72 ERA in relief for Chicago) and fits as rotation depth/swingman; Boston had an open 40-man spot. Official Dec. 1 (MLB transaction log).",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
    "contract": {
     "aav": 4000000,
@@ -9475,6 +9475,76 @@
    "src": "https://www.mlbtraderumors.com/2026/12/phillies-brian-keller-agree-to-minor-league-deal.html"
   },
   {
+   "date": "2026-12-23",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Heston Kjerstad",
+   "team": "LAD",
+   "pos": "OF",
+   "summary": "Los Angeles Dodgers signed OF Heston Kjerstad (27) to a minor league deal with an invitation to big league spring training (Robert Murray, FanSided; Fabian Ardaya, The Athletic; via MLBTR). He makes $1M in the majors; the deal has an upward mobility clause, an opt-out and an overseas out (Andy Kostka, Baltimore Banner). He went 3-for-19 in 11 games for Baltimore in 2026 and had a .799 OPS in 79 games at Triple-A Norfolk.",
+   "src": "https://www.mlbtraderumors.com/2026/12/dodgers-to-sign-heston-kjerstad-to-minor-league-deal.html"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Abraham Toro",
+   "team": "LAD",
+   "pos": "INF",
+   "summary": "Los Angeles Dodgers signed IF Abraham Toro to a minor league contract with an invitation to spring training (Daniel Álvarez-Montes, via NBC Sports/Rotoworld; FanGraphs Roster Resource). He spent 2026 at Triple-A Omaha in the Royals' system (.270/.351/.478, 123 games) and didn't reach the majors. Terms not reported.",
+   "src": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-23/dodgers-sign-abraham-toro-to-minor-league-deal"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "James Outman",
+   "team": "STL",
+   "pos": "OF",
+   "summary": "St. Louis Cardinals signed OF James Outman (29) to a minor league contract with a non-roster invitation to spring training (FanGraphs Roster Resource; The Cardinal Nation). Detroit claimed him in June 2026 after Minnesota designated him, then outrighted him in late August; he became a minor league free agent after the season. Terms not reported.",
+   "src": "https://thecardinalnation.com/cardinals-sign-veteran-mlb-cf-james-outman-to-minors-deal/"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "Justin Yeager",
+   "team": "STL",
+   "pos": "RHP",
+   "summary": "St. Louis Cardinals signed RHP Justin Yeager (28) to a minor league contract (The Cardinal Nation). He pitched in the Padres' system (released Aug. 1) and then the Rays' in 2026 before becoming a free agent. Terms not reported.",
+   "src": "https://thecardinalnation.com/cardinals-sign-veteran-mlb-cf-james-outman-to-minors-deal/"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "sign_minor",
+   "status": "reported",
+   "name": "John Brebbia",
+   "team": "ATH",
+   "pos": "RHP",
+   "summary": "Athletics agreed to a minor league contract for 2027 with RHP John Brebbia (FanGraphs Roster Resource offseason tracker, Dec. 23). He finished 2026 on a minor league deal in the Red Sox system. Terms not reported.",
+   "src": "Roster Resource offseason tracker https://www.fangraphs.com/roster-resource/offseason-tracker"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Cincinnati Reds signed LHP Andrew Chafin (36) to a minor league contract (Jon Heyman, NY Post; MLB.com lists it with a non-roster spring training invite). His second stint in the Reds' system: he signed a minor league deal in March 2026, had a 0.96 ERA in 9 1/3 innings at Triple-A Louisville and opted out in May without reaching the majors; he did not pitch in the majors in 2026. Career 3.35 ERA over 12 MLB seasons. Terms not reported.",
+   "name": "Andrew Chafin",
+   "team": "CIN",
+   "pos": "LHP",
+   "src": "https://www.si.com/mlb/reds/onsi/cincinnati-reds-bring-back-veteran-reliever-in-low-risk-signing-01maj5nqfa6m"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Cincinnati Reds signed LHP Kolby Allard (29) to a minor league contract (Jon Heyman, NY Post; MLB.com lists it with a non-roster spring training invite). The former Braves first-rounder had a 5.54 ERA in 15 games at Triple-A Columbus and Lehigh Valley in 2026. Terms not reported.",
+   "name": "Kolby Allard",
+   "team": "CIN",
+   "pos": "LHP",
+   "src": "https://heavy.com/sports/mlb/atlanta-braves/kolby-allard-suddenly-signs-first-round-pick/"
+  },
+  {
    "date": "2026-12-24",
    "type": "sign",
    "summary": "Tomoyuki Sugano Signs With NPB’s Yomiuri Giants",
@@ -9494,6 +9564,16 @@
    "pos": "RP",
    "src": "MLB Trade Rumors https://www.mlbtraderumors.com/2026/12/phillies-sign-lou-trivino-josh-simpson-to-minors-contracts.html",
    "status": "reported"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Philadelphia Phillies signed RHP Lou Trivino (35) to a minor league contract (Jon Heyman, NY Post, via MLBTR), his fifth minor league deal with the club since August 2025. He had a 15.00 ERA in 6 innings over three MLB games for the Phillies in 2026 and a 2.64 ERA in 44 1/3 innings at Triple-A Lehigh Valley; career 4.07 ERA in 337 games. He has 8+ years of service and can't be optioned without consent. Terms not reported. (MLBTR's same post notes LHP Josh Simpson's minor league deal, already on the tracker from Nov. 18.)",
+   "name": "Lou Trivino",
+   "team": "PHI",
+   "pos": "RHP",
+   "src": "https://www.mlbtraderumors.com/2026/12/phillies-sign-lou-trivino-josh-simpson-to-minors-contracts.html"
   }
  ],
  "live": "2026-12-24T22:43:20Z",
