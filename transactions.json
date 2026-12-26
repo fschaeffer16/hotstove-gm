@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "baseline": "2026-11-14",
  "moves": [
   {
@@ -9475,6 +9475,16 @@
    "src": "https://www.mlbtraderumors.com/2026/12/phillies-brian-keller-agree-to-minor-league-deal.html"
   },
   {
+   "date": "2026-12-21",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "Seattle Mariners signed IF Emmanuel Rivera (30) to a minor league contract (El Nuevo Día, Dec. 21; Roundtable, Dec. 23, citing multiple reports). He is hitting .356 with 5 HR and a .953 OPS for Mayagüez in the Puerto Rican winter league; he hit .261 with 7 HR in 86 Mexican League games in 2026. Last in the majors with Baltimore in 2025 (.250 in 43 games); has also played for Kansas City, Arizona and Miami. Terms not reported.",
+   "name": "Emmanuel Rivera",
+   "team": "SEA",
+   "pos": "INF",
+   "src": "https://www.elnuevodia.com/deportes/beisbol/notas/emmanuel-rivera-pacta-contrato-de-liga-menor-con-los-mariners-de-seattle/"
+  },
+  {
    "date": "2026-12-23",
    "type": "sign_minor",
    "status": "reported",
@@ -9574,6 +9584,16 @@
    "team": "PHI",
    "pos": "RHP",
    "src": "https://www.mlbtraderumors.com/2026/12/phillies-sign-lou-trivino-josh-simpson-to-minors-contracts.html"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "sign_minor",
+   "status": "reported",
+   "summary": "New York Mets signed RHP Lenny Torres Jr. (26) to a minor league contract (his own Instagram announcement; John Sparaco on X; Sport Relay and Heavy, Dec. 24). The Poughkeepsie, N.Y., native was Cleveland's first-round pick (41st overall) in 2018 and spent 2026 in the Phillies' system. Terms not reported.",
+   "name": "Lenny Torres Jr.",
+   "team": "NYM",
+   "pos": "RHP",
+   "src": "https://heavy.com/sports/mlb/new-york-mets/new-york-mets-sign-ex-phillies-player-in-quiet-roster-move/"
   }
  ],
  "live": "2026-12-24T22:43:20Z",
