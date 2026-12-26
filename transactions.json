@@ -9594,9 +9594,20 @@
    "team": "NYM",
    "pos": "RHP",
    "src": "https://heavy.com/sports/mlb/new-york-mets/new-york-mets-sign-ex-phillies-player-in-quiet-roster-move/"
+  },
+  {
+   "type": "sign_minor",
+   "name": "Eduarniel Núñez",
+   "team": "CHC",
+   "pos": "RHP",
+   "date": "2026-12-25",
+   "summary": "Chicago Cubs signed free agent RHP Eduarniel Núñez to a minor league contract.",
+   "src": "MLB Stats API",
+   "sid": 953261,
+   "status": "official"
   }
  ],
- "live": "2026-12-24T22:43:20Z",
+ "live": "2026-12-26T23:34:15Z",
  "seen_sids": [
   950119,
   950220,
@@ -10253,6 +10264,7 @@
   953003,
   953005,
   953031,
-  953082
+  953082,
+  953261
  ]
 }
