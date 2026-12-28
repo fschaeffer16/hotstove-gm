@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "2027 MLB predictions: One stat to make or break every AL team",
+   "blurb": "Here are the numbers that could define your favorite American League squad in the new year.",
+   "link": "https://www.espn.com/mlb/story/_/id/50867814/american-league-2027-stat-make-break",
+   "time": "2026-12-28T12:28:57Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Cubs Re-Sign Eduarniel Nunez To Minor League Deal",
    "blurb": "The Cubs signed right-hander Eduarniel Nunez to a minor league deal, according to Nunez&#8217;s MLB.com profile page. No mention was made of an invitation to Chicago&#8217;s big league Spring Training camp. This is Nunez&#8217;s third time in the organization, as he began his pro career as an intern",
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-re-sign-eduarniel-nunez-to-minor-league-deal.html",
@@ -3037,18 +3046,7 @@
    "source": "ESPN",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Philadelphia Phillies signed free agent RHP Moises Esparragoza to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-08T17:20:38Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PHI"
-   ]
   }
  ],
- "updated": "2026-12-28T12:29:25Z"
+ "updated": "2026-12-28T12:39:30Z"
 }
