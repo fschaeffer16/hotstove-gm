@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "MLBTR Live Chat",
+   "blurb": "Click here to submit questions and follow along with tonight&#8217;s live baseball chat",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-933.html",
+   "time": "2026-12-28T00:40:38Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "How NL Teams Have Addressed Their Weakest Positions Of 2026",
    "blurb": "We covered the American League yesterday, so now let’s see what the National League’s 15 teams have done (so far) to address their least-productive starting positions from the 2025 campaign. Baseball Reference’s position-by-position bWAR breakdown is our guide, so let’s dive in… Braves (Third base, ",
    "link": "https://www.mlbtraderumors.com/2026/12/how-nl-teams-have-addressed-their-weakest-positions-of-2026.html",
@@ -3039,18 +3048,7 @@
    "teams": [
     "CIN"
    ]
-  },
-  {
-   "title": "Tampa Bay Rays signed free agent RHP Jens Mejia to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-08T17:20:38Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "TBR"
-   ]
   }
  ],
- "updated": "2026-12-28T00:34:05Z"
+ "updated": "2026-12-28T00:44:10Z"
 }
