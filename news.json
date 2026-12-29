@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "The cities in which I've loved you",
+   "blurb": "UFOs, Touchdown Jesus and ghosts in the outfield. A son on the road and a father just out of reach.",
+   "link": "https://www.espn.com/mlb/story/_/id/50900547/ufo-field-dreams-notre-dame-piedmont-missouri",
+   "time": "2026-12-29T15:26:27Z",
+   "source": "ESPN",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "2027 MLB predictions: One stat to make or break every NL team",
    "blurb": "We did the AL. Now it's time to dive into the stats that could make -- or break -- each NL club in the new year.",
    "link": "https://www.espn.com/mlb/story/_/id/50868014/national-league-2027-stat-make-break",
@@ -3038,18 +3047,7 @@
    "source": "MLB Trade Rumors",
    "kind": "news",
    "teams": []
-  },
-  {
-   "title": "Philadelphia Phillies signed free agent LHP Kirby Snead to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-09T14:54:28Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "PHI"
-   ]
   }
  ],
- "updated": "2026-12-29T15:21:40Z"
+ "updated": "2026-12-29T15:31:44Z"
 }
