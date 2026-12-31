@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "title": "Poll: Did You Attend An MLB Game In 2026?",
+   "blurb": "Cast your vote below!",
+   "link": "https://www.mlbtraderumors.com/2026/12/poll-did-you-attend-an-mlb-game-in-2026.html",
+   "time": "2026-12-31T22:00:51Z",
+   "source": "MLB Trade Rumors",
+   "kind": "news",
+   "teams": []
+  },
+  {
    "title": "Braves Sign Robinson Pina To Minor League Deal",
    "blurb": "The Braves have signed right-hander Robinson Pina to a minor league contract, as reported by Francys Romero. He made two appearances in 2025 &#8212; one apiece for the Marlins and Blue Jays &#8212; and those stand as his only big league action to date. Pina presumably receives an invite to major lea",
    "link": "https://www.mlbtraderumors.com/2026/12/braves-sign-robinson-pina-to-minor-league-deal.html",
@@ -3028,18 +3037,7 @@
    "teams": [
     "ATL"
    ]
-  },
-  {
-   "title": "Atlanta Braves signed free agent SS Steven Lugo to a minor league contract.",
-   "blurb": "",
-   "link": "",
-   "time": "2026-12-10T15:29:45Z",
-   "source": "MLB transactions",
-   "kind": "official",
-   "teams": [
-    "ATL"
-   ]
   }
  ],
- "updated": "2026-12-31T21:56:26Z"
+ "updated": "2026-12-31T22:06:30Z"
 }
